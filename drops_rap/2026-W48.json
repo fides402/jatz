@@ -1,6 +1,6 @@
 {
  "date": "2026-W48",
- "generatedAt": "2026-11-26T22:51:09Z",
+ "generatedAt": "2026-11-28T21:35:48Z",
  "profile": "rap",
  "albums": [
   {
@@ -166,10 +166,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-6837409309",
+   "discogsId": 0,
+   "title": "Adlibs",
+   "artist": "FattMack & Trippie Redd",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/8c/1e/f08c1ebc-f685-23db-f733-e0dad91d9223/808391417809.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Adlibs",
+     "artist": "FattMack & Trippie Redd",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 4
+  "modern": 5
  }
 }
