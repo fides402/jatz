@@ -1,0 +1,385 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T12:25:41Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d4152132",
+   "discogsId": 4152132,
+   "title": "Let There Be Love, Let There Be Swing, Let There Be Marian Montgomery",
+   "artist": "Marian Montgomery",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "One-Up",
+   "country": "UK",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/sWX6TJ8HL91XF7fWRTkkCxBG3Ak9_5-kYx2sxZgy9pA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTIx/MzItMTQ2OTg1NDQ4/MS0xMDM5LmpwZWc.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 3,
+   "score": 0.7131,
+   "vibe": 91,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "The twelve tracks in this album were recorded August 26, 27, 28 and 30, 1963 in Capitol's Studio B in Hollywood.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Bill Bailey, Won't You Please Come Home?",
+     "artist": "Marian Montgomery",
+     "duration": "2:42"
+    },
+    {
+     "position": "A2",
+     "title": "Hum-Drum Blues",
+     "artist": "Marian Montgomery",
+     "duration": "2:27"
+    },
+    {
+     "position": "A3",
+     "title": "There'll Be Some Changes Made",
+     "artist": "Marian Montgomery",
+     "duration": "1:43"
+    },
+    {
+     "position": "A4",
+     "title": "Romance In The Dark",
+     "artist": "Marian Montgomery",
+     "duration": "2:35"
+    },
+    {
+     "position": "A5",
+     "title": "Danke Schoen",
+     "artist": "Marian Montgomery",
+     "duration": "2:31"
+    },
+    {
+     "position": "A6",
+     "title": "Kansas City",
+     "artist": "Marian Montgomery",
+     "duration": "2:05"
+    },
+    {
+     "position": "B1",
+     "title": "They Can't Take That Away From Me",
+     "artist": "Marian Montgomery",
+     "duration": "2:15"
+    },
+    {
+     "position": "B2",
+     "title": "Candy",
+     "artist": "Marian Montgomery",
+     "duration": "1:53"
+    },
+    {
+     "position": "B3",
+     "title": "I Wonder",
+     "artist": "Marian Montgomery",
+     "duration": "2:26"
+    },
+    {
+     "position": "B4",
+     "title": "Alright, Okay, You Win",
+     "artist": "Marian Montgomery",
+     "duration": "2:17"
+    },
+    {
+     "position": "B5",
+     "title": "The Good Life",
+     "artist": "Marian Montgomery",
+     "duration": "2:06"
+    },
+    {
+     "position": "B6",
+     "title": "Let There Be Love",
+     "artist": "Marian Montgomery",
+     "duration": "2:34"
+    }
+   ]
+  },
+  {
+   "id": "d18502123",
+   "discogsId": 18502123,
+   "title": "Ahmad Jamal '73",
+   "artist": "Ahmad Jamal",
+   "year": 1975,
+   "era": "VINTAGE",
+   "label": "20th Century Records",
+   "country": "Brazil",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/LVY-76ZsENe55P2OHynegrQC7zUEzYLeiCJ7rQPSxsA/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTAy/MTIzLTE2MTk2MzY0/ODMtNDU5Mi5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.5957,
+   "vibe": 61,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The World Is A Ghetto",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Children Of The Night",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Superstition",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Trilby",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Sustah, Sustah",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Soul Girl",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Peace At Last",
+     "artist": "Ahmad Jamal",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d1933670",
+   "discogsId": 1933670,
+   "title": "Concrete Jungle",
+   "artist": "David \"Fathead\" Newman",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "Prestige",
+   "country": "US",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/AbS88b8mWUEjXRZWZKdZaCFO7rMc4pG_mN616RYgR7s/rs:fit/g:sm/q:90/h:589/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzM2/NzAtMTI1MzQyMjUy/MC5qcGVn.jpeg",
+   "ratingAvg": 4.03,
+   "ratingCount": 38,
+   "score": 0.5867,
+   "vibe": 59,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Idris Muhammad appears courtesy of CTI Records.\n\n℗ 1978 Prestige Records. Distributed by Fantasy® Records\n\nPublishers:\n- A1: Jobete Music/Black Bull Music - ASCAP\n- A2: Sophisticate Music - BMI\n- A3: Aisha Music - BMI\n- A4: Ready Productions, Inc. - ASCAP\n- B1: Cayman Music - ASCAP\n- B2: Head Publishing - BMI\n- B3: Jobete Music - ASCAP\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Knocks Me Off My Feet",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "4:04"
+    },
+    {
+     "position": "A2",
+     "title": "Save Your Love For Me",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "5:21"
+    },
+    {
+     "position": "A3",
+     "title": "Blues For Ball",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "5:21"
+    },
+    {
+     "position": "A4",
+     "title": "Dance Of The Honey Bee And The Funky Fly",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "6:19"
+    },
+    {
+     "position": "B1",
+     "title": "Concrete Jungle",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "7:30"
+    },
+    {
+     "position": "B2",
+     "title": "Sun Seeds",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "5:18"
+    },
+    {
+     "position": "B3",
+     "title": "Distant Lover",
+     "artist": "David \"Fathead\" Newman",
+     "duration": "7:31"
+    }
+   ]
+  },
+  {
+   "id": "d34459723",
+   "discogsId": 34459723,
+   "title": "Sub Rosa",
+   "artist": "Julian Shore Trio",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "Chill Tone Records",
+   "country": "US",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/G0DFZJYK5AbxbGd8wq6UrYR_n4YwazrZ2SfchymMmg4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDU5/NzIzLTE3NTE3NTg3/NjAtNDE4My5qcGVn.jpeg",
+   "ratingAvg": 4.8,
+   "ratingCount": 5,
+   "score": 0.6219,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Tracks are listed sequentially (1-7) on the album's track-listing\n\nThe LP variant contains 3-less tracks than CD album: [r34459936]",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Messenger",
+     "artist": "Julian Shore Trio",
+     "duration": "5:22"
+    },
+    {
+     "position": "A2",
+     "title": "Mission",
+     "artist": "Julian Shore Trio",
+     "duration": "6:24"
+    },
+    {
+     "position": "A3",
+     "title": "Must Keep Going",
+     "artist": "Julian Shore Trio",
+     "duration": "6:39"
+    },
+    {
+     "position": "A4",
+     "title": "Beacon",
+     "artist": "Julian Shore Trio",
+     "duration": "3:37"
+    },
+    {
+     "position": "B5",
+     "title": "Blues In Blueprint",
+     "artist": "Julian Shore Trio",
+     "duration": "6:37"
+    },
+    {
+     "position": "B6",
+     "title": "All The Things You Are",
+     "artist": "Julian Shore Trio",
+     "duration": "3:36"
+    },
+    {
+     "position": "B7",
+     "title": "Winter Song",
+     "artist": "Julian Shore Trio",
+     "duration": "7:47"
+    }
+   ]
+  },
+  {
+   "id": "d15856114",
+   "discogsId": 15856114,
+   "title": "Omega",
+   "artist": "Immanuel Wilkins",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Blue Note",
+   "country": "Europe",
+   "styles": [
+    "Modern",
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/ar-jyZQXuIE3kDtr59EbohtJRRZwAMMQIrruTcSBOuE/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODU2/MTE0LTE1OTkwNTY5/NTEtMzU4OS5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 14,
+   "score": 0.585,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Made in the EU.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Warriors",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Ferguson - An American Tradition",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "The Dreamer",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "Mary Turner - An American Tradition",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Grace And Mercy",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "Part 1. The Key",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "Part 2. Saudade",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Part 3. Eulogy",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "Part 4. Guarded Heart",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "Omega",
+     "artist": "Immanuel Wilkins",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
