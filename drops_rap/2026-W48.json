@@ -1,6 +1,6 @@
 {
  "date": "2026-W48",
- "generatedAt": "2026-11-28T21:35:48Z",
+ "generatedAt": "2026-11-29T21:35:25Z",
  "profile": "rap",
  "albums": [
   {
@@ -195,10 +195,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4437410081",
+   "discogsId": 0,
+   "title": "Vale",
+   "artist": "lackVill",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7302feb105a6824422201a63247e4756/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Vale",
+     "artist": "lackVill",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 5
+  "modern": 6
  }
 }
