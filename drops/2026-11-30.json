@@ -1,0 +1,253 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T14:16:07Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d2482174",
+   "discogsId": 2482174,
+   "title": "How Could I Settle For Anything Less",
+   "artist": "Carmen McRae",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Groove Merchant",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/d7wJ7kfxV8xoETEzFdfx-Oy_hnCBsHg9etlFN7CWVts/rs:fit/g:sm/q:90/h:338/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODIx/NzQtMTI4NjQ2NTU5/My5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.7019,
+   "vibe": 88,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "How Could I Settle For Anything Less",
+     "artist": "Carmen McRae",
+     "duration": "2:32"
+    },
+    {
+     "position": "B",
+     "title": "The Good Life",
+     "artist": "Carmen McRae",
+     "duration": "2:48"
+    }
+   ]
+  },
+  {
+   "id": "d2299211",
+   "discogsId": 2299211,
+   "title": "Say You Love Me",
+   "artist": "Patti Austin",
+   "year": 1976,
+   "era": "VINTAGE",
+   "label": "CTI Records",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/AuLgsPRZ1rFV7cN6WFZgU_gj5OCguJ1LY2NODD9SfS0/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTky/MTEtMTUzNTI2MDQ3/Ni01NzYwLmpwZWc.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 8,
+   "score": 0.6988,
+   "vibe": 87,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Publisher: Antisia Music, Inc. (ASCAP)\r\n℗ 1976, Creed Taylor, Inc.\r\n\r\nFrom album: CIT 5001 \"End Of A Rainbow\"\r\n",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Say You Love Me",
+     "artist": "Patti Austin",
+     "duration": "3:07"
+    },
+    {
+     "position": "B",
+     "title": "In My Life",
+     "artist": "Patti Austin",
+     "duration": "4:18"
+    }
+   ]
+  },
+  {
+   "id": "d6633841",
+   "discogsId": 6633841,
+   "title": "Honey / (Sweet, Sweet Baby) Since You've Been Gone",
+   "artist": "Jimmy McGriff",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Solid State Records (2)",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/ztnFVo7GBRvDTWvt4lr3stOaxtxdm26a1ToVZjUwzrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MzM4/NDEtMTU2NDUyMTk3/NS05Mjc4LmpwZWc.jpeg",
+   "ratingAvg": 2.0,
+   "ratingCount": 1,
+   "score": 0.5614,
+   "vibe": 53,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Honey",
+     "artist": "Jimmy McGriff",
+     "duration": "2:30"
+    },
+    {
+     "position": "AA",
+     "title": "(Sweet, Sweet Baby) Since You've Been Gone",
+     "artist": "Jimmy McGriff",
+     "duration": "2:23"
+    }
+   ]
+  },
+  {
+   "id": "d28403803",
+   "discogsId": 28403803,
+   "title": "Dream Talk",
+   "artist": "Wolfgang Dauner Trio",
+   "year": 2023,
+   "era": "MODERN",
+   "label": "Solid Records (6)",
+   "country": "Japan",
+   "styles": [
+    "Post Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/DF3xd3-8y7eA0f6K4o4GecbnWT6eCFI7vTXQZoca1DI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDAz/ODAzLTE2OTU3MzI3/NjgtMjIxMS5qcGVn.jpeg",
+   "ratingAvg": 3.5,
+   "ratingCount": 2,
+   "score": 0.5863,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded September 14, 1964 at Studio Villa Berg, Stuttgart, Germany.\n\n",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Dream Talk",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "7:12"
+    },
+    {
+     "position": "2",
+     "title": "Bird Food",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "4:28"
+    },
+    {
+     "position": "3",
+     "title": "A Long Night",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "5:30"
+    },
+    {
+     "position": "4",
+     "title": "Dämmerung",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "5:38"
+    },
+    {
+     "position": "5",
+     "title": "Zehn Notizen",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "5:40"
+    },
+    {
+     "position": "6",
+     "title": "Soul Eyes",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "3:58"
+    },
+    {
+     "position": "7",
+     "title": "Free Fall",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "3:46"
+    },
+    {
+     "position": "8",
+     "title": "Yesterdays",
+     "artist": "Wolfgang Dauner Trio",
+     "duration": "6:35"
+    }
+   ]
+  },
+  {
+   "id": "d32439504",
+   "discogsId": 32439504,
+   "title": "The 1968 Tapes",
+   "artist": "Jazz Sabbath",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Blacklake",
+   "country": "Europe",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/6VT9erZ1yztJ6C47ICcY6kqOPmKs1v7oVO9VeoA3JZg/rs:fit/g:sm/q:90/h:545/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDM5/NTA0LTE3MzUwODEz/MzYtNjE4NC5qcGVn.jpeg",
+   "ratingAvg": 4.79,
+   "ratingCount": 14,
+   "score": 0.5695,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "From the disc face and rear cover:\n\"© 1967 - 2024 Westminster Music ltd, Onward Music ltd, Carlin Music Delaware Llc ℗ Jazz Sabbath\"\n\nTrack durations do not appear on this release.\n\nGatefold, four-panel Digipak release including an eight page booklet.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Into The Void",
+     "artist": "Jazz Sabbath",
+     "duration": "9:31"
+    },
+    {
+     "position": "2",
+     "title": "Spiral Architect",
+     "artist": "Jazz Sabbath",
+     "duration": "8:00"
+    },
+    {
+     "position": "3",
+     "title": "Warning",
+     "artist": "Jazz Sabbath",
+     "duration": "6:00"
+    },
+    {
+     "position": "4",
+     "title": "The Wizard",
+     "artist": "Jazz Sabbath",
+     "duration": "4:46"
+    },
+    {
+     "position": "5",
+     "title": "Electric Funeral",
+     "artist": "Jazz Sabbath",
+     "duration": "5:18"
+    },
+    {
+     "position": "6",
+     "title": "Supernaut",
+     "artist": "Jazz Sabbath",
+     "duration": "3:54"
+    },
+    {
+     "position": "7",
+     "title": "War Pigs",
+     "artist": "Jazz Sabbath",
+     "duration": "5:59"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
