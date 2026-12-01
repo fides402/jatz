@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T21:52:09Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d27403956",
+   "discogsId": 27403956,
+   "title": "Digits",
+   "artist": "David Benoit",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "AVI Records",
+   "country": "US",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/dzbDsEIlNU247_5iZ2_lgXy4uwo3iyRMwR_FjM4zBN8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDAz/OTU2LTE3OTI0MTU3/MTItMTE1MS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.5844,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "This Non-Promo version is identical Matrix/Runout wise to the Promo version.\nA Rinlew Production.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "29th Street",
+     "artist": "David Benoit",
+     "duration": "3:40"
+    },
+    {
+     "position": "A2",
+     "title": "Wind Season",
+     "artist": "David Benoit",
+     "duration": "5:15"
+    },
+    {
+     "position": "A3",
+     "title": "Lorraine",
+     "artist": "David Benoit",
+     "duration": "3:49"
+    },
+    {
+     "position": "A4",
+     "title": "Arthur's Theme",
+     "artist": "David Benoit",
+     "duration": "4:18"
+    },
+    {
+     "position": "B1",
+     "title": "Gold Coast",
+     "artist": "David Benoit",
+     "duration": "5:45"
+    },
+    {
+     "position": "B2",
+     "title": "You Never Love Me The Same Way Twice",
+     "artist": "David Benoit",
+     "duration": "5:11"
+    },
+    {
+     "position": "B3",
+     "title": "If I Could Reach Rainbows",
+     "artist": "David Benoit",
+     "duration": "4:40"
+    },
+    {
+     "position": "B4",
+     "title": "Strange Meadowlark",
+     "artist": "David Benoit",
+     "duration": "3:00"
+    }
+   ]
+  },
+  {
+   "id": "d10971803",
+   "discogsId": 10971803,
+   "title": "Turtle Bay",
+   "artist": "Herbie Mann",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Atlantic",
+   "country": "Germany",
+   "styles": [
+    "Jazz-Funk",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/56pBHyT0YhtIV7cCA-MviSdGFqIqf6pprpoXjrHysBM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTcx/ODAzLTE1MDc0NTUw/NjktNTg5My5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 4,
+   "score": 0.5774,
+   "vibe": 57,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "℗ © 1973 Atlantic Recording Corporation\nDistributed by WEA Musik GmbH · A Warner Communication Company\nMade in Germany\nAn Atlantic recording distributed by WEA Musik GmbH \nMade in Germany\nTRADE SAMPLE - UNVERKÄUFL. WARENPROBE OHNE WERT",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Family Affair",
+     "artist": "Herbie Mann",
+     "duration": "3:02"
+    },
+    {
+     "position": "A2",
+     "title": "Never Ending Song Of Love",
+     "artist": "Herbie Mann",
+     "duration": "5:47"
+    },
+    {
+     "position": "A3",
+     "title": "Rainy Night In Georgia",
+     "artist": "Herbie Mann",
+     "duration": "3:57"
+    },
+    {
+     "position": "A4",
+     "title": "(Just An Old) Balalaika Love Song",
+     "artist": "Herbie Mann",
+     "duration": "3:46"
+    },
+    {
+     "position": "A5",
+     "title": "Reverend Lee",
+     "artist": "Herbie Mann",
+     "duration": "3:00"
+    },
+    {
+     "position": "B1",
+     "title": "Turtle Bay",
+     "artist": "Herbie Mann",
+     "duration": "2:45"
+    },
+    {
+     "position": "B2",
+     "title": "In Memory Of Elizabeth Reed",
+     "artist": "Herbie Mann",
+     "duration": "3:37"
+    },
+    {
+     "position": "B3",
+     "title": "A Theme From \"Cries And Whispers\"",
+     "artist": "Herbie Mann",
+     "duration": "3:24"
+    },
+    {
+     "position": "B4",
+     "title": "Do It Again",
+     "artist": "Herbie Mann",
+     "duration": "3:00"
+    },
+    {
+     "position": "B5",
+     "title": "Now I've Found A Lady",
+     "artist": "Herbie Mann",
+     "duration": "3:36"
+    },
+    {
+     "position": "B6",
+     "title": "Happier Than The Morning Sun",
+     "artist": "Herbie Mann",
+     "duration": "2:59"
+    }
+   ]
+  },
+  {
+   "id": "d19627264",
+   "discogsId": 19627264,
+   "title": "Nothing Will Be As It Was...Tomorrow",
+   "artist": "Flora Purim",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "Fantasy",
+   "country": "Australia",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/X4DjPpm2ujyCccYXlX0bzDa1g5rrmESZrhvS-WEeKHU/rs:fit/g:sm/q:90/h:441/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjI3/MjY0LTE2MjcyNzkw/MTAtODc5Mi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5643,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Australia white label promo edition.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "You Love Me Only",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Nothing Will Be As It Was",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "I'm Coming For Your Love",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Angels",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Corre Nina",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Bridges",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "fairy tale Song",
+     "artist": "Flora Purim",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Angels (Reprise)",
+     "artist": "Flora Purim",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d15224556",
+   "discogsId": 15224556,
+   "title": "Ecce Homo. Wie Man Wird, Was Man Ist",
+   "artist": "Christoph Gallio & Omar Grandoso & Sam Nacht & Marcelo Von Schultz",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Plus Timbre",
+   "country": "Greece",
+   "styles": [
+    "Free Improvisation"
+   ],
+   "coverUrl": "https://i.discogs.com/9xpFph5ulMzGyxy3afwBCg4DIoEwtol-Te1Oa_8--uo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjI0/NTU2LTE1ODgzNDI0/MTUtMTk0MC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Recorded ... in Estudios Libres, 16/11/2018. Buenos Aires, Argentina. \n\nIncludes PDF (separate download)",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Ecce Homo",
+     "artist": "Christoph Gallio & Omar Grandoso & Sam Nacht & Marcelo Von Schultz",
+     "duration": "6:48"
+    },
+    {
+     "position": "2",
+     "title": "Wie Man Wird, Was Man Ist",
+     "artist": "Christoph Gallio & Omar Grandoso & Sam Nacht & Marcelo Von Schultz",
+     "duration": "17:05"
+    }
+   ]
+  },
+  {
+   "id": "d27117639",
+   "discogsId": 27117639,
+   "title": "Geisse* - Varner* - Li.HOT.zky_Practical Design Of Everyday Life",
+   "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+   "year": 2023,
+   "era": "MODERN",
+   "label": "Arch-Musik",
+   "country": "Germany",
+   "styles": [
+    "Free Improvisation"
+   ],
+   "coverUrl": "https://i.discogs.com/tYf4cNBEZBLWPvubogEZ3lZIAOnS62UKsJeKfRqoBLQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTE3/NjM5LTE2ODQ0MzIx/MTgtODcwNy5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "live recording April 21th, 2017 ... at DasLIHOTZKY_wagnisART / Munich",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "li.HOT.zky #1",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "18:09"
+    },
+    {
+     "position": "2",
+     "title": "li.HOT.zky #2",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "6:00"
+    },
+    {
+     "position": "3",
+     "title": "li.HOT.zky #3",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "14:30"
+    },
+    {
+     "position": "4",
+     "title": "li.HOT.zky #4",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "9:22"
+    },
+    {
+     "position": "5",
+     "title": "li.HOT.zky #5",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "7:50"
+    },
+    {
+     "position": "6",
+     "title": "li.HOT.zky #6",
+     "artist": "Udo Schindler & Gunnar Geisse & Christofer Varner",
+     "duration": "3:38"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
