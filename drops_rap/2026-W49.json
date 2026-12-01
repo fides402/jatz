@@ -1,0 +1,40 @@
+{
+ "date": "2026-W49",
+ "generatedAt": "2026-12-01T04:30:50Z",
+ "profile": "rap",
+ "albums": [
+  {
+   "id": "rap-deezer-1151269981",
+   "discogsId": 0,
+   "title": "Vault 6",
+   "artist": "6LACK",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "ep"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/08797588225f112667eb687736973ff7/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Vault 6",
+     "artist": "6LACK",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  }
+ ],
+ "counts": {
+  "vintage": 0,
+  "modern": 1
+ }
+}
