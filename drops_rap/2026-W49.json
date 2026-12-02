@@ -1,6 +1,6 @@
 {
  "date": "2026-W49",
- "generatedAt": "2026-12-01T04:30:50Z",
+ "generatedAt": "2026-12-02T12:18:10Z",
  "profile": "rap",
  "albums": [
   {
@@ -31,10 +31,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4394624421",
+   "discogsId": 0,
+   "title": "CATHEDRAL CUT",
+   "artist": "diamond*",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8b7914cd31724569d99e4a8eb6e59951/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "CATHEDRAL CUT",
+     "artist": "diamond*",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-4430728591",
+   "discogsId": 0,
+   "title": "Danny Glover",
+   "artist": "Drakeo the Ruler",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/20b661a69487128ad6e372d5633f27df/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Danny Glover",
+     "artist": "Drakeo the Ruler",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 1
+  "modern": 3
  }
 }
