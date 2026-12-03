@@ -1,6 +1,6 @@
 {
  "date": "2026-W49",
- "generatedAt": "2026-12-02T12:18:10Z",
+ "generatedAt": "2026-12-03T16:20:42Z",
  "profile": "rap",
  "albums": [
   {
@@ -89,10 +89,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-6836857294",
+   "discogsId": 0,
+   "title": "Cloud 9",
+   "artist": "Vayda, ProdWithFlavor & Flavor",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/18/1c/a9181c51-bd1a-9730-600e-4db7c4bc2046/5060121303744_cover.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.867,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Cloud 9",
+     "artist": "Vayda, ProdWithFlavor & Flavor",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 3
+  "modern": 4
  }
 }
