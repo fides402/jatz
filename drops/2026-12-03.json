@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T02:58:13Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d2387149",
+   "discogsId": 2387149,
+   "title": "OS 3 Genios Do Brazil",
+   "artist": "João Gilberto & Antonio Carlos Jobim & Luiz Bonfá",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "Verve Records",
+   "country": "Mexico",
+   "styles": [
+    "Bossa Nova",
+    "Samba"
+   ],
+   "coverUrl": "https://i.discogs.com/-RIrfxJKzc6tnos_bR8oalrhcu9tPj2RwFY2T_liSu4/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODcx/NDktMTY2ODY5Njk2/MS0yMjA2LmpwZWc.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 5,
+   "score": 0.5951,
+   "vibe": 61,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Agua De Beber",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:50"
+    },
+    {
+     "position": "A2",
+     "title": "Yo Bailo Samba",
+     "artist": "Luiz Bonfá",
+     "duration": "3:35"
+    },
+    {
+     "position": "A3",
+     "title": "El Pato",
+     "artist": "João Gilberto",
+     "duration": "2:19"
+    },
+    {
+     "position": "A4",
+     "title": "Corcovado",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:22"
+    },
+    {
+     "position": "A5",
+     "title": "La Chica De Ipanema",
+     "artist": "João Gilberto",
+     "duration": "5:15"
+    },
+    {
+     "position": "B1",
+     "title": "Desafinado",
+     "artist": "João Gilberto",
+     "duration": "5:47"
+    },
+    {
+     "position": "B2",
+     "title": "Meditacion",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "3:15"
+    },
+    {
+     "position": "B3",
+     "title": "Cancion De Orfeo Negro",
+     "artist": "Luiz Bonfá",
+     "duration": "3:16"
+    },
+    {
+     "position": "B4",
+     "title": "Doralice",
+     "artist": "João Gilberto",
+     "duration": "2:54"
+    },
+    {
+     "position": "B5",
+     "title": "Insensatez",
+     "artist": "Luiz Bonfá",
+     "duration": "5:18"
+    }
+   ]
+  },
+  {
+   "id": "d5444198",
+   "discogsId": 5444198,
+   "title": "Wheelin' & Dealin'",
+   "artist": "Frank Wess & John Coltrane & Paul Quinichette & Mal Waldron & Doug Watkins & Art Taylor",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "Prestige",
+   "country": "Japan",
+   "styles": [
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/JlDsMMXMH6iuEIcwQpCq7NG1_gqdRDtZS2pSFxyTE_Q/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NDQx/OTgtMTczOTkxNTI2/Ni04MTAyLmpwZWc.jpeg",
+   "ratingAvg": 4.47,
+   "ratingCount": 15,
+   "score": 0.5875,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded September 20, 1957.\n\nComes with LP-sized insert.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Things Ain't What They Used To Be",
+     "artist": "Frank Wess & John Coltrane & Paul Quinichette & Mal Waldron & Doug Watkins & Art Taylor",
+     "duration": "8:25"
+    },
+    {
+     "position": "A2",
+     "title": "Wheelin'",
+     "artist": "Frank Wess & John Coltrane & Paul Quinichette & Mal Waldron & Doug Watkins & Art Taylor",
+     "duration": "11:22"
+    },
+    {
+     "position": "B1",
+     "title": "Robbins' Nest",
+     "artist": "Frank Wess & John Coltrane & Paul Quinichette & Mal Waldron & Doug Watkins & Art Taylor",
+     "duration": "15:32"
+    },
+    {
+     "position": "B2",
+     "title": "Dealin'",
+     "artist": "Frank Wess & John Coltrane & Paul Quinichette & Mal Waldron & Doug Watkins & Art Taylor",
+     "duration": "10:15"
+    }
+   ]
+  },
+  {
+   "id": "d25057360",
+   "discogsId": 25057360,
+   "title": "Cannonball Adderley And The Bossa Rio Sextet With Sergio Mendes",
+   "artist": "Cannonball Adderley & Bossa Rio",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Capitol Records",
+   "country": "New Zealand",
+   "styles": [
+    "Latin Jazz",
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/0zwhB-MSsJZ7EXB6x7ofm_N9ecONu2550Q1RhMNt96s/rs:fit/g:sm/q:90/h:600/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDU3/MzYwLTE2Njc2MTI5/ODItNDg2MC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5855,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Recorded at Plaza Sound Studios; New York City, December 1962.\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Clouds",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "4:50"
+    },
+    {
+     "position": "A2",
+     "title": "Minha Saudade",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "2:20"
+    },
+    {
+     "position": "A3",
+     "title": "Corcovado",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "6:43"
+    },
+    {
+     "position": "A4",
+     "title": "Batida Diferente",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "3:27"
+    },
+    {
+     "position": "B1",
+     "title": "Joyce's Samba",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "3:15"
+    },
+    {
+     "position": "B2",
+     "title": "Groovy Samba",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "4:56"
+    },
+    {
+     "position": "B3",
+     "title": "O Amor Em Paz",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "7:47"
+    },
+    {
+     "position": "B4",
+     "title": "Sambop",
+     "artist": "Cannonball Adderley & Bossa Rio",
+     "duration": "2:36"
+    }
+   ]
+  },
+  {
+   "id": "d38525703",
+   "discogsId": 38525703,
+   "title": "Black Inside",
+   "artist": "Antonio Faraò",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "Enja Records",
+   "country": "Japan",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/m-7Q1HGPlUejBk024CnNuNZTaW-emQG3VpwvbziVvO8/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTI1/NzAzLTE3OTAzMTc5/NzUtMTcyNC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.59,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "With obi",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Memories",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Black Inside",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Latin Dance",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "Just In Time",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Basel",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "Sweet",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "Brother Kenny",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Chaotic Romance",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "Dumb Show",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "My One And Only Love",
+     "artist": "Antonio Faraò",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d21630070",
+   "discogsId": 21630070,
+   "title": "Glass Bead Games",
+   "artist": "Clifford Jordan Quartet",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Strata-East",
+   "country": "UK",
+   "styles": [
+    "Post Bop",
+    "Modal"
+   ],
+   "coverUrl": "",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Quartet I: C.Jordan, S.Cowell, B.Higgins, B.Lee\nQuartet II: C.Jordan, S.Jones, C.Walton, B.Higgins\n\nRecorded on Stormy Monday, October 29, 1973\nRecorded at Minot Sound Studio, White Plains, NY\nMastered at Generation Sound Studio, NYC\n\nFifth part of the Strata-East Dolphy Series\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Powerful Paul Robeson",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "5:40"
+    },
+    {
+     "position": "A2",
+     "title": "The Glass Bead Games",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "3:50"
+    },
+    {
+     "position": "A3",
+     "title": "Prayer To The People",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "4:10"
+    },
+    {
+     "position": "A4",
+     "title": "Cal Massey",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "2:40"
+    },
+    {
+     "position": "B1",
+     "title": "John Coltrane",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "6:45"
+    },
+    {
+     "position": "B2",
+     "title": "Eddie Harris",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "4:23"
+    },
+    {
+     "position": "B3",
+     "title": "Biskit",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "5:30"
+    },
+    {
+     "position": "C1",
+     "title": "Shoulders",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "5:18"
+    },
+    {
+     "position": "C2",
+     "title": "Bridgework",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "4:46"
+    },
+    {
+     "position": "C3",
+     "title": "Maimoun",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "5:37"
+    },
+    {
+     "position": "D1",
+     "title": "Alias Buster Henry",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "8:18"
+    },
+    {
+     "position": "D2",
+     "title": "One For Amos",
+     "artist": "Clifford Jordan Quartet",
+     "duration": "7:48"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
