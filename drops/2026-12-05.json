@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T12:30:15Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d4579493",
+   "discogsId": 4579493,
+   "title": "Fora De Hora",
+   "artist": "Dalmo Castello",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Fermata",
+   "country": "Brazil",
+   "styles": [
+    "Bossa Nova",
+    "Samba"
+   ],
+   "coverUrl": "https://i.discogs.com/JfESUjSzEIcdGTGoetgjGm71-1Mf-5vwY3Jonv1Ql4o/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Nzk0/OTMtMTM2ODk2OTcx/MC01MDc2LmpwZWc.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 6,
+   "score": 0.6398,
+   "vibe": 72,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Fora De Hora",
+     "artist": "Dalmo Castello",
+     "duration": "2:35"
+    },
+    {
+     "position": "B",
+     "title": "Boa Memória",
+     "artist": "Dalmo Castello",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d12712945",
+   "discogsId": 12712945,
+   "title": "What The World Needs Now - Stan Getz Plays Bacharach And David",
+   "artist": "Stan Getz",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Verve Records",
+   "country": "South Africa",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/TUdE7afiDpbKoUyZ8UO8rOl2jFiWlItbsEVKjrG7PbA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzEy/OTQ1LTE1NDEyNTQ3/MDQtNjU2OC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6177,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Interpak printed bottom of back of sleeve ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Wives And Lovers",
+     "artist": "Stan Getz",
+     "duration": "3:30"
+    },
+    {
+     "position": "A2",
+     "title": "Windows Of The World",
+     "artist": "Stan Getz",
+     "duration": "2:36"
+    },
+    {
+     "position": "A3",
+     "title": "The Look Of Love",
+     "artist": "Stan Getz",
+     "duration": "2:35"
+    },
+    {
+     "position": "A4",
+     "title": "Any Old Time Of The Day",
+     "artist": "Stan Getz",
+     "duration": "3:24"
+    },
+    {
+     "position": "A5",
+     "title": "Alfie",
+     "artist": "Stan Getz",
+     "duration": "2:48"
+    },
+    {
+     "position": "A6",
+     "title": "In Times Like These",
+     "artist": "Stan Getz",
+     "duration": "2:42"
+    },
+    {
+     "position": "B1",
+     "title": "A House Is Not A Home",
+     "artist": "Stan Getz",
+     "duration": "4:10"
+    },
+    {
+     "position": "B2",
+     "title": "Trains And Boats And Planes",
+     "artist": "Stan Getz",
+     "duration": "3:00"
+    },
+    {
+     "position": "B3",
+     "title": "What The World Needs Now Is Love",
+     "artist": "Stan Getz",
+     "duration": "2:55"
+    },
+    {
+     "position": "B4",
+     "title": "In Between The Heartaches",
+     "artist": "Stan Getz",
+     "duration": "2:10"
+    },
+    {
+     "position": "B5",
+     "title": "Walk On By",
+     "artist": "Stan Getz",
+     "duration": "3:26"
+    }
+   ]
+  },
+  {
+   "id": "d13646754",
+   "discogsId": 13646754,
+   "title": "Person To Person!",
+   "artist": "Houston Person",
+   "year": 1971,
+   "era": "VINTAGE",
+   "label": "Prestige",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/K-TKcB4u60WD_4cnSRH3KRNGJ5CHIszkVGavXdO-z1Q/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjQ2/NzU0LTE1NTgyMDQ2/MDItNDYyOC5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.615,
+   "vibe": 66,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Son Of Man",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Teardrops",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Close To You",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Drown In My Own Tears (Beg.)",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Drown In My Own Tears (concl.)",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Up At Joe's, Down At Jim's",
+     "artist": "Houston Person",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Yester-Me, Yester-You, Yesterday",
+     "artist": "Houston Person",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d36549874",
+   "discogsId": 36549874,
+   "title": "Love of My Life",
+   "artist": "Nils Landgren",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "ACT Music + Vision GmbH + Co. KG",
+   "country": "Germany",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/0a13Nk2pJDsXP2u2cBYqSV-evJFxfTlD8ZZPUrkTqlg/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTQ5/ODc0LTE3NzIwOTkw/OTctOTY4Ny5qcGVn.jpeg",
+   "ratingAvg": 4.36,
+   "ratingCount": 11,
+   "score": 0.6472,
+   "vibe": 74,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Recorded live at Berwaldhallen, Stockholm\nSeptember 2024 & August 2025",
+   "tracks": [
+    {
+     "position": "A01",
+     "title": "Lost in the Stars",
+     "artist": "Nils Landgren",
+     "duration": "7:09"
+    },
+    {
+     "position": "A02",
+     "title": "Moonshadow",
+     "artist": "Nils Landgren",
+     "duration": "4:59"
+    },
+    {
+     "position": "A03",
+     "title": "Get Here",
+     "artist": "Nils Landgren",
+     "duration": "6:14"
+    },
+    {
+     "position": "B01",
+     "title": "Waiting",
+     "artist": "Nils Landgren",
+     "duration": "6:24"
+    },
+    {
+     "position": "B02",
+     "title": "The Moon, the Stars and You",
+     "artist": "Nils Landgren",
+     "duration": "5:13"
+    },
+    {
+     "position": "B03",
+     "title": "Speak Low",
+     "artist": "Nils Landgren",
+     "duration": "6:48"
+    },
+    {
+     "position": "C01",
+     "title": "Jessica",
+     "artist": "Nils Landgren",
+     "duration": "5:01"
+    },
+    {
+     "position": "C02",
+     "title": "Joe's Moonblues",
+     "artist": "Nils Landgren",
+     "duration": "6:07"
+    },
+    {
+     "position": "C03",
+     "title": "Love of My Life",
+     "artist": "Nils Landgren",
+     "duration": "3:32"
+    },
+    {
+     "position": "D01",
+     "title": "One Day I'll Fly Away",
+     "artist": "Nils Landgren",
+     "duration": "5:36"
+    },
+    {
+     "position": "D02",
+     "title": "Same Old Story, Same Old Song",
+     "artist": "Nils Landgren",
+     "duration": "6:25"
+    },
+    {
+     "position": "D03",
+     "title": "Somewhere",
+     "artist": "Nils Landgren",
+     "duration": "5:19"
+    }
+   ]
+  },
+  {
+   "id": "d15415653",
+   "discogsId": 15415653,
+   "title": "Blue To Red",
+   "artist": "Roger Wickham",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Lovemonk",
+   "country": "Spain",
+   "styles": [
+    "Soul-Jazz",
+    "Contemporary Jazz",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/Jppe_eZPkrpIUQD5UbOaTiZLrCMFqIhrJyioIi_6XiI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDE1/NjUzLTE2NTcxODkx/MzgtNTQwNC5qcGVn.jpeg",
+   "ratingAvg": 4.74,
+   "ratingCount": 73,
+   "score": 0.647,
+   "vibe": 74,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Standard edition\nIncludes Insert with sleevenotes from Chip Wickham",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Blue To Red",
+     "artist": "Roger Wickham",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Route One",
+     "artist": "Roger Wickham",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Interstellar",
+     "artist": "Roger Wickham",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "The Cosmos",
+     "artist": "Roger Wickham",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Double Cross",
+     "artist": "Roger Wickham",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Mighty Yusef",
+     "artist": "Roger Wickham",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
