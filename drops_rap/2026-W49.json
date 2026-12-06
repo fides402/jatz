@@ -1,6 +1,6 @@
 {
  "date": "2026-W49",
- "generatedAt": "2026-12-05T21:45:43Z",
+ "generatedAt": "2026-12-06T21:39:03Z",
  "profile": "rap",
  "albums": [
   {
@@ -810,10 +810,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-6842665648",
+   "discogsId": 0,
+   "title": "Let's Do It",
+   "artist": "Nechie",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/7f/03/b27f0399-03ba-0687-c2b3-ad0852888129/075679544889.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Let's Do It",
+     "artist": "Nechie",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 14
+  "modern": 15
  }
 }
