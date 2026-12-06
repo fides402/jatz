@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T12:26:04Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d8350243",
+   "discogsId": 8350243,
+   "title": "Last Tango In Paris",
+   "artist": "Gato Barbieri",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "United Artists Records",
+   "country": "Greece",
+   "styles": [
+    "Contemporary Jazz",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/m7gdgSUuBWN1_zLSL_uZJgekytxqZXwT3bSn4mTvzl0/rs:fit/g:sm/q:90/h:600/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTAy/NDMtMTUxNzgxNDEz/MC03MDQ5LmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 2,
+   "score": 0.5678,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Last Tango In Paris - Tango",
+     "artist": "Gato Barbieri",
+     "duration": "3:32"
+    },
+    {
+     "position": "A2",
+     "title": "Jeanne",
+     "artist": "Gato Barbieri",
+     "duration": "2:34"
+    },
+    {
+     "position": "A3",
+     "title": "Girl In Black - Tango (Para Mi Negra)",
+     "artist": "Gato Barbieri",
+     "duration": "2:06"
+    },
+    {
+     "position": "A4",
+     "title": "Last Tango In Paris - Ballad",
+     "artist": "Gato Barbieri",
+     "duration": "3:43"
+    },
+    {
+     "position": "A5",
+     "title": "Fake Ophelia",
+     "artist": "Gato Barbieri",
+     "duration": "2:57"
+    },
+    {
+     "position": "A6",
+     "title": "Picture In The Rain",
+     "artist": "Gato Barbieri",
+     "duration": "1:51"
+    },
+    {
+     "position": "B1",
+     "title": "Return - Tango (La Vuelta)",
+     "artist": "Gato Barbieri",
+     "duration": "3:04"
+    },
+    {
+     "position": "B2",
+     "title": "It's Over",
+     "artist": "Gato Barbieri",
+     "duration": "3:15"
+    },
+    {
+     "position": "B3",
+     "title": "Goodbye (Un Largo Adios)",
+     "artist": "Gato Barbieri",
+     "duration": "2:32"
+    },
+    {
+     "position": "B4",
+     "title": "Why Did She Choose You?",
+     "artist": "Gato Barbieri",
+     "duration": "3:00"
+    },
+    {
+     "position": "B5",
+     "title": "Last Tango In Paris - Jazz Waltz",
+     "artist": "Gato Barbieri",
+     "duration": "5:44"
+    }
+   ]
+  },
+  {
+   "id": "d23860100",
+   "discogsId": 23860100,
+   "title": "The Blues And The Abstract Truth",
+   "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+   "year": 1976,
+   "era": "VINTAGE",
+   "label": "ABC Impulse!",
+   "country": "Japan",
+   "styles": [
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/90g2KQRhprbIQU-0uEUX4gL5fIy2cRrk4wwNuQn2-cE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODYw/MTAwLTE2NjQyOTky/ODMtODUxOC5qcGVn.jpeg",
+   "ratingAvg": 4.75,
+   "ratingCount": 4,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Recorded 23 February, 1961.\n\nReleased with a beige obi, an insert, and a \"jazz '76-'77\" fold-out catalogue insert.\n\nSimilar pressing with orange obi: [r=6646158].",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Stolen Moments",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "8:45"
+    },
+    {
+     "position": "A2",
+     "title": "Hoe Down",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "4:43"
+    },
+    {
+     "position": "A3",
+     "title": "Cascades",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "5:30"
+    },
+    {
+     "position": "B1",
+     "title": "Yearnin'",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "6:20"
+    },
+    {
+     "position": "B2",
+     "title": "Butch And Butch",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "4:35"
+    },
+    {
+     "position": "B3",
+     "title": "Teenie's Blues",
+     "artist": "Oliver Nelson & Paul Chambers & Eric Dolphy & Bill Evans & Roy Haynes & Freddie Hubbard",
+     "duration": "6:31"
+    }
+   ]
+  },
+  {
+   "id": "d32977281",
+   "discogsId": 32977281,
+   "title": "Oleo",
+   "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+   "year": 1976,
+   "era": "VINTAGE",
+   "label": "Discophon",
+   "country": "Spain",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/DEO8GO_XUvXWZ9roLAzNsU_GEaI4YaK_S3mg6GB6coM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTc3/MjgxLTE3MzgwODU1/MDMtNjUyMy5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Runouts are stamped",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Weaver Of Dreams",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "I Want A Little Girl",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Invitation",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "I Remember Clifford",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Oleo",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "St. Thomas",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "No Greater Love",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Lushlife",
+     "artist": "The Lee Konitz Trio & Dick Katz & Wilbur Little",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d33953073",
+   "discogsId": 33953073,
+   "title": "Nevermind Tomorrow",
+   "artist": "Manuel Valera Trio",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Mavo Records",
+   "country": "US",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/fwbQs5PAhpTsRzL1zVz1UXaJbvIB09UR_oqWROnH8Z8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTUz/MDczLTE3NDY5ODU2/NzktODk4NC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5888,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Questar",
+     "artist": "Manuel Valera Trio",
+     "duration": "6:15"
+    },
+    {
+     "position": "2",
+     "title": "Segment",
+     "artist": "Manuel Valera Trio",
+     "duration": "5:25"
+    },
+    {
+     "position": "3",
+     "title": "Duende",
+     "artist": "Manuel Valera Trio",
+     "duration": "4:27"
+    },
+    {
+     "position": "4",
+     "title": "Nevermind Tomorrow",
+     "artist": "Manuel Valera Trio",
+     "duration": "4:53"
+    },
+    {
+     "position": "5",
+     "title": "Forma Nueva",
+     "artist": "Manuel Valera Trio",
+     "duration": "4:46"
+    },
+    {
+     "position": "6",
+     "title": "Searching",
+     "artist": "Manuel Valera Trio",
+     "duration": "5:48"
+    },
+    {
+     "position": "7",
+     "title": "December",
+     "artist": "Manuel Valera Trio",
+     "duration": "4:21"
+    },
+    {
+     "position": "8",
+     "title": "New Waltz",
+     "artist": "Manuel Valera Trio",
+     "duration": "5:29"
+    }
+   ]
+  },
+  {
+   "id": "d37765509",
+   "discogsId": 37765509,
+   "title": "Sydney Reunion",
+   "artist": "Indra Lesmana",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "Inline Music (2)",
+   "country": "Indonesia",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/pq2B--UeqFQR0Z-t_mVERwgvFaC9mqIeh7deOQo49-A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzY1/NTA5LTE3ODI4OTQ0/ODgtMjM5Ny5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.5562,
+   "vibe": 52,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Fairlight",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "View From A Canoe",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "A Time For Everything",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Prism",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Cloud Of Thoughts",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "A Night Indonesia",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Falling In March",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Pelogic",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Sun Up",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Woodland (Song For Keith)",
+     "artist": "Indra Lesmana",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
