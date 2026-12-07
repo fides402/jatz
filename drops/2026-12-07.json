@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T14:03:06Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d3406408",
+   "discogsId": 3406408,
+   "title": "Jankowskinetik",
+   "artist": "Horst Jankowski Quartett",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "MPS Records",
+   "country": "UK",
+   "styles": [
+    "Contemporary Jazz",
+    "Soul-Jazz",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/0bDNtzOtPhKz3WNxhs7ZQpWv3AfD_DCuMLTedI9lFKs/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDY0/MDgtMTQ5NDUwNDA3/OC01Njk2LmpwZWc.jpeg",
+   "ratingAvg": 3.83,
+   "ratingCount": 6,
+   "score": 0.6397,
+   "vibe": 72,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "MCPS\nChappell\n℗ 1972",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Zeroccasion",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "4:12"
+    },
+    {
+     "position": "A2",
+     "title": "Satin Doll",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "2:50"
+    },
+    {
+     "position": "A3",
+     "title": "Falling In Love With You",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "4:15"
+    },
+    {
+     "position": "A4",
+     "title": "I've Got You Under My Skin",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "3:50"
+    },
+    {
+     "position": "A5",
+     "title": "Lady Eva",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "3:30"
+    },
+    {
+     "position": "B1",
+     "title": "Speech Craft",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "5:55"
+    },
+    {
+     "position": "B2",
+     "title": "Out'n Ground",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "2:40"
+    },
+    {
+     "position": "B3",
+     "title": "No Troubles At All",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "4:45"
+    },
+    {
+     "position": "B4",
+     "title": "Black Flower",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "5:15"
+    },
+    {
+     "position": "B5",
+     "title": "Please Don't Talk About Me",
+     "artist": "Horst Jankowski Quartett",
+     "duration": "3:45"
+    }
+   ]
+  },
+  {
+   "id": "d1878409",
+   "discogsId": 1878409,
+   "title": "Northern Windows",
+   "artist": "Hampton Hawes",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "Prestige",
+   "country": "US",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/rIKUMywXN8wa3-Ul4GEps8rvuOnye_BptNTiXMVGRNw/rs:fit/g:sm/q:90/h:360/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzg0/MDktMTI0OTY0Mjg4/Ny5qcGVn.jpeg",
+   "ratingAvg": 4.55,
+   "ratingCount": 49,
+   "score": 0.6019,
+   "vibe": 63,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded July 1974; mixed August, September 1974 (Fantasy Studios, Berkeley, CA)",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Sierra Morena",
+     "artist": "Hampton Hawes",
+     "duration": "3:52"
+    },
+    {
+     "position": "A2",
+     "title": "Go Down Moses",
+     "artist": "Hampton Hawes",
+     "duration": "6:29"
+    },
+    {
+     "position": "A3",
+     "title": "Bach",
+     "artist": "Hampton Hawes",
+     "duration": "2:59"
+    },
+    {
+     "position": "B1",
+     "title": "Web",
+     "artist": "Hampton Hawes",
+     "duration": "3:32"
+    },
+    {
+     "position": "B2",
+     "title": "Tune Axle Grease",
+     "artist": "Hampton Hawes",
+     "duration": "5:05"
+    },
+    {
+     "position": "B3",
+     "title": "C & H Sugar",
+     "artist": "Hampton Hawes",
+     "duration": "11:36"
+    }
+   ]
+  },
+  {
+   "id": "d33188748",
+   "discogsId": 33188748,
+   "title": "The Beat Of Brazil",
+   "artist": "Sérgio Mendes",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Atlantic",
+   "country": "US",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/yyWenAQ8t6CM5n9p99yF_VavF-P8fo2wjiTdBIHYYZI/rs:fit/g:sm/q:90/h:426/w:442/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTg4/NzQ4LTE3Mzk5ODg1/MTEtMjUyOC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5631,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Publishing credits as shown on release artwork;\nTrack A1; Butterfield, BMI\nTrack A2; Corcovado, BMI\nTrack A3; Duchess, BMI\nTrack B1; Ipanema, BMI\nTrack B2; Duchess, BMI\nTrack B3; Cotillion, BMI\nTrack B4; Hollis, BMI\n\n\"1841 Broadway, New York\" labels in use by Atlantic 1968 - 1973. Latest records shown on the inner sleeve have been released in 1973, therefore this release most probably dates from 1973.\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Nana",
+     "artist": "Sérgio Mendes",
+     "duration": "2:22"
+    },
+    {
+     "position": "A2",
+     "title": "Amor Em Paz (Love In Peace)",
+     "artist": "Sérgio Mendes",
+     "duration": "2:54"
+    },
+    {
+     "position": "A3",
+     "title": "Garota De Ipanema (The Girl From Ipanema)",
+     "artist": "Sérgio Mendes",
+     "duration": "3:18"
+    },
+    {
+     "position": "A4",
+     "title": "Coisa No.2",
+     "artist": "Sérgio Mendes",
+     "duration": "2:45"
+    },
+    {
+     "position": "A5",
+     "title": "Primitivo",
+     "artist": "Sérgio Mendes",
+     "duration": "4:04"
+    },
+    {
+     "position": "B1",
+     "title": "Ela É Carioca (She's A Carioca)",
+     "artist": "Sérgio Mendes",
+     "duration": "2:25"
+    },
+    {
+     "position": "B2",
+     "title": "Corcovado",
+     "artist": "Sérgio Mendes",
+     "duration": "4:10"
+    },
+    {
+     "position": "B3",
+     "title": "Noa Noa",
+     "artist": "Sérgio Mendes",
+     "duration": "2:21"
+    },
+    {
+     "position": "B4",
+     "title": "Desafinado",
+     "artist": "Sérgio Mendes",
+     "duration": "3:18"
+    },
+    {
+     "position": "B5",
+     "title": "Neurótico",
+     "artist": "Sérgio Mendes",
+     "duration": "2:23"
+    }
+   ]
+  },
+  {
+   "id": "d18612610",
+   "discogsId": 18612610,
+   "title": "Colour Yes",
+   "artist": "Matthew Halsall",
+   "year": 2021,
+   "era": "MODERN",
+   "label": "Gondwana Records",
+   "country": "UK",
+   "styles": [
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/m0OnntmaXhNKsBi3F4Xi3iVDcm_iReCHXyFFcKQkP2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjEy/NjEwLTE2MjAzMTAw/MzUtODQ0Ni5qcGVn.jpeg",
+   "ratingAvg": 4.59,
+   "ratingCount": 27,
+   "score": 0.5705,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Deluxe double vinyl printed in thick reverse board sleeves with silver block letter foiling, plus two printed inner sleeves. Download code included.\n\nDesigned by Ian Anderson for The Designers Republic featuring artwork by Formworks Studio. ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Colour Yes",
+     "artist": "Matthew Halsall",
+     "duration": "8:40"
+    },
+    {
+     "position": "A2",
+     "title": "Together",
+     "artist": "Matthew Halsall",
+     "duration": "11:09"
+    },
+    {
+     "position": "B3",
+     "title": "I've Found Joy",
+     "artist": "Matthew Halsall",
+     "duration": "5:37"
+    },
+    {
+     "position": "B4",
+     "title": "Mudita",
+     "artist": "Matthew Halsall",
+     "duration": "5:22"
+    },
+    {
+     "position": "B5",
+     "title": "Me And You",
+     "artist": "Matthew Halsall",
+     "duration": "6:43"
+    },
+    {
+     "position": "C6",
+     "title": "I've Been Here Before",
+     "artist": "Matthew Halsall",
+     "duration": "6:43"
+    },
+    {
+     "position": "D7",
+     "title": "It's What We Do (Bonus Track)",
+     "artist": "Matthew Halsall",
+     "duration": "13:09"
+    },
+    {
+     "position": "D8",
+     "title": "Ai (Bonus Track)",
+     "artist": "Matthew Halsall",
+     "duration": "7:43"
+    }
+   ]
+  },
+  {
+   "id": "d29904157",
+   "discogsId": 29904157,
+   "title": "Tex Book Tenor",
+   "artist": "Booker Ervin",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Blue Note",
+   "country": "Worldwide",
+   "styles": [
+    "Post Bop",
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/jrY-7zCiuwVetoLdsUzk5KEeAoTX3IvjSBn1gsi_nhY/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTA0/MTU3LTE3MDk4MDcz/NTYtNzcxMy5qcGVn.jpeg",
+   "ratingAvg": 4.7,
+   "ratingCount": 183,
+   "score": 0.5651,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded on May 24, 1968 at Van Gelder Studios, Englewood Cliffs, New Jersey.\n\nA Blue Note Records release; ℗ 2005 © 2024 Capitol Records, LLC.\nDistributed by Universal Music Enterprises, a Divison of UMG Recordings, Inc. \nBlue Note® is a registered trademark of Capitol Records, LLC. \n\nSealed in perforated bag with hype sticker.\n\nRunouts are etched.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Gichi",
+     "artist": "Booker Ervin",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Den Tex",
+     "artist": "Booker Ervin",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "In A Capricornian Way",
+     "artist": "Booker Ervin",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Lynn's Tune",
+     "artist": "Booker Ervin",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "204",
+     "artist": "Booker Ervin",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
