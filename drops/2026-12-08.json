@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T15:26:12Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d7029311",
+   "discogsId": 7029311,
+   "title": "Back To The Roots",
+   "artist": "Ramsey Lewis",
+   "year": 1971,
+   "era": "VINTAGE",
+   "label": "Cadet",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/wRjvvMpXor2BW993ixJTvMGcz3csmUaDPiQn09Ijm8s/rs:fit/g:sm/q:90/h:600/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjkz/MTEtMTUwMzQyNjQ2/NC04ODc0LmpwZWc.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6529,
+   "vibe": 76,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Candida",
+     "artist": "Ramsey Lewis",
+     "duration": "2:59"
+    },
+    {
+     "position": "A2",
+     "title": "We've Only Just Begun",
+     "artist": "Ramsey Lewis",
+     "duration": "3:58"
+    },
+    {
+     "position": "A3",
+     "title": "Back To The Roots",
+     "artist": "Ramsey Lewis",
+     "duration": "3:02"
+    },
+    {
+     "position": "A4",
+     "title": "Love Now On",
+     "artist": "Ramsey Lewis",
+     "duration": "5:07"
+    },
+    {
+     "position": "A5",
+     "title": "Fool On The Hill",
+     "artist": "Ramsey Lewis",
+     "duration": "6:05"
+    },
+    {
+     "position": "B1",
+     "title": "SInce I Fell For You",
+     "artist": "Ramsey Lewis",
+     "duration": "3:03"
+    },
+    {
+     "position": "B2",
+     "title": "Up In Yonder",
+     "artist": "Ramsey Lewis",
+     "duration": "4:37"
+    },
+    {
+     "position": "B3",
+     "title": "Crescent Noon",
+     "artist": "Ramsey Lewis",
+     "duration": "4:33"
+    },
+    {
+     "position": "B4",
+     "title": "He Ain't Heavy, He's My Brother",
+     "artist": "Ramsey Lewis",
+     "duration": "7:02"
+    }
+   ]
+  },
+  {
+   "id": "d18577363",
+   "discogsId": 18577363,
+   "title": "The Message",
+   "artist": "Illinois Jacquet",
+   "year": 1975,
+   "era": "VINTAGE",
+   "label": "Cadet",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/YMIBwLki8F-QQmaKCyMw0_FnDqZa8gM--Szro0eaKjk/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTc3/MzYzLTE2MjAwNjkz/NTUtNTE3MS5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.59,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded: Van Gelder Studios, Englewood Cliffs, New Jersey, 5/7 & 8, 1963 \nA division of All Platinum Record Group.\nYellow & pink label\nPressed by Keel Mfg. Corp. denoted by Union Jack stamp in runouts.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Message",
+     "artist": "Illinois Jacquet",
+     "duration": "3:45"
+    },
+    {
+     "position": "A2",
+     "title": "Wild Man",
+     "artist": "Illinois Jacquet",
+     "duration": "5:00"
+    },
+    {
+     "position": "A3",
+     "title": "Bassoon Blues",
+     "artist": "Illinois Jacquet",
+     "duration": "3:50"
+    },
+    {
+     "position": "A4",
+     "title": "On Broadway",
+     "artist": "Illinois Jacquet",
+     "duration": "4:00"
+    },
+    {
+     "position": "B1",
+     "title": "Like Young",
+     "artist": "Illinois Jacquet",
+     "duration": "4:00"
+    },
+    {
+     "position": "B2",
+     "title": "Turnpike",
+     "artist": "Illinois Jacquet",
+     "duration": "5:45"
+    },
+    {
+     "position": "B3",
+     "title": "Bonita",
+     "artist": "Illinois Jacquet",
+     "duration": "5:40"
+    }
+   ]
+  },
+  {
+   "id": "d5778008",
+   "discogsId": 5778008,
+   "title": "Alivemutherforya",
+   "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "CBS",
+   "country": "South Africa",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/NLoSgnRxH0YwZoyq-PpELEOJxArW0gVSSMLHVX0jEtQ/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Nzgw/MDgtMTQ5ODgzMTI2/MS01MjA1LmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.5875,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Mixed at CBS Recording Studios, NYC, except \"Bahama Mama\" mixed at Cherokee Studios, Los Angeles.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "\"Anteres\" - The Star",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "5:23"
+    },
+    {
+     "position": "A2",
+     "title": "Bahama Mama",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "8:35"
+    },
+    {
+     "position": "A3",
+     "title": "Shadows",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "7:45"
+    },
+    {
+     "position": "B1",
+     "title": "Some Punk Funk",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "4:21"
+    },
+    {
+     "position": "B2",
+     "title": "Spindrift",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "7:20"
+    },
+    {
+     "position": "B3",
+     "title": "On A Magic Carpet Ride",
+     "artist": "Billy Cobham & Steve Khan & Alphonso Johnson & Tom Scott",
+     "duration": "7:10"
+    }
+   ]
+  },
+  {
+   "id": "d32131614",
+   "discogsId": 32131614,
+   "title": "Mirror Mirror",
+   "artist": "Olli Ahvenlahti",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "We Jazz",
+   "country": "Worldwide",
+   "styles": [
+    "Contemporary Jazz",
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/45YEdict7z4J4fzpVjJ02c9aqfnjUs2lJkKfqOjBh2A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTMx/NjE0LTE3MzAxMzE0/NDctNzk3OS5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.5538,
+   "vibe": 51,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded at E-Studio Söderkulla in September & October 2023.\n\nWhite label test pressing. A handful of copies were signed by Olli Ahvenlahti.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Mirror Mirror",
+     "artist": "Olli Ahvenlahti",
+     "duration": "5:59"
+    },
+    {
+     "position": "A2",
+     "title": "Paint It Blue",
+     "artist": "Olli Ahvenlahti",
+     "duration": "5:16"
+    },
+    {
+     "position": "A3",
+     "title": "For Dizzy and Lionel",
+     "artist": "Olli Ahvenlahti",
+     "duration": "4:51"
+    },
+    {
+     "position": "A4",
+     "title": "A House In Montagnola",
+     "artist": "Olli Ahvenlahti",
+     "duration": "5:48"
+    },
+    {
+     "position": "B1",
+     "title": "The Opening Game",
+     "artist": "Olli Ahvenlahti",
+     "duration": "5:58"
+    },
+    {
+     "position": "B2",
+     "title": "Rhythm and Rhymes",
+     "artist": "Olli Ahvenlahti",
+     "duration": "5:02"
+    },
+    {
+     "position": "B3",
+     "title": "The Redwood Story",
+     "artist": "Olli Ahvenlahti",
+     "duration": "4:09"
+    },
+    {
+     "position": "B4",
+     "title": "Bedtime Snack",
+     "artist": "Olli Ahvenlahti",
+     "duration": "6:11"
+    }
+   ]
+  },
+  {
+   "id": "d30188141",
+   "discogsId": 30188141,
+   "title": "Hear, Sense and Feel",
+   "artist": "The Awakening",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Real Gone Music",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/oTf9rgjNCmzK83_tFzvfSReqmGHOX8kmHVwFxgUPfdM/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTg4/MTQxLTE3MTEzMDk2/NjktODA5OS5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 3,
+   "score": 0.5383,
+   "vibe": 47,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Wax Mage Edition /25",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Awakening - Prologue Spring Thing",
+     "artist": "The Awakening",
+     "duration": "9:36"
+    },
+    {
+     "position": "A2",
+     "title": "When Will It Ever End",
+     "artist": "The Awakening",
+     "duration": "7:16"
+    },
+    {
+     "position": "A3",
+     "title": "Convulsions",
+     "artist": "The Awakening",
+     "duration": "6:37"
+    },
+    {
+     "position": "B1",
+     "title": "Kera's Dance",
+     "artist": "The Awakening",
+     "duration": "10:05"
+    },
+    {
+     "position": "B2",
+     "title": "Jupiter",
+     "artist": "The Awakening",
+     "duration": "7:33"
+    },
+    {
+     "position": "B3",
+     "title": "Brand New Feeling",
+     "artist": "The Awakening",
+     "duration": "5:50"
+    },
+    {
+     "position": "B4",
+     "title": "Awakening - Epilogue",
+     "artist": "The Awakening",
+     "duration": "1:06"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
