@@ -1,0 +1,40 @@
+{
+ "date": "2026-W50",
+ "generatedAt": "2026-12-08T03:23:21Z",
+ "profile": "rap",
+ "albums": [
+  {
+   "id": "rap-deezer-4454015041",
+   "discogsId": 0,
+   "title": "Swag Disease",
+   "artist": "PlaqueBoyMax",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/fd4c91ed46264f59ca6e27e1c1f1045b/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Swag Disease",
+     "artist": "PlaqueBoyMax",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  }
+ ],
+ "counts": {
+  "vintage": 0,
+  "modern": 1
+ }
+}
