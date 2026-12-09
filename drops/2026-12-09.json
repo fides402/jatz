@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T17:14:49Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d18100684",
+   "discogsId": 18100684,
+   "title": "John Coltrane And Johnny Hartman",
+   "artist": "John Coltrane & Johnny Hartman",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Impulse!",
+   "country": "Japan",
+   "styles": [
+    "Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/xpMUdRkvHWsAeQ7AhJUYz5vU3C_3XniMQOCZSrnEqNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTAw/Njg0LTE2MTcyNjA5/OTktMzUwOC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 3,
+   "score": 0.7065,
+   "vibe": 89,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded March 7, 1963\n\nGatefold comes with obi and lp-sized insert with Japanese liner notes and English lyrics.\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "They Say It's Wonderful",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "5:15"
+    },
+    {
+     "position": "A2",
+     "title": "Dedicated To You",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "5:27"
+    },
+    {
+     "position": "A3",
+     "title": "My One And Only Love",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "4:50"
+    },
+    {
+     "position": "B1",
+     "title": "Lush Life",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "5:20"
+    },
+    {
+     "position": "B2",
+     "title": "You Are Too Beautiful",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "5:32"
+    },
+    {
+     "position": "B3",
+     "title": "Autumn Serenade",
+     "artist": "John Coltrane & Johnny Hartman",
+     "duration": "4:11"
+    }
+   ]
+  },
+  {
+   "id": "d8046872",
+   "discogsId": 8046872,
+   "title": "I'm Glad To Be In San Francisco (Part 1 & 2)",
+   "artist": "Joan Adams",
+   "year": 1969,
+   "era": "VINTAGE",
+   "label": "Boola-Boola Records",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/FvtBc_Jb2sn_Ofb7DVMAaaaI22bL4cLzOoYRPjHiJt4/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNDY4/NzItMTQ1NDExNzgy/MS05OTExLmpwZWc.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6214,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Produced by Boola Boola Rec.",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "I'm Glad To Be In San Francisco (Part 1)",
+     "artist": "Joan Adams",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "I'm Glad To Be In San Francisco (Part 2)",
+     "artist": "Joan Adams",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d2362176",
+   "discogsId": 2362176,
+   "title": "The Boss Is Back!",
+   "artist": "Gene Ammons",
+   "year": 1970,
+   "era": "VINTAGE",
+   "label": "Prestige",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/0Cb4c_8BNJ6tcvzmRtV02b5z37r5b3Yuznk85KssisI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjIx/NzYtMTU5OTA4NDI5/OC0xMjMwLmpwZWc.jpeg",
+   "ratingAvg": 4.28,
+   "ratingCount": 61,
+   "score": 0.5976,
+   "vibe": 62,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "PR 7739 is located on the front cover.\n7739 is located on the back cover.\nPRST 7739 is located on the center labels.\n\nDark blue labels with silver print, 203 S. Washington Ave address.\n\nRunouts are etched except for \"VAN GELDER.\"\n\nRecorded at Van Gelder Studios, Englewood Cliffs, NJ, on November 11 (A3) and November 10, 1969 (all others)",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Jungle Boss",
+     "artist": "Gene Ammons",
+     "duration": "5:35"
+    },
+    {
+     "position": "A2",
+     "title": "I Wonder",
+     "artist": "Gene Ammons",
+     "duration": "7:55"
+    },
+    {
+     "position": "A3",
+     "title": "Feeling Good",
+     "artist": "Gene Ammons",
+     "duration": "5:40"
+    },
+    {
+     "position": "B1",
+     "title": "Tastin' The Jug",
+     "artist": "Gene Ammons",
+     "duration": "7:20"
+    },
+    {
+     "position": "B2",
+     "title": "Here's That Rainy Day",
+     "artist": "Gene Ammons",
+     "duration": "6:00"
+    },
+    {
+     "position": "B3",
+     "title": "Madame Queen",
+     "artist": "Gene Ammons",
+     "duration": "6:45"
+    }
+   ]
+  },
+  {
+   "id": "d23713757",
+   "discogsId": 23713757,
+   "title": "Straight Ahead",
+   "artist": "Abbey Lincoln",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "Candid",
+   "country": "US",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/Da1jN049HiB-uDMC3lSQ1s_Tm9TakjwrzeDOOnu-yCE/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzEz/NzU3LTE2NTYzNzEx/ODUtOTE3OS5qcGVn.jpeg",
+   "ratingAvg": 4.39,
+   "ratingCount": 41,
+   "score": 0.6347,
+   "vibe": 71,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "[From cover back]\nCandid Records, LLC.\nRecorded at Nola Penthouse Sound Studios, New York February 22, 1961\n℗ 1961, © 2022 Candid Records, LLC [...] Made in U.S.A.\n{Publishers}\nA1, A3, B4 <> Melotone Music, Inc. - BMI\nA2, B3 <> Totem Music, Inc. - BMI\nB1 <> Bar-Thel Music Corp. - BMI\nB2 <> E.B. Marks Music Corp. - BMI\n\n[From labels]\nCandid Records, Inc.\n℗ 1961, © 2022 Candid Records, LLC [...] Made in U.S.A.\n\n[From hype sticker]\nRemastered by Bernie Grundman From Original Master Tapes\n180 Gram Vinyl\n\nTip-on jacket and plain white poly-lined inner sleeve.\n\nFirst catalog number appears on front ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Straight Ahead",
+     "artist": "Abbey Lincoln",
+     "duration": "5:18"
+    },
+    {
+     "position": "A2",
+     "title": "When Malindy Sings",
+     "artist": "Abbey Lincoln",
+     "duration": "4:00"
+    },
+    {
+     "position": "A3",
+     "title": "In The Red",
+     "artist": "Abbey Lincoln",
+     "duration": "8:23"
+    },
+    {
+     "position": "B1",
+     "title": "Blue Monk",
+     "artist": "Abbey Lincoln",
+     "duration": "6:32"
+    },
+    {
+     "position": "B2",
+     "title": "Left Alone",
+     "artist": "Abbey Lincoln",
+     "duration": "6:42"
+    },
+    {
+     "position": "B3",
+     "title": "African Lady",
+     "artist": "Abbey Lincoln",
+     "duration": "3:42"
+    },
+    {
+     "position": "B4",
+     "title": "Retribution",
+     "artist": "Abbey Lincoln",
+     "duration": "3:45"
+    }
+   ]
+  },
+  {
+   "id": "d12482598",
+   "discogsId": 12482598,
+   "title": "I. O. U. Live",
+   "artist": "Allan Holdsworth",
+   "year": 2018,
+   "era": "MODERN",
+   "label": "Gen (3)",
+   "country": "Japan",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/08zJxjF3zjR_7EX699NAlynQ2134zxdX0MBPX7-qTgM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDgy/NTk4LTE1MzYxNjc2/NTUtODUwOS5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5562,
+   "vibe": 52,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Road Games",
+     "artist": "Allan Holdsworth",
+     "duration": "4:18"
+    },
+    {
+     "position": "2",
+     "title": "White Line",
+     "artist": "Allan Holdsworth",
+     "duration": "7:53"
+    },
+    {
+     "position": "3",
+     "title": "Panic Station",
+     "artist": "Allan Holdsworth",
+     "duration": "3:31"
+    },
+    {
+     "position": "4",
+     "title": "Letters Of Marque",
+     "artist": "Allan Holdsworth",
+     "duration": "5:18"
+    },
+    {
+     "position": "5",
+     "title": "Material Real",
+     "artist": "Allan Holdsworth",
+     "duration": "7:27"
+    },
+    {
+     "position": "6",
+     "title": "Metal Fatigue",
+     "artist": "Allan Holdsworth",
+     "duration": "4:46"
+    },
+    {
+     "position": "7",
+     "title": "Where Is One",
+     "artist": "Allan Holdsworth",
+     "duration": "7:32"
+    },
+    {
+     "position": "8",
+     "title": "The Things You See",
+     "artist": "Allan Holdsworth",
+     "duration": "6:20"
+    },
+    {
+     "position": "9",
+     "title": "Was There (Something)",
+     "artist": "Allan Holdsworth",
+     "duration": "5:31"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
