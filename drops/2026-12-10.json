@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T18:47:57Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d10947895",
+   "discogsId": 10947895,
+   "title": "Charles Lloyd In Europe",
+   "artist": "Charles Lloyd",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Atlantic",
+   "country": "US",
+   "styles": [
+    "Post Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/MlKk0q5RBZBICaC2ZdBAa_uNgOrhxE_gNJk00vCYTxg/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTQ3/ODk1LTE1MDcwMjI1/MTktNDUzNS5qcGVn.jpeg",
+   "ratingAvg": 4.25,
+   "ratingCount": 12,
+   "score": 0.6795,
+   "vibe": 82,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded in concert at Aulaen Hall, Oslo, Norway.\n\nConcert produced by Leon Jarner in association with Nor-Disc.\n\nSimilar to [r519416] which specifies the pressing location in the label matrix with a 2-character code. This version does not.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Tagore",
+     "artist": "Charles Lloyd",
+     "duration": "9:48"
+    },
+    {
+     "position": "A2",
+     "title": "Karma",
+     "artist": "Charles Lloyd",
+     "duration": "3:44"
+    },
+    {
+     "position": "A3",
+     "title": "Little Anahid's Day",
+     "artist": "Charles Lloyd",
+     "duration": "6:13"
+    },
+    {
+     "position": "B1",
+     "title": "Manhattan Carousel",
+     "artist": "Charles Lloyd",
+     "duration": "8:40"
+    },
+    {
+     "position": "B2",
+     "title": "European Fantasy",
+     "artist": "Charles Lloyd",
+     "duration": "5:26"
+    },
+    {
+     "position": "B3",
+     "title": "Hej Da! (Hey Daw)",
+     "artist": "Charles Lloyd",
+     "duration": "2:46"
+    }
+   ]
+  },
+  {
+   "id": "d30442271",
+   "discogsId": 30442271,
+   "title": "Master Grady Tate",
+   "artist": "Grady Tate",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "ABC Impulse!",
+   "country": "US",
+   "styles": [
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/yvZJXxgbtMGdonvPWRIcft4XAz8gC4uQ0LQHn5dNp_I/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQy/MjcxLTE3MTM1Mzc4/NzktMzczNS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.6284,
+   "vibe": 70,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Differently",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Ain't No Love In The Heart Of The City",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "The Hungry Years",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Dream Love",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Funniculi Funnicula",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "I Don't Know How To Love",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Give A Little Bit",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Without The One I Love",
+     "artist": "Grady Tate",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "A Song Of Life",
+     "artist": "Grady Tate",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d1618214",
+   "discogsId": 1618214,
+   "title": "No Time Left",
+   "artist": "Chico Freeman Quartet",
+   "year": 1979,
+   "era": "VINTAGE",
+   "label": "Black Saint",
+   "country": "Italy",
+   "styles": [
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/Z0_tbXHuk-K8m9c-o_9yClL7s1HYriIYhATPe4AmwAs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTgy/MTQtMTQ3NTg4MTQy/My0zNDczLmpwZWc.jpeg",
+   "ratingAvg": 4.35,
+   "ratingCount": 20,
+   "score": 0.6109,
+   "vibe": 65,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded June 8 and 9, 1979, at Fontana Studios, Milano.\nMade in Italy\n\nCover variation.\n\nRuouts are stamped.\n",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "No Time Left",
+     "artist": "Chico Freeman Quartet",
+     "duration": "17:49"
+    },
+    {
+     "position": "B1",
+     "title": "Uhmla",
+     "artist": "Chico Freeman Quartet",
+     "duration": "12:26"
+    },
+    {
+     "position": "B2",
+     "title": "Circle",
+     "artist": "Chico Freeman Quartet",
+     "duration": "5:14"
+    }
+   ]
+  },
+  {
+   "id": "d33993357",
+   "discogsId": 33993357,
+   "title": "Musicmagic",
+   "artist": "Return To Forever",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "Floating World",
+   "country": "Europe",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/Bhw4dnwOUVH-2bYceA-r7ihacO7I_9eRctYQF3YRcEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTkz/MzU3LTE3ODI0NzM3/NTEtMTg3My5qcGVn.jpeg",
+   "ratingAvg": 4.8,
+   "ratingCount": 5,
+   "score": 0.6606,
+   "vibe": 78,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Musician",
+     "artist": "Return To Forever",
+     "duration": "7:11"
+    },
+    {
+     "position": "A2",
+     "title": "Hello Again",
+     "artist": "Return To Forever",
+     "duration": "3:49"
+    },
+    {
+     "position": "A3",
+     "title": "Musicmagic",
+     "artist": "Return To Forever",
+     "duration": "11:02"
+    },
+    {
+     "position": "B1",
+     "title": "So Long Mickey Mouse",
+     "artist": "Return To Forever",
+     "duration": "6:08"
+    },
+    {
+     "position": "B2",
+     "title": "Do You Ever",
+     "artist": "Return To Forever",
+     "duration": "3:58"
+    },
+    {
+     "position": "B3",
+     "title": "The Endless Night",
+     "artist": "Return To Forever",
+     "duration": "9:41"
+    }
+   ]
+  },
+  {
+   "id": "d18203965",
+   "discogsId": 18203965,
+   "title": "The Same But Different",
+   "artist": "Stephi Zimmermann Trio",
+   "year": 2018,
+   "era": "MODERN",
+   "label": "Unit Records (2)",
+   "country": "Switzerland",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Dlm6xll62a_SEV_IixlJgFgMs_vm0go2J4RF2JqD7AQ/rs:fit/g:sm/q:90/h:522/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjAz/OTY1LTE2MTc4Nzg5/NzktMjY1Mi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6313,
+   "vibe": 70,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded in June 2015",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Haunted Spot",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "7:35"
+    },
+    {
+     "position": "2",
+     "title": "Weird Little Thing",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "7:15"
+    },
+    {
+     "position": "3",
+     "title": "In The Wee Small Hours Of The Morning",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "8:15"
+    },
+    {
+     "position": "4",
+     "title": "Claras Waltz",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "5:20"
+    },
+    {
+     "position": "5",
+     "title": "Klagelied",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "5:15"
+    },
+    {
+     "position": "6",
+     "title": "The Same, But Different",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "5:15"
+    },
+    {
+     "position": "7",
+     "title": "Timanfaya",
+     "artist": "Stephi Zimmermann Trio",
+     "duration": "8:22"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
