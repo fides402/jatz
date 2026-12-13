@@ -1,6 +1,6 @@
 {
  "date": "2026-W50",
- "generatedAt": "2026-12-11T06:59:36Z",
+ "generatedAt": "2026-12-13T05:31:05Z",
  "profile": "rap",
  "albums": [
   {
@@ -471,10 +471,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-6837500115",
+   "discogsId": 0,
+   "title": "Okami",
+   "artist": "Zacari",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/d1/5d/71d15d7f-24f9-8e97-88fb-182a30630dec/711641358145.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Okami",
+     "artist": "Zacari",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-unresolved-3645961015515620816",
+   "discogsId": 0,
+   "title": "Parchment Paper (Take Over)",
+   "artist": "Sa-Roc",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.0,
+   "vibe": 0,
+   "confidence": "editorial-unresolved",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Parchment Paper (Take Over)",
+     "artist": "Sa-Roc",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 11
+  "modern": 13
  }
 }
