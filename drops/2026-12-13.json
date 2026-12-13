@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T18:18:12Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d36488092",
+   "discogsId": 36488092,
+   "title": "Greatest Hits",
+   "artist": "Wes Montgomery",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "A&M Records",
+   "country": "US",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/qbbuZ6ohqoBVOLd6tbgLCXhy3R854cgBgG4Ps3RaR98/rs:fit/g:sm/q:90/h:600/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDg4/MDkyLTE3NzA5NjI3/NjUtMzM0NC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.6069,
+   "vibe": 64,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Record Club Edition",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "A Day In The Life",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "I Say A Little Prayer",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Eleanor Rigby",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Yesterday",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "When A Man Loves A Woman",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "C1",
+     "title": "Scarborough Fair",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "C2",
+     "title": "Road Song",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "D1",
+     "title": "Georgia",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "D2",
+     "title": "Windy",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    },
+    {
+     "position": "D3",
+     "title": "Down Here On The Ground",
+     "artist": "Wes Montgomery",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d24761279",
+   "discogsId": 24761279,
+   "title": "Stairs! = ステアーズ",
+   "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+   "year": 1969,
+   "era": "VINTAGE",
+   "label": "CBS/Sony",
+   "country": "Japan",
+   "styles": [
+    "Free Jazz",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/hxp0Z-hivyo1dLvqrVmCMx7GPzNQ2ran7vA1JtlOZOU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzYx/Mjc5LTE2NjUyNTEz/OTUtNjA5OS5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Recorded 19-20 March 1967, Amsterdam\n\nReleased in 1969 at the earliest, as that date is mentioned in the liner notes.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Midas = マイダス",
+     "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+     "duration": "8:15"
+    },
+    {
+     "position": "A2",
+     "title": "Darn That Dream = ダーン・ザット・ドリーム",
+     "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+     "duration": "5:05"
+    },
+    {
+     "position": "A3",
+     "title": "Lady Penelope = レディ・ペネローペ",
+     "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+     "duration": "5:50"
+    },
+    {
+     "position": "B1",
+     "title": "Esma = エスマ",
+     "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+     "duration": "4:50"
+    },
+    {
+     "position": "B2",
+     "title": "Stairs = ステアーズ",
+     "artist": "The Theo Loevendie Three & The Theo Loevendie Three",
+     "duration": "11:20"
+    }
+   ]
+  },
+  {
+   "id": "d2591978",
+   "discogsId": 2591978,
+   "title": "No Problem",
+   "artist": "Chet Baker Quartet",
+   "year": 1980,
+   "era": "VINTAGE",
+   "label": "SteepleChase",
+   "country": "Denmark",
+   "styles": [
+    "Bop",
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/bLCFxIaHnWwCAhbG0c7TLQmPe0pV3MMgpmEDnXrMNiM/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTE5/NzgtMTI5MjEwOTI5/My5qcGVn.jpeg",
+   "ratingAvg": 4.71,
+   "ratingCount": 78,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "This version:\n- Label logo in top left quarter perimeter of the label.\n- Rosenborg laqcuer\n\nRecorded on October 2, 1979 at Sweet Silence Studios.\n\n©&℗ 1980 by SteepleChase Records\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "No Problem",
+     "artist": "Chet Baker Quartet",
+     "duration": "9:45"
+    },
+    {
+     "position": "A2",
+     "title": "Sultry Eve",
+     "artist": "Chet Baker Quartet",
+     "duration": "7:04"
+    },
+    {
+     "position": "A3",
+     "title": "Glad I Met Pat",
+     "artist": "Chet Baker Quartet",
+     "duration": "5:08"
+    },
+    {
+     "position": "B1",
+     "title": "Kiss Of Spain",
+     "artist": "Chet Baker Quartet",
+     "duration": "7:15"
+    },
+    {
+     "position": "B2",
+     "title": "The Fuzz",
+     "artist": "Chet Baker Quartet",
+     "duration": "6:05"
+    },
+    {
+     "position": "B3",
+     "title": "My Queen Is Home To Stay",
+     "artist": "Chet Baker Quartet",
+     "duration": "7:13"
+    }
+   ]
+  },
+  {
+   "id": "d30345974",
+   "discogsId": 30345974,
+   "title": "The Mood I'm In",
+   "artist": "Tony Hadley",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Revolver Records (3)",
+   "country": "Europe",
+   "styles": [
+    "Big Band",
+    "Swing",
+    "Smooth Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/stQOltYSgZH8RJTAMUgQBXcjFcHlR7mcg5sKdXZioh8/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzQ1/OTc0LTE3MTI2NDY1/MzQtMjYxOC5qcGVn.jpeg",
+   "ratingAvg": 3.5,
+   "ratingCount": 4,
+   "score": 0.6678,
+   "vibe": 79,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Touch Me",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Walk Of Shame",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Feeling Good",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "That's Life",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "One For My Baby",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "The Mood I'm In",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Just A Gigolo",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Bewitched, Bothered & Bewildered",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "I Wanna Be Around",
+     "artist": "Tony Hadley",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Wait For You",
+     "artist": "Tony Hadley",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d31503431",
+   "discogsId": 31503431,
+   "title": "Dreams Lost And Found",
+   "artist": "Halie Loren",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Victor Entertainment, Inc.",
+   "country": "Japan",
+   "styles": [
+    "Smooth Jazz",
+    "Vocal"
+   ],
+   "coverUrl": "https://i.discogs.com/Zkr9pQSMR-xcD2Sgqr7jAr1rW2gBD5Bz2tQ2vejYdpc/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTAz/NDMxLTE3MjM5MTYy/MjQtODMxNC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.6394,
+   "vibe": 72,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Packaged in a 6 panel digipack with clear tray, 24 page b/w lyrics (japanese/english) booklet, sticker of the cover and OBI..",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "For All We Know",
+     "artist": "Halie Loren",
+     "duration": "4:09"
+    },
+    {
+     "position": "2",
+     "title": "How High The Moon",
+     "artist": "Halie Loren",
+     "duration": "3:30"
+    },
+    {
+     "position": "3",
+     "title": "Dance Me To The End Of Love",
+     "artist": "Halie Loren",
+     "duration": "4:06"
+    },
+    {
+     "position": "4",
+     "title": "Sabor A Mí",
+     "artist": "Halie Loren",
+     "duration": "3:22"
+    },
+    {
+     "position": "5",
+     "title": "All I Want",
+     "artist": "Halie Loren",
+     "duration": "4:08"
+    },
+    {
+     "position": "6",
+     "title": "More",
+     "artist": "Halie Loren",
+     "duration": "3:37"
+    },
+    {
+     "position": "7",
+     "title": "C'est Le Printemps (Prélude)",
+     "artist": "Halie Loren",
+     "duration": "2:23"
+    },
+    {
+     "position": "8",
+     "title": "It Might As Well Be Spring",
+     "artist": "Halie Loren",
+     "duration": "3:02"
+    },
+    {
+     "position": "9",
+     "title": "All Night Long",
+     "artist": "Halie Loren",
+     "duration": "5:08"
+    },
+    {
+     "position": "10",
+     "title": "Stop This World",
+     "artist": "Halie Loren",
+     "duration": "3:49"
+    },
+    {
+     "position": "11",
+     "title": "The Fool On The Hill",
+     "artist": "Halie Loren",
+     "duration": "4:03"
+    },
+    {
+     "position": "12",
+     "title": "Under The Same Moon",
+     "artist": "Halie Loren",
+     "duration": "2:37"
+    },
+    {
+     "position": "13",
+     "title": "Sukiyaki (You Took Your Love Away From Me)",
+     "artist": "Halie Loren",
+     "duration": "3:57"
+    },
+    {
+     "position": "14",
+     "title": "I'll Be Seeing You",
+     "artist": "Halie Loren",
+     "duration": "2:53"
+    },
+    {
+     "position": "15",
+     "title": "Sukiyaki (You Took Your Love Away From Me) - Alternative Version",
+     "artist": "Halie Loren",
+     "duration": "3:40"
+    },
+    {
+     "position": "16",
+     "title": "Sabor A Mí - Alternative Version",
+     "artist": "Halie Loren",
+     "duration": "3:29"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
