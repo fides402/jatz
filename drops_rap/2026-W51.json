@@ -1,0 +1,69 @@
+{
+ "date": "2026-W51",
+ "generatedAt": "2026-12-14T04:52:01Z",
+ "profile": "rap",
+ "albums": [
+  {
+   "id": "rap-6844163227",
+   "discogsId": 0,
+   "title": "GEEK (:",
+   "artist": "DC THE DON",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/9a/bd/ea9abd05-0686-0a7f-d938-112a6f8fd147/711641503835.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "GEEK (:",
+     "artist": "DC THE DON",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-4458527142",
+   "discogsId": 0,
+   "title": "OUT DA MUD",
+   "artist": "Cochise",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/abce78794a2855833c10a5b0972348ae/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "OUT DA MUD",
+     "artist": "Cochise",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  }
+ ],
+ "counts": {
+  "vintage": 0,
+  "modern": 2
+ }
+}
