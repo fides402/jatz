@@ -1,0 +1,1502 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T20:08:57Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d29796211",
+   "discogsId": 29796211,
+   "title": "Un Hombre Y Una Mujer",
+   "artist": "Laurindo Almeida",
+   "year": 1971,
+   "era": "VINTAGE",
+   "label": "Capitol Records",
+   "country": "Mexico",
+   "styles": [
+    "Easy Listening",
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/N3B6DmugNu5WFJoe5Zmw_OxcI3pU9OXWcAdwwbSqOCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Nzk2/MjExLTE3MDc5MDUy/MzUtNDM2Ni5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6,
+   "vibe": 63,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "A Man And A Woman",
+     "artist": "Laurindo Almeida",
+     "duration": "2:20"
+    },
+    {
+     "position": "A2",
+     "title": "Call Me",
+     "artist": "Laurindo Almeida",
+     "duration": "3:03"
+    },
+    {
+     "position": "A3",
+     "title": "Michelle",
+     "artist": "Laurindo Almeida",
+     "duration": "2:21"
+    },
+    {
+     "position": "A4",
+     "title": "'Cause I Love Her",
+     "artist": "Laurindo Almeida",
+     "duration": "2:19"
+    },
+    {
+     "position": "A5",
+     "title": "Bluesette",
+     "artist": "Laurindo Almeida",
+     "duration": "2:38"
+    },
+    {
+     "position": "A6",
+     "title": "Here's That Rainy Day",
+     "artist": "Laurindo Almeida",
+     "duration": "3:24"
+    },
+    {
+     "position": "B1",
+     "title": "Secret Love",
+     "artist": "Laurindo Almeida",
+     "duration": "3:46"
+    },
+    {
+     "position": "B2",
+     "title": "Distant Shores",
+     "artist": "Laurindo Almeida",
+     "duration": "3:34"
+    },
+    {
+     "position": "B3",
+     "title": "Soft Mood",
+     "artist": "Laurindo Almeida",
+     "duration": "3:01"
+    },
+    {
+     "position": "B4",
+     "title": "Goin' Out Of My Head",
+     "artist": "Laurindo Almeida",
+     "duration": "2:45"
+    },
+    {
+     "position": "B5",
+     "title": "Mas Que Nada",
+     "artist": "Laurindo Almeida",
+     "duration": "2:12"
+    }
+   ]
+  },
+  {
+   "id": "d4819200",
+   "discogsId": 4819200,
+   "title": "Brazil Now!",
+   "artist": "The G/9 Group",
+   "year": 1969,
+   "era": "VINTAGE",
+   "label": "CBS",
+   "country": "Netherlands",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/fWosHaqOwt3XIwKH5wt5-CPrmv9WE1D5W--FoZUBzuM/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTky/MDAtMTM3NjQ5NDcz/Mi01NTgxLmpwZWc.jpeg",
+   "ratingAvg": 4.33,
+   "ratingCount": 6,
+   "score": 0.5955,
+   "vibe": 61,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Made in Holland (labels)\nNL Printed in Holland (back cover)\n\n℗1969",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "P'ra Que Chorar",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Vesti Azul",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Ponteio",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Sambou...Sambou",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Este Seu Olhar",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Viola Enluarda",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Lady Madonna",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Deixa",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Alegria, Alegria",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Retrato Em Branco E Preto",
+     "artist": "The G/9 Group",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "I've Got You Under My Skin",
+     "artist": "The G/9 Group",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d6669685",
+   "discogsId": 6669685,
+   "title": "On Stage",
+   "artist": "Bill Perkins Octet",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Pacific Jazz",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/uNX_5OFC2belCZwQDngPhEFH2G59Rf-0b2KTFr7GrlQ/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Njk2/ODUtMTQyNDI2OTY4/MC03OTAyLmpwZWc.jpeg",
+   "ratingAvg": 4.27,
+   "ratingCount": 11,
+   "score": 0.5566,
+   "vibe": 52,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "1983 Japanese pressing with insert & obi strip.\nmanufactured and distributed by KING RECORD CO., LTD. \n\nRecorded at the Music Box Theater in Hollywood on February 9 & 16, 1956.\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Song Of The Islands",
+     "artist": "Bill Perkins Octet",
+     "duration": "5:19"
+    },
+    {
+     "position": "A2",
+     "title": "One Hundred Years From Today",
+     "artist": "Bill Perkins Octet",
+     "duration": "4:45"
+    },
+    {
+     "position": "A3",
+     "title": "Zing Zang",
+     "artist": "Bill Perkins Octet",
+     "duration": "5:48"
+    },
+    {
+     "position": "A4",
+     "title": "Let Me See",
+     "artist": "Bill Perkins Octet",
+     "duration": "3:30"
+    },
+    {
+     "position": "B1",
+     "title": "For Dancers Only",
+     "artist": "Bill Perkins Octet",
+     "duration": "5:48"
+    },
+    {
+     "position": "B2",
+     "title": "Just A Child",
+     "artist": "Bill Perkins Octet",
+     "duration": "4:55"
+    },
+    {
+     "position": "B3",
+     "title": "As They Reveled",
+     "artist": "Bill Perkins Octet",
+     "duration": "3:47"
+    },
+    {
+     "position": "B4",
+     "title": "When You're Smiling",
+     "artist": "Bill Perkins Octet",
+     "duration": "5:00"
+    }
+   ]
+  },
+  {
+   "id": "d28502416",
+   "discogsId": 28502416,
+   "title": "Complete Recordings",
+   "artist": "Mezzoforte",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Not On Label",
+   "country": "Iceland",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/ACyqJOzH2-2OStPMhu2cSOsqrtYJcven4Jcc3p4SpFg/rs:fit/g:sm/q:90/h:379/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTAy/NDE2LTE2OTY1MzEx/ODAtNDMwOC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.571,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "USB Memory Stick that flips out of a credit card-sized holder containing the following albums in WAV-format:\n- Mezzoforte (transferred from vinyl LP)\n- Í Hakanum (Octopus)\n- Þvílíkt Og Annað Eins\n- Surprise surprise\n- Observations\n- Rising\n- No Limits\n- Playing for Time\n- Daybreak\n- Monkey Fields\n- Fortissimos\n- Forward Motion\n- Live in Reykjavik\n- Volcanic\n- Islands\n- Bonus Material & Remixes",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Kínahverfið",
+     "artist": "Mezzoforte",
+     "duration": "4:58"
+    },
+    {
+     "position": "A2",
+     "title": "Í Dagsins Önn",
+     "artist": "Mezzoforte",
+     "duration": "3:52"
+    },
+    {
+     "position": "A3",
+     "title": "Kvöldstund Með Þér",
+     "artist": "Mezzoforte",
+     "duration": "4:37"
+    },
+    {
+     "position": "A4",
+     "title": "Þeir Settu Svip Á Bæinn",
+     "artist": "Mezzoforte",
+     "duration": "4:51"
+    },
+    {
+     "position": "A5",
+     "title": "Fyrirkomulagið",
+     "artist": "Mezzoforte",
+     "duration": "4:21"
+    },
+    {
+     "position": "A6",
+     "title": "Gengið Á Jökulinn",
+     "artist": "Mezzoforte",
+     "duration": "4:35"
+    },
+    {
+     "position": "A7",
+     "title": "Þegar Tangóinn Fékk Sér Nýjan Kjól",
+     "artist": "Mezzoforte",
+     "duration": "3:14"
+    },
+    {
+     "position": "A8",
+     "title": "Sólroðinn",
+     "artist": "Mezzoforte",
+     "duration": "3:55"
+    },
+    {
+     "position": "B1",
+     "title": "Gletta (Humoresque)",
+     "artist": "Mezzoforte",
+     "duration": "3:42"
+    },
+    {
+     "position": "B2",
+     "title": "Miðnæturhraðlestin (Midnight Express)",
+     "artist": "Mezzoforte",
+     "duration": "3:37"
+    },
+    {
+     "position": "B3",
+     "title": "Háspenna / Lífshætta (Danger High Voltage)",
+     "artist": "Mezzoforte",
+     "duration": "4:07"
+    },
+    {
+     "position": "B4",
+     "title": "Eftirsjá (Octopus)",
+     "artist": "Mezzoforte",
+     "duration": "5:32"
+    },
+    {
+     "position": "B5",
+     "title": "Stjörnuhrap (Shooting Star)",
+     "artist": "Mezzoforte",
+     "duration": "5:13"
+    },
+    {
+     "position": "B6",
+     "title": "Vindur úr suðri (Northern Winds)",
+     "artist": "Mezzoforte",
+     "duration": "5:32"
+    },
+    {
+     "position": "B7",
+     "title": "Fyrstu kynni (Rendez-Vous)",
+     "artist": "Mezzoforte",
+     "duration": "5:59"
+    },
+    {
+     "position": "B8",
+     "title": "Niðurlagið (Finale)",
+     "artist": "Mezzoforte",
+     "duration": "2:32"
+    },
+    {
+     "position": "C1",
+     "title": "Uppstúf (Rise And Shine)",
+     "artist": "Mezzoforte",
+     "duration": "0:30"
+    },
+    {
+     "position": "C2",
+     "title": "Þvílíkt Og Annað Eins (Surprise)",
+     "artist": "Mezzoforte",
+     "duration": "4:30"
+    },
+    {
+     "position": "C3",
+     "title": "Sykur Og Sætindi (Sugar And Sweets)",
+     "artist": "Mezzoforte",
+     "duration": "4:02"
+    },
+    {
+     "position": "C4",
+     "title": "Með Mátulega Hóflegri Bjartsýni (Modestly Optimistic)",
+     "artist": "Mezzoforte",
+     "duration": "4:17"
+    },
+    {
+     "position": "C5",
+     "title": "Greiðið Afnotagjöldin (Pay Your License)",
+     "artist": "Mezzoforte",
+     "duration": "4:40"
+    },
+    {
+     "position": "C6",
+     "title": "Ferðin Til Draumalandsins (Dreamland)",
+     "artist": "Mezzoforte",
+     "duration": "4:41"
+    },
+    {
+     "position": "C7",
+     "title": "Fagurgali (Sweet Nothings)",
+     "artist": "Mezzoforte",
+     "duration": "6:04"
+    },
+    {
+     "position": "C8",
+     "title": "Freðýsufönk (The Funky Fish Fillet)",
+     "artist": "Mezzoforte",
+     "duration": "4:51"
+    },
+    {
+     "position": "C9",
+     "title": "Gæsaræll (Goosebumps)",
+     "artist": "Mezzoforte",
+     "duration": "3:59"
+    },
+    {
+     "position": "D1",
+     "title": "Surprise Surprise",
+     "artist": "Mezzoforte",
+     "duration": "1:28"
+    },
+    {
+     "position": "D2",
+     "title": "Garden Party",
+     "artist": "Mezzoforte",
+     "duration": "6:10"
+    },
+    {
+     "position": "D3",
+     "title": "Gazing At The Clouds",
+     "artist": "Mezzoforte",
+     "duration": "6:44"
+    },
+    {
+     "position": "D4",
+     "title": "Early Autumn",
+     "artist": "Mezzoforte",
+     "duration": "6:31"
+    },
+    {
+     "position": "D5",
+     "title": "Action Man",
+     "artist": "Mezzoforte",
+     "duration": "5:12"
+    },
+    {
+     "position": "D6",
+     "title": "Funk Suite No.1",
+     "artist": "Mezzoforte",
+     "duration": "5:57"
+    },
+    {
+     "position": "D7",
+     "title": "Easy Jack",
+     "artist": "Mezzoforte",
+     "duration": "4:48"
+    },
+    {
+     "position": "D8",
+     "title": "Fusion Blues",
+     "artist": "Mezzoforte",
+     "duration": "5:53"
+    },
+    {
+     "position": "D9",
+     "title": "The Old Neighborhood",
+     "artist": "Mezzoforte",
+     "duration": "5:46"
+    },
+    {
+     "position": "D10",
+     "title": "Surprise, Reprise",
+     "artist": "Mezzoforte",
+     "duration": "1:04"
+    },
+    {
+     "position": "E1",
+     "title": "Miðnætursól  (Midnight Sun)",
+     "artist": "Mezzoforte",
+     "duration": "4:31"
+    },
+    {
+     "position": "E2",
+     "title": "Spring Fever",
+     "artist": "Mezzoforte",
+     "duration": "4:06"
+    },
+    {
+     "position": "E3",
+     "title": "Sumardraumur (Summer Dream)",
+     "artist": "Mezzoforte",
+     "duration": "5:18"
+    },
+    {
+     "position": "E4",
+     "title": "Svið (The Venue)",
+     "artist": "Mezzoforte",
+     "duration": "4:51"
+    },
+    {
+     "position": "E5",
+     "title": "Rockall",
+     "artist": "Mezzoforte",
+     "duration": "4:59"
+    },
+    {
+     "position": "E6",
+     "title": "Ferðafönk (Double Orange Juice)",
+     "artist": "Mezzoforte",
+     "duration": "5:42"
+    },
+    {
+     "position": "E7",
+     "title": "Létt Lag Af Hljómplötu (We're Only Here For The Beer)",
+     "artist": "Mezzoforte",
+     "duration": "5:45"
+    },
+    {
+     "position": "E8",
+     "title": "Náttfari (Observations)",
+     "artist": "Mezzoforte",
+     "duration": "5:09"
+    },
+    {
+     "position": "E9",
+     "title": "Í Fjarska (Distance)",
+     "artist": "Mezzoforte",
+     "duration": "6:22"
+    },
+    {
+     "position": "E10",
+     "title": "Járnbræðsla (Metal Fusion)",
+     "artist": "Mezzoforte",
+     "duration": "4:48"
+    },
+    {
+     "position": "F1",
+     "title": "Check It In",
+     "artist": "Mezzoforte",
+     "duration": "1:59"
+    },
+    {
+     "position": "F2",
+     "title": "Take Off",
+     "artist": "Mezzoforte",
+     "duration": "5:44"
+    },
+    {
+     "position": "F3",
+     "title": "Happy Hour",
+     "artist": "Mezzoforte",
+     "duration": "5:32"
+    },
+    {
+     "position": "F4",
+     "title": "Waves",
+     "artist": "Mezzoforte",
+     "duration": "5:35"
+    },
+    {
+     "position": "F5",
+     "title": "Blizzard",
+     "artist": "Mezzoforte",
+     "duration": "4:03"
+    },
+    {
+     "position": "F6",
+     "title": "Solid",
+     "artist": "Mezzoforte",
+     "duration": "4:04"
+    },
+    {
+     "position": "F7",
+     "title": "Northern Comfort",
+     "artist": "Mezzoforte",
+     "duration": "4:51"
+    },
+    {
+     "position": "F8",
+     "title": "Fiona",
+     "artist": "Mezzoforte",
+     "duration": "5:43"
+    },
+    {
+     "position": "F9",
+     "title": "Rising",
+     "artist": "Mezzoforte",
+     "duration": "5:30"
+    },
+    {
+     "position": "F10",
+     "title": "Check It Out",
+     "artist": "Mezzoforte",
+     "duration": "3:29"
+    },
+    {
+     "position": "G1",
+     "title": "Icebreaker",
+     "artist": "Mezzoforte",
+     "duration": "4:14"
+    },
+    {
+     "position": "G2",
+     "title": "No Limit",
+     "artist": "Mezzoforte",
+     "duration": "5:24"
+    },
+    {
+     "position": "G3",
+     "title": "Joyride",
+     "artist": "Mezzoforte",
+     "duration": "4:39"
+    },
+    {
+     "position": "G4",
+     "title": "Evolution",
+     "artist": "Mezzoforte",
+     "duration": "7:44"
+    },
+    {
+     "position": "G5",
+     "title": "Nothing Lasts Forever",
+     "artist": "Mezzoforte",
+     "duration": "4:49"
+    },
+    {
+     "position": "G6",
+     "title": "E.G. Blues",
+     "artist": "Mezzoforte",
+     "duration": "6:16"
+    },
+    {
+     "position": "G7",
+     "title": "Another Day",
+     "artist": "Mezzoforte",
+     "duration": "5:04"
+    },
+    {
+     "position": "G8",
+     "title": "Crystal Rain",
+     "artist": "Mezzoforte",
+     "duration": "5:45"
+    },
+    {
+     "position": "H1",
+     "title": "Playing For Time",
+     "artist": "Mezzoforte",
+     "duration": "5:18"
+    },
+    {
+     "position": "H2",
+     "title": "Expressway",
+     "artist": "Mezzoforte",
+     "duration": "4:28"
+    },
+    {
+     "position": "H3",
+     "title": "Magic",
+     "artist": "Mezzoforte",
+     "duration": "4:56"
+    },
+    {
+     "position": "H4",
+     "title": "Take A Breath",
+     "artist": "Mezzoforte",
+     "duration": "5:20"
+    },
+    {
+     "position": "H5",
+     "title": "Prime Time",
+     "artist": "Mezzoforte",
+     "duration": "5:33"
+    },
+    {
+     "position": "H6",
+     "title": "Hitchhiker",
+     "artist": "Mezzoforte",
+     "duration": "3:59"
+    },
+    {
+     "position": "H7",
+     "title": "High Season",
+     "artist": "Mezzoforte",
+     "duration": "4:55"
+    },
+    {
+     "position": "H8",
+     "title": "Quick Step",
+     "artist": "Mezzoforte",
+     "duration": "4:09"
+    },
+    {
+     "position": "H9",
+     "title": "In A Word",
+     "artist": "Mezzoforte",
+     "duration": "3:46"
+    },
+    {
+     "position": "I1",
+     "title": "Little Rock",
+     "artist": "Mezzoforte",
+     "duration": "4:50"
+    },
+    {
+     "position": "I2",
+     "title": "Down Town",
+     "artist": "Mezzoforte",
+     "duration": "5:08"
+    },
+    {
+     "position": "I3",
+     "title": "Daybreak",
+     "artist": "Mezzoforte",
+     "duration": "5:10"
+    },
+    {
+     "position": "I4",
+     "title": "After Hours",
+     "artist": "Mezzoforte",
+     "duration": "4:35"
+    },
+    {
+     "position": "I5",
+     "title": "Roller Coaster",
+     "artist": "Mezzoforte",
+     "duration": "5:07"
+    },
+    {
+     "position": "I6",
+     "title": "Cobra",
+     "artist": "Mezzoforte",
+     "duration": "4:07"
+    },
+    {
+     "position": "I7",
+     "title": "Jakarta Dream",
+     "artist": "Mezzoforte",
+     "duration": "5:44"
+    },
+    {
+     "position": "I8",
+     "title": "Everything You Want",
+     "artist": "Mezzoforte",
+     "duration": "4:06"
+    },
+    {
+     "position": "I9",
+     "title": "Journey's End",
+     "artist": "Mezzoforte",
+     "duration": "6:55"
+    },
+    {
+     "position": "I10",
+     "title": "Silently",
+     "artist": "Mezzoforte",
+     "duration": "4:17"
+    },
+    {
+     "position": "J1",
+     "title": "Monkey Fields",
+     "artist": "Mezzoforte",
+     "duration": "6:12"
+    },
+    {
+     "position": "J2",
+     "title": "1812 Premature",
+     "artist": "Mezzoforte",
+     "duration": "6:27"
+    },
+    {
+     "position": "J3",
+     "title": "Make It Funky",
+     "artist": "Mezzoforte",
+     "duration": "4:07"
+    },
+    {
+     "position": "J4",
+     "title": "Wee Ahh",
+     "artist": "Mezzoforte",
+     "duration": "5:18"
+    },
+    {
+     "position": "J5",
+     "title": "Drive",
+     "artist": "Mezzoforte",
+     "duration": "4:22"
+    },
+    {
+     "position": "J6",
+     "title": "Plan B",
+     "artist": "Mezzoforte",
+     "duration": "5:01"
+    },
+    {
+     "position": "J7",
+     "title": "Blow",
+     "artist": "Mezzoforte",
+     "duration": "4:28"
+    },
+    {
+     "position": "J8",
+     "title": "Step Right Back",
+     "artist": "Mezzoforte",
+     "duration": "4:58"
+    },
+    {
+     "position": "J9",
+     "title": "Funeral For A Mouse",
+     "artist": "Mezzoforte",
+     "duration": "5:22"
+    },
+    {
+     "position": "J10",
+     "title": "Tom Jam Blah",
+     "artist": "Mezzoforte",
+     "duration": "4:31"
+    },
+    {
+     "position": "J11",
+     "title": "The Squid",
+     "artist": "Mezzoforte",
+     "duration": "6:12"
+    },
+    {
+     "position": "J12",
+     "title": "Aurora",
+     "artist": "Mezzoforte",
+     "duration": "5:14"
+    },
+    {
+     "position": "J13",
+     "title": "Monkey Fields / Jam",
+     "artist": "Mezzoforte",
+     "duration": "7:05"
+    },
+    {
+     "position": "K1",
+     "title": "Better Love",
+     "artist": "Mezzoforte",
+     "duration": "4:07"
+    },
+    {
+     "position": "K2",
+     "title": "Casablanca",
+     "artist": "Mezzoforte",
+     "duration": "4:55"
+    },
+    {
+     "position": "K3",
+     "title": "No Limits",
+     "artist": "Mezzoforte",
+     "duration": "6:52"
+    },
+    {
+     "position": "K4",
+     "title": "Later On",
+     "artist": "Mezzoforte",
+     "duration": "4:41"
+    },
+    {
+     "position": "K5",
+     "title": "Rockall",
+     "artist": "Mezzoforte",
+     "duration": "5:17"
+    },
+    {
+     "position": "K6",
+     "title": "Garden Party",
+     "artist": "Mezzoforte",
+     "duration": "5:48"
+    },
+    {
+     "position": "K7",
+     "title": "Midnight Sun",
+     "artist": "Mezzoforte",
+     "duration": "4:17"
+    },
+    {
+     "position": "K8",
+     "title": "Early Autumn",
+     "artist": "Mezzoforte",
+     "duration": "6:16"
+    },
+    {
+     "position": "K9",
+     "title": "E.G. Blues",
+     "artist": "Mezzoforte",
+     "duration": "6:22"
+    },
+    {
+     "position": "K10",
+     "title": "Spring Fever",
+     "artist": "Mezzoforte",
+     "duration": "4:29"
+    },
+    {
+     "position": "K11",
+     "title": "Surprise Surprise",
+     "artist": "Mezzoforte",
+     "duration": "1:39"
+    },
+    {
+     "position": "K12",
+     "title": "Taking Off",
+     "artist": "Mezzoforte",
+     "duration": "5:48"
+    },
+    {
+     "position": "K13",
+     "title": "High Season",
+     "artist": "Mezzoforte",
+     "duration": "4:24"
+    },
+    {
+     "position": "K14",
+     "title": "This Is The Night",
+     "artist": "Mezzoforte",
+     "duration": "5:00"
+    },
+    {
+     "position": "L1",
+     "title": "Tribute",
+     "artist": "Mezzoforte",
+     "duration": "4:28"
+    },
+    {
+     "position": "L2",
+     "title": "Nightfall",
+     "artist": "Mezzoforte",
+     "duration": "4:46"
+    },
+    {
+     "position": "L3",
+     "title": "Hard Wired",
+     "artist": "Mezzoforte",
+     "duration": "4:42"
+    },
+    {
+     "position": "L4",
+     "title": "Forward Motion",
+     "artist": "Mezzoforte",
+     "duration": "4:56"
+    },
+    {
+     "position": "L5",
+     "title": "Beyond The Horizon",
+     "artist": "Mezzoforte",
+     "duration": "5:09"
+    },
+    {
+     "position": "L6",
+     "title": "Four Corners",
+     "artist": "Mezzoforte",
+     "duration": "4:22"
+    },
+    {
+     "position": "L7",
+     "title": "Cruising",
+     "artist": "Mezzoforte",
+     "duration": "5:39"
+    },
+    {
+     "position": "L8",
+     "title": "Quartier Latin",
+     "artist": "Mezzoforte",
+     "duration": "5:05"
+    },
+    {
+     "position": "L9",
+     "title": "Funky Staircase",
+     "artist": "Mezzoforte",
+     "duration": "5:21"
+    },
+    {
+     "position": "L10",
+     "title": "Weather Ahead",
+     "artist": "Mezzoforte",
+     "duration": "3:46"
+    },
+    {
+     "position": "L11",
+     "title": "Sizzle",
+     "artist": "Mezzoforte",
+     "duration": "5:04"
+    },
+    {
+     "position": "L12",
+     "title": "Gratitude",
+     "artist": "Mezzoforte",
+     "duration": "5:45"
+    },
+    {
+     "position": "M1",
+     "title": "Expressway",
+     "artist": "Mezzoforte",
+     "duration": "4:53"
+    },
+    {
+     "position": "M2",
+     "title": "Action Man",
+     "artist": "Mezzoforte",
+     "duration": "6:18"
+    },
+    {
+     "position": "M3",
+     "title": "Hard Wired",
+     "artist": "Mezzoforte",
+     "duration": "4:29"
+    },
+    {
+     "position": "M4",
+     "title": "Icebreaker",
+     "artist": "Mezzoforte",
+     "duration": "4:27"
+    },
+    {
+     "position": "M5",
+     "title": "Nightfall",
+     "artist": "Mezzoforte",
+     "duration": "4:50"
+    },
+    {
+     "position": "M6",
+     "title": "Evolution",
+     "artist": "Mezzoforte",
+     "duration": "7:40"
+    },
+    {
+     "position": "M7",
+     "title": "Drive",
+     "artist": "Mezzoforte",
+     "duration": "5:58"
+    },
+    {
+     "position": "M8",
+     "title": "Beyond The Horizon",
+     "artist": "Mezzoforte",
+     "duration": "6:56"
+    },
+    {
+     "position": "M9",
+     "title": "High Season",
+     "artist": "Mezzoforte",
+     "duration": "4:37"
+    },
+    {
+     "position": "M10",
+     "title": "Surprise / Garden Party",
+     "artist": "Mezzoforte",
+     "duration": "7:59"
+    },
+    {
+     "position": "N1",
+     "title": "Prime Time",
+     "artist": "Mezzoforte",
+     "duration": "8:31"
+    },
+    {
+     "position": "N2",
+     "title": "Early Autumn",
+     "artist": "Mezzoforte",
+     "duration": "7:24"
+    },
+    {
+     "position": "N3",
+     "title": "E.G. Blues",
+     "artist": "Mezzoforte",
+     "duration": "9:26"
+    },
+    {
+     "position": "N4",
+     "title": "Later On",
+     "artist": "Mezzoforte",
+     "duration": "5:04"
+    },
+    {
+     "position": "N5",
+     "title": "Cobra",
+     "artist": "Mezzoforte",
+     "duration": "4:30"
+    },
+    {
+     "position": "N6",
+     "title": "Joyride",
+     "artist": "Mezzoforte",
+     "duration": "4:58"
+    },
+    {
+     "position": "N7",
+     "title": "Happy Hour",
+     "artist": "Mezzoforte",
+     "duration": "4:50"
+    },
+    {
+     "position": "N8",
+     "title": "Four Corners",
+     "artist": "Mezzoforte",
+     "duration": "6:48"
+    },
+    {
+     "position": "N9",
+     "title": "Medley: Midnight Sun / Spring Fever / Rockall",
+     "artist": "Mezzoforte",
+     "duration": "7:14"
+    },
+    {
+     "position": "O1",
+     "title": "It's A Funk Thing",
+     "artist": "Mezzoforte",
+     "duration": "4:56"
+    },
+    {
+     "position": "O2",
+     "title": "Berlin Boogie",
+     "artist": "Mezzoforte",
+     "duration": "5:36"
+    },
+    {
+     "position": "O3",
+     "title": "High Life",
+     "artist": "Mezzoforte",
+     "duration": "5:31"
+    },
+    {
+     "position": "O4",
+     "title": "Sleeping Volcano",
+     "artist": "Mezzoforte",
+     "duration": "6:51"
+    },
+    {
+     "position": "O5",
+     "title": "Stepping Out",
+     "artist": "Mezzoforte",
+     "duration": "4:14"
+    },
+    {
+     "position": "O6",
+     "title": "Jump Town",
+     "artist": "Mezzoforte",
+     "duration": "5:35"
+    },
+    {
+     "position": "O7",
+     "title": "Sea Breeze",
+     "artist": "Mezzoforte",
+     "duration": "5:59"
+    },
+    {
+     "position": "O8",
+     "title": "Bright And Early",
+     "artist": "Mezzoforte",
+     "duration": "4:51"
+    },
+    {
+     "position": "O9",
+     "title": "Hatton",
+     "artist": "Mezzoforte",
+     "duration": "5:12"
+    },
+    {
+     "position": "O10",
+     "title": "Down On Sunset",
+     "artist": "Mezzoforte",
+     "duration": "4:23"
+    },
+    {
+     "position": "O11",
+     "title": "So What's Up?",
+     "artist": "Mezzoforte",
+     "duration": "4:53"
+    },
+    {
+     "position": "O12",
+     "title": "Wandering Soul",
+     "artist": "Mezzoforte",
+     "duration": "4:48"
+    },
+    {
+     "position": "P1",
+     "title": "Angel Town",
+     "artist": "Mezzoforte",
+     "duration": "5:12"
+    },
+    {
+     "position": "P2",
+     "title": "Suitcase",
+     "artist": "Mezzoforte",
+     "duration": "5:40"
+    },
+    {
+     "position": "P3",
+     "title": "Time Out",
+     "artist": "Mezzoforte",
+     "duration": "6:02"
+    },
+    {
+     "position": "P4",
+     "title": "Funky Homer",
+     "artist": "Mezzoforte",
+     "duration": "4:18"
+    },
+    {
+     "position": "P5",
+     "title": "Heimaey",
+     "artist": "Mezzoforte",
+     "duration": "6:17"
+    },
+    {
+     "position": "P6",
+     "title": "B & B",
+     "artist": "Mezzoforte",
+     "duration": "5:29"
+    },
+    {
+     "position": "P7",
+     "title": "09:08",
+     "artist": "Mezzoforte",
+     "duration": "6:03"
+    },
+    {
+     "position": "P8",
+     "title": "Here And Now",
+     "artist": "Mezzoforte",
+     "duration": "6:12"
+    },
+    {
+     "position": "P9",
+     "title": "Islands",
+     "artist": "Mezzoforte",
+     "duration": "7:24"
+    },
+    {
+     "position": "Q1",
+     "title": "Better Love",
+     "artist": "Mezzoforte",
+     "duration": "4:03"
+    },
+    {
+     "position": "Q2",
+     "title": "Garden Party (In House Mix)",
+     "artist": "Mezzoforte",
+     "duration": "6:14"
+    },
+    {
+     "position": "Q3",
+     "title": "Spring Fever",
+     "artist": "Mezzoforte",
+     "duration": "4:27"
+    },
+    {
+     "position": "Q4",
+     "title": "Better Love (Extended Mix)",
+     "artist": "Mezzoforte",
+     "duration": "6:01"
+    },
+    {
+     "position": "R1",
+     "title": "Expressway (7\" Singe Mix)",
+     "artist": "Mezzoforte",
+     "duration": "3:12"
+    },
+    {
+     "position": "R2",
+     "title": "Expressway (Ice Mix)",
+     "artist": "Mezzoforte",
+     "duration": "5:55"
+    },
+    {
+     "position": "R3",
+     "title": "Take A Breath",
+     "artist": "Mezzoforte",
+     "duration": "5:17"
+    },
+    {
+     "position": "R4",
+     "title": "Expressway",
+     "artist": "Mezzoforte",
+     "duration": "4:27"
+    },
+    {
+     "position": "S1",
+     "title": "High Season (Extended Mix)",
+     "artist": "Mezzoforte",
+     "duration": "6:02"
+    },
+    {
+     "position": "S2",
+     "title": "Magic",
+     "artist": "Mezzoforte",
+     "duration": "4:55"
+    },
+    {
+     "position": "S3",
+     "title": "High Season (7\" Mix)",
+     "artist": "Mezzoforte",
+     "duration": "4:24"
+    },
+    {
+     "position": "T1",
+     "title": "Nothing Lasts Forever (7\")",
+     "artist": "Mezzoforte",
+     "duration": "4:14"
+    },
+    {
+     "position": "T2",
+     "title": "Joyride",
+     "artist": "Mezzoforte",
+     "duration": "4:40"
+    },
+    {
+     "position": "T3",
+     "title": "Garden Party",
+     "artist": "Mezzoforte",
+     "duration": "3:41"
+    },
+    {
+     "position": "T4",
+     "title": "Rockall",
+     "artist": "Mezzoforte",
+     "duration": "3:41"
+    },
+    {
+     "position": "T5",
+     "title": "Nothing Lasts Forever (12\")",
+     "artist": "Mezzoforte",
+     "duration": "6:40"
+    },
+    {
+     "position": "U1",
+     "title": "Step Right Back (Geo's Funky Radio Mix)",
+     "artist": "Mezzoforte",
+     "duration": "3:41"
+    },
+    {
+     "position": "U2",
+     "title": "Step Right Back (Original Radio Edit)",
+     "artist": "Mezzoforte",
+     "duration": "3:19"
+    },
+    {
+     "position": "U3",
+     "title": "Step Right Back (Geo's Funky Version)",
+     "artist": "Mezzoforte",
+     "duration": "6:34"
+    },
+    {
+     "position": "U4",
+     "title": "Step Right Back (Geo's Club Mix)",
+     "artist": "Mezzoforte",
+     "duration": "6:07"
+    },
+    {
+     "position": "U5",
+     "title": "Step Right Back (Original Album Version)",
+     "artist": "Mezzoforte",
+     "duration": "4:54"
+    },
+    {
+     "position": "V1",
+     "title": "Funkin Marvellous - Jazz Funk Medley",
+     "artist": "Mezzoforte",
+     "duration": "4:31"
+    },
+    {
+     "position": "V2",
+     "title": "Ferðin Til Draumalandsins (Dreamland) - Re-Mix",
+     "artist": "Mezzoforte",
+     "duration": "6:24"
+    },
+    {
+     "position": "V3",
+     "title": "Shooting Star - Re-Mix",
+     "artist": "Mezzoforte",
+     "duration": "6:47"
+    },
+    {
+     "position": "V4",
+     "title": "Spring Fever - Re-Mix",
+     "artist": "Mezzoforte",
+     "duration": "6:03"
+    },
+    {
+     "position": "V5",
+     "title": "Rockall - Re-Mix",
+     "artist": "Mezzoforte",
+     "duration": "6:35"
+    },
+    {
+     "position": "V6",
+     "title": "Midnight Sun - Re-Mix",
+     "artist": "Mezzoforte",
+     "duration": "5:39"
+    },
+    {
+     "position": "V7",
+     "title": "This Is The Night",
+     "artist": "Mezzoforte",
+     "duration": "3:38"
+    },
+    {
+     "position": "V8",
+     "title": "Garden Party - Millenium Mix",
+     "artist": "Mezzoforte",
+     "duration": "4:46"
+    }
+   ]
+  },
+  {
+   "id": "d23111894",
+   "discogsId": 23111894,
+   "title": "A Spirit Speaks",
+   "artist": "The Descendants Of Mike And Phoebe",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "P-Vine Records",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/UxuccYnMVNkvnTVX04F-8lvxTyeYdf5-kTN1gd2UZos/rs:fit/g:sm/q:90/h:554/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTEx/ODk0LTE2NTE2ODU2/MTktODY2NC5wbmc.jpeg",
+   "ratingAvg": 4.25,
+   "ratingCount": 4,
+   "score": 0.5618,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Comes in a mini LP replica sleeve with obi and Japanese liner note insert.\n\nProduced by Lee-Fam Enterprises\nRecorded at Minot Studios, White Plains, New York, December 19, 20 and 21, 1973\nOriginally released in 1974 on Strata-East Records, SES-19744\n\nNB: Above track times taken from CD, not sleeve.\n",
+   "tracks": [
+    {
+     "position": "2",
+     "title": "Coltrane",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "4:57"
+    },
+    {
+     "position": "3",
+     "title": "Chick Chick",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "3:04"
+    },
+    {
+     "position": "4",
+     "title": "Well Done, Weldon",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "3:07"
+    },
+    {
+     "position": "5",
+     "title": "A Spirit Speaks",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "3:10"
+    },
+    {
+     "position": "6",
+     "title": "Attica",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "5:02"
+    },
+    {
+     "position": "7",
+     "title": "Take My Hand, Precious Lord",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "4:30"
+    },
+    {
+     "position": "8",
+     "title": "Boll Weevil",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "2:03"
+    },
+    {
+     "position": "9",
+     "title": "Don't Be A Stranger",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "2:04"
+    },
+    {
+     "position": "10",
+     "title": "Too Little, Too Late",
+     "artist": "The Descendants Of Mike And Phoebe",
+     "duration": "4:09"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
