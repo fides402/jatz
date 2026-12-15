@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T23:42:26Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d9720576",
+   "discogsId": 9720576,
+   "title": "Desnudos",
+   "artist": "Soledad Delgado",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Polydor",
+   "country": "Mexico",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/0EUl6EJ_BWENE5LE-4l6jKXsrbHP15yRyN8m_Kv8_ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjA1/NzYtMTQ4NTMwMDA4/OC04MjkxLmpwZWc.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6171,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Areito",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Desnudos",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Atravesé La Vida",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Por Qué Soy Diferente",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Para Que Te Recuerdes De Mi",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Que Tu Alegría No Muera",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Ves, Me Equivoqué",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Escondidos",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Te Invito A Cometer Una Locura",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Hazme Sentir Eso",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Yo Sé Que Esa Mujer",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "No Pidas Imposibles",
+     "artist": "Soledad Delgado",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d33813501",
+   "discogsId": 33813501,
+   "title": "Piano Jazz In Czechoslovakia",
+   "artist": "Various",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Supraphon",
+   "country": "Czechoslovakia",
+   "styles": [
+    "Soul-Jazz",
+    "Bop",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/MpD-p_wkK9LvCBE32UpgsNwb7vpARroSC2TEIL-pK64/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODEz/NTAxLTE3NDU2NDY1/NjctNTU3Ny5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6101,
+   "vibe": 65,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "SUA 15991 mono\nSUA ST 55991 stereo\n(All the recordings were made in Supraphon Dejvice Studios in 1967) \nCover arrangement © 1968 \nLiner notes © 1968 \nArtia Prague - Made in Czechoslovakia \n℗ 1968 \n\n——— \nPZO Artia export release, identical sleeve for mono/stereo version. \nAdditional tracklist in Russian. \n\nUncredited: track A5 recorded March 26, 1965, studio Kobylisy, Prague. All other tracks recorded November 9–20, 1967, studio Dejvice. \nLiner notes erroneously credit Karel Růžička as “Milan Růžička”. \n\nAlso released for Gramofonový klub with Czech documentation as “[r=1793431]”, Supraphon 1 1",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Responsibility",
+     "artist": "Jan Hammer Jr. Trio",
+     "duration": "3:35"
+    },
+    {
+     "position": "A2",
+     "title": "Autumn Leaves",
+     "artist": "Jan Hammer Jr. Trio",
+     "duration": "5:15"
+    },
+    {
+     "position": "A3",
+     "title": "Woody'n You",
+     "artist": "Ladislav Gerhardt Trio",
+     "duration": "2:40"
+    },
+    {
+     "position": "A4",
+     "title": "Balatta Per Tre",
+     "artist": "Ladislav Gerhardt Trio",
+     "duration": "3:45"
+    },
+    {
+     "position": "A5",
+     "title": "Intoxication",
+     "artist": "Rudolf Rokl Trio",
+     "duration": "6:00"
+    },
+    {
+     "position": "B1",
+     "title": "Valeria",
+     "artist": "Josef Blaha Trio",
+     "duration": "4:00"
+    },
+    {
+     "position": "B2",
+     "title": "Inter-Mezzo-Forte",
+     "artist": "Josef Blaha Trio",
+     "duration": "2:35"
+    },
+    {
+     "position": "B3",
+     "title": "Made In Tunisia",
+     "artist": "Karel Růžička Quartet",
+     "duration": "3:30"
+    },
+    {
+     "position": "B4",
+     "title": "Secret Love",
+     "artist": "Karel Růžička Quartet",
+     "duration": "3:35"
+    },
+    {
+     "position": "B5",
+     "title": "Night And Day",
+     "artist": "Luděk Švábenský Trio",
+     "duration": "3:45"
+    },
+    {
+     "position": "B6",
+     "title": "Swingin'",
+     "artist": "Luděk Švábenský Trio",
+     "duration": "4:35"
+    }
+   ]
+  },
+  {
+   "id": "d10050709",
+   "discogsId": 10050709,
+   "title": "Stolen Moments",
+   "artist": "Mark Murphy",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "Stateside",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Latin Jazz",
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/iMOA5qVFOOfYTgwN_bOLRTLWPQIU_0XI2J5V8PZZQwA/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDUw/NzA5LTE0OTA3NTM4/NDYtMzczOC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.576,
+   "vibe": 57,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Mixed at: CI Recording, New York City\n\nInsert in Japanese/English\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Stolen Moments",
+     "artist": "Mark Murphy",
+     "duration": "5:43"
+    },
+    {
+     "position": "A2",
+     "title": "Again",
+     "artist": "Mark Murphy",
+     "duration": "3:28"
+    },
+    {
+     "position": "A3",
+     "title": "Farmer's Market",
+     "artist": "Mark Murphy",
+     "duration": "2:50"
+    },
+    {
+     "position": "A4",
+     "title": "D.C. Farewell",
+     "artist": "Mark Murphy",
+     "duration": "2:55"
+    },
+    {
+     "position": "A5",
+     "title": "Waters Of March",
+     "artist": "Mark Murphy",
+     "duration": "3:38"
+    },
+    {
+     "position": "B1",
+     "title": "Sly",
+     "artist": "Mark Murphy",
+     "duration": "4:11"
+    },
+    {
+     "position": "B2",
+     "title": "We'll Be Together Again",
+     "artist": "Mark Murphy",
+     "duration": "3:37"
+    },
+    {
+     "position": "B3",
+     "title": "Don't Be Blue",
+     "artist": "Mark Murphy",
+     "duration": "3:37"
+    },
+    {
+     "position": "B4",
+     "title": "Like A Love (O Cantador)",
+     "artist": "Mark Murphy",
+     "duration": "5:38"
+    }
+   ]
+  },
+  {
+   "id": "d15806162",
+   "discogsId": 15806162,
+   "title": "Comencio",
+   "artist": "Rob Scheps",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "SteepleChase",
+   "country": "Denmark",
+   "styles": [
+    "Bop",
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/HuvpM1xZsharEd1Cm36vg7lwkZmF_UNXRd_DL5oefis/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODA2/MTYyLTE1OTgxMzM1/OTctODYwOS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.5752,
+   "vibe": 56,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded April 2018.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "The Flip Side",
+     "artist": "Rob Scheps",
+     "duration": "5:49"
+    },
+    {
+     "position": "2",
+     "title": "You Know I Care",
+     "artist": "Rob Scheps",
+     "duration": "7:02"
+    },
+    {
+     "position": "3",
+     "title": "Message From The Nile",
+     "artist": "Rob Scheps",
+     "duration": "7:16"
+    },
+    {
+     "position": "4",
+     "title": "I Still Have That Other Girl",
+     "artist": "Rob Scheps",
+     "duration": "3:28"
+    },
+    {
+     "position": "5",
+     "title": "Comencio",
+     "artist": "Rob Scheps",
+     "duration": "4:39"
+    },
+    {
+     "position": "6",
+     "title": "Shorter Time",
+     "artist": "Rob Scheps",
+     "duration": "4:56"
+    },
+    {
+     "position": "7",
+     "title": "Time Of The Baracudas",
+     "artist": "Rob Scheps",
+     "duration": "6:11"
+    },
+    {
+     "position": "8",
+     "title": "Simple Heart",
+     "artist": "Rob Scheps",
+     "duration": "9:36"
+    },
+    {
+     "position": "9",
+     "title": "L. S. T.",
+     "artist": "Rob Scheps",
+     "duration": "7:11"
+    },
+    {
+     "position": "10",
+     "title": "Short Story",
+     "artist": "Rob Scheps",
+     "duration": "7:30"
+    }
+   ]
+  },
+  {
+   "id": "d17131881",
+   "discogsId": 17131881,
+   "title": "Looney* - Raskin* - No Way Back",
+   "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Not On Label (Henry Kaiser Self-released)",
+   "country": "US",
+   "styles": [
+    "Free Improvisation"
+   ],
+   "coverUrl": "https://i.discogs.com/2nY50uo9D-6Kddp0flsBsZkXpY3Qj2CK8GTgcUTZySA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTMx/ODgxLTE2MTE3NjQz/ODEtODQ0MS5qcGVn.jpeg",
+   "ratingAvg": 1.0,
+   "ratingCount": 1,
+   "score": 0.5473,
+   "vibe": 49,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "At All Costs",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "7:21"
+    },
+    {
+     "position": "2",
+     "title": "Special Relationship",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "4:43"
+    },
+    {
+     "position": "3",
+     "title": "Conspiracy Of Silence",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "6:49"
+    },
+    {
+     "position": "4",
+     "title": "To Hell With Justice",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "4:02"
+    },
+    {
+     "position": "5",
+     "title": "The Mirror's New",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "6:44"
+    },
+    {
+     "position": "6",
+     "title": "The Not-So-Jolly Roger",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "6:51"
+    },
+    {
+     "position": "7",
+     "title": "Home On The Strange",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "5:37"
+    },
+    {
+     "position": "8",
+     "title": "Koroshi",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "2:03"
+    },
+    {
+     "position": "9",
+     "title": "Enough Of Ghosts",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "5:59"
+    },
+    {
+     "position": "10",
+     "title": "Web With Four Spiders",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "6:25"
+    },
+    {
+     "position": "11",
+     "title": "Somebody Loses Somebody",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "5:03"
+    },
+    {
+     "position": "12",
+     "title": "Traitor In Zebra",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "8:26"
+    },
+    {
+     "position": "13",
+     "title": "No Way Back",
+     "artist": "Henry Kaiser & Scott R. Looney & Jon Raskin",
+     "duration": "7:15"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
