@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T14:47:59Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d28702780",
+   "discogsId": 28702780,
+   "title": "Unsung Heroes",
+   "artist": "The Crusaders",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Blue Thumb Records",
+   "country": "US",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/ps7OeZT-aVtcwAFDB4hi-CMBdDWsvEfb-1uoNEvZmjY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAy/NzgwLTE2OTgyNjE4/ODEtNjg1My5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6471,
+   "vibe": 74,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "A Crusaders Production\nRecorded at Wally Heider Recording Studio 3, Los Angeles, California, August 1973.\nMastered at The Mastering Lab.\n\nSleeve lists catalog BTS 6007, label lists SWAO 95508.\nThis release has the 1973 non-US version of the logo, without red print.\nTitle is in double quotation marks to right of logo, above group name.\n\nThis is a club edition as defined by the [l=Capitol Record Club] profile.\n\"MFD. BY LONGINE SYMPHONETTE, SYMPHONETTE SQUARE, UNDER LICENSE FROM CAPITOL RECORDS\" written in blue ink at bottom of label. ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Unsung Heroes",
+     "artist": "The Crusaders",
+     "duration": "3:13"
+    },
+    {
+     "position": "A2",
+     "title": "Lay It On The Line",
+     "artist": "The Crusaders",
+     "duration": "3:32"
+    },
+    {
+     "position": "A3",
+     "title": "Crossfire",
+     "artist": "The Crusaders",
+     "duration": "7:23"
+    },
+    {
+     "position": "A4",
+     "title": "Hard Times",
+     "artist": "The Crusaders",
+     "duration": "4:37"
+    },
+    {
+     "position": "A5",
+     "title": "Let's Boogie",
+     "artist": "The Crusaders",
+     "duration": "4:30"
+    },
+    {
+     "position": "A6",
+     "title": "Freedom Sound",
+     "artist": "The Crusaders",
+     "duration": "1:40"
+    },
+    {
+     "position": "B1",
+     "title": "In The Middle Of The River",
+     "artist": "The Crusaders",
+     "duration": "5:15"
+    },
+    {
+     "position": "B2",
+     "title": "Heavy Up (Don't Get Light With Me)",
+     "artist": "The Crusaders",
+     "duration": "3:13"
+    },
+    {
+     "position": "B3",
+     "title": "Night Theme",
+     "artist": "The Crusaders",
+     "duration": "7:17"
+    },
+    {
+     "position": "B4",
+     "title": "Now I Lay Me Down To Sleep",
+     "artist": "The Crusaders",
+     "duration": "4:30"
+    }
+   ]
+  },
+  {
+   "id": "d9751899",
+   "discogsId": 9751899,
+   "title": "Tempo Presente",
+   "artist": "Edu Lobo",
+   "year": 1980,
+   "era": "VINTAGE",
+   "label": "Philips",
+   "country": "Brazil",
+   "styles": [
+    "Bossa Nova",
+    "Easy Listening"
+   ],
+   "coverUrl": "https://i.discogs.com/VJ_xukiEzedL-a7gpdx8wp2EtHpSjorBMKGJdQqRkRU/rs:fit/g:sm/q:90/h:567/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTE4/OTktMTQ4NTc5OTYw/NS02MDI3LmpwZWc.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6235,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Original cassette",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Rei Morto, Rei Posto",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Desenredo",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Angu De Caroço",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Tempo Presente",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "Rio Das Pedras",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Balada De Outono",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Dono Do Lugar",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Laranja Azêda",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Quase Sempre",
+     "artist": "Edu Lobo",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Ilha Rasa",
+     "artist": "Edu Lobo",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d11082641",
+   "discogsId": 11082641,
+   "title": "I Offer You",
+   "artist": "Lucky Thompson",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Groove Merchant",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/MlIz-J-pU5y-11NrwVDP70AEI478UWXZ3Pkn8pyZ7Mc/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDgy/NjQxLTE2ODM0MTA5/NDAtODAzNi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5587,
+   "vibe": 52,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Munsoon",
+     "artist": "Lucky Thompson",
+     "duration": "5:07"
+    },
+    {
+     "position": "A2",
+     "title": "Sun Out",
+     "artist": "Lucky Thompson",
+     "duration": "6:20"
+    },
+    {
+     "position": "A3",
+     "title": "Yesterday's Child",
+     "artist": "Lucky Thompson",
+     "duration": "4:26"
+    },
+    {
+     "position": "A4",
+     "title": "Aliyah",
+     "artist": "Lucky Thompson",
+     "duration": "5:05"
+    },
+    {
+     "position": "B1",
+     "title": "The Moment Of Truth",
+     "artist": "Lucky Thompson",
+     "duration": "6:35"
+    },
+    {
+     "position": "B2",
+     "title": "Back Home From Yesterday",
+     "artist": "Lucky Thompson",
+     "duration": "5:58"
+    },
+    {
+     "position": "B3",
+     "title": "Cherokee",
+     "artist": "Lucky Thompson",
+     "duration": "4:42"
+    }
+   ]
+  },
+  {
+   "id": "d26781788",
+   "discogsId": 26781788,
+   "title": "Orbit",
+   "artist": "Lutz Krajenski",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "Künstlerhafen",
+   "country": "Germany",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/yX3lhVndjLewlHBlCJ4vyqlhiBXBFewu0d2tr2tCHIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Nzgx/Nzg4LTE2ODE2NjY0/NTYtMjk2OC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6717,
+   "vibe": 80,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Blues Poem",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Enjoy This moment",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Rollercoaster",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "Moby Lick",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "To Ease Your Pain",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "I Will Wait For You",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "Giant Steps",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "One And One",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "Desert Riders",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "That Ain't Right",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "11",
+     "title": "Take My hand",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    },
+    {
+     "position": "12",
+     "title": "O Shenandoah",
+     "artist": "Lutz Krajenski",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d36255085",
+   "discogsId": 36255085,
+   "title": "reVisions - Songs Of Stevie Wonder",
+   "artist": "Jen Chapin",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "Chesky Records",
+   "country": "Worldwide",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/R1-ll1Qy4CnoAI64xg_7W97j0Y_XP4iMsqWfR8l_I-U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjU1/MDg1LTE3NzA3MDc1/MjItNzcxNy5qcGVn.jpeg",
+   "ratingAvg": 4.8,
+   "ratingCount": 5,
+   "score": 0.5772,
+   "vibe": 57,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded November 19th-20th, 2008 at St. Peter's Episcopal Church, New York City\n\nPart of the Chesky Original Master series, this title is reissued on 180g One Step Pressing Vinyl LP with new liner notes.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "You Haven't Done Nothin'",
+     "artist": "Jen Chapin",
+     "duration": "3:44"
+    },
+    {
+     "position": "A2",
+     "title": "Master Blaster (Jammin')",
+     "artist": "Jen Chapin",
+     "duration": "5:18"
+    },
+    {
+     "position": "A3",
+     "title": "Visions",
+     "artist": "Jen Chapin",
+     "duration": "5:32"
+    },
+    {
+     "position": "A4",
+     "title": "Higher Ground",
+     "artist": "Jen Chapin",
+     "duration": "4:26"
+    },
+    {
+     "position": "A5",
+     "title": "Renewable",
+     "artist": "Jen Chapin",
+     "duration": "2:46"
+    },
+    {
+     "position": "B1",
+     "title": "Jesus Children Of America",
+     "artist": "Jen Chapin",
+     "duration": "4:48"
+    },
+    {
+     "position": "B2",
+     "title": "If It's Magic",
+     "artist": "Jen Chapin",
+     "duration": "3:39"
+    },
+    {
+     "position": "B3",
+     "title": "She's Gone",
+     "artist": "Jen Chapin",
+     "duration": "4:15"
+    },
+    {
+     "position": "B4",
+     "title": "Pastime Paradise",
+     "artist": "Jen Chapin",
+     "duration": "3:41"
+    },
+    {
+     "position": "B5",
+     "title": "Big Brother",
+     "artist": "Jen Chapin",
+     "duration": "4:59"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
