@@ -1,6 +1,6 @@
 {
  "date": "2026-W51",
- "generatedAt": "2026-12-14T04:52:01Z",
+ "generatedAt": "2026-12-16T06:54:59Z",
  "profile": "rap",
  "albums": [
   {
@@ -60,10 +60,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4458521792",
+   "discogsId": 0,
+   "title": "Merry Christmas",
+   "artist": "Tee Grizzley",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1e23564c0eedf7482d26464efd629fa7/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Merry Christmas",
+     "artist": "Tee Grizzley",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-4468297022",
+   "discogsId": 0,
+   "title": "OFF THE GROUND",
+   "artist": "Loe Shimmy",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9d0a71ddb21cdb556f6d4314e7eb8046/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "OFF THE GROUND",
+     "artist": "Loe Shimmy",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 2
+  "modern": 4
  }
 }
