@@ -1,6 +1,6 @@
 {
  "date": "2026-W51",
- "generatedAt": "2026-12-16T06:54:59Z",
+ "generatedAt": "2026-12-16T22:05:07Z",
  "profile": "rap",
  "albums": [
   {
@@ -118,10 +118,140 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-6828155289",
+   "discogsId": 0,
+   "title": "Milk N Cookies (feat. Lucky Daye)",
+   "artist": "Coi Leray",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/b4/60/93b4605b-c763-d42f-9fe9-c14ddbe0301f/196874781746.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.782,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Milk N Cookies (feat. Lucky Daye)",
+     "artist": "Coi Leray",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-1169889472",
+   "discogsId": 0,
+   "title": "Feature Presentation",
+   "artist": "Czarface",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "album"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8eabc115e1b184ef688a909eab61a756/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Steppin’ With The Steppers",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Rhyme Scheme",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Cool Poet (Luna Lounge Mix)",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "Tofu Skeleton",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Dub Fuzz",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "Hello Hello",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "No Competition",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Terrance Stamp",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "Mud On The Gloves (This is Personal)",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "Mode Of Communication",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "11",
+     "title": "Shapeless Gold",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "12",
+     "title": "Live to See Tomorrow 3.0",
+     "artist": "Czarface",
+     "duration": ""
+    },
+    {
+     "position": "13",
+     "title": "Goutro (Jeep Remix)",
+     "artist": "Czarface",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 4
+  "modern": 6
  }
 }
