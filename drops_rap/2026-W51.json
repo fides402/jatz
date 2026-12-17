@@ -1,6 +1,6 @@
 {
  "date": "2026-W51",
- "generatedAt": "2026-12-16T22:05:07Z",
+ "generatedAt": "2026-12-17T18:51:22Z",
  "profile": "rap",
  "albums": [
   {
@@ -248,10 +248,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4434295631",
+   "discogsId": 0,
+   "title": "Wastelandz",
+   "artist": "Rome Streetz",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a0f50216742dd251ad5cff15b749eca9/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Wastelandz",
+     "artist": "Rome Streetz",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 6
+  "modern": 7
  }
 }
