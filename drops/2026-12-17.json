@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T10:21:40Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d15581150",
+   "discogsId": 15581150,
+   "title": "Bridge Over Troubled Water",
+   "artist": "Paul Desmond",
+   "year": 1970,
+   "era": "VINTAGE",
+   "label": "A&M Records",
+   "country": "US",
+   "styles": [
+    "Bossa Nova",
+    "Easy Listening"
+   ],
+   "coverUrl": "https://i.discogs.com/llC6BjzPIicyRZgifcUCFLYISeg3IauWMl7i5PGd2KI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTgx/MTUwLTE1OTM5ODE4/NjctNDY1OS5qcGVn.jpeg",
+   "ratingAvg": 4.25,
+   "ratingCount": 16,
+   "score": 0.6159,
+   "vibe": 66,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "All selections published by Charing Cross Music Inc. (BMI).\n\n\"T1\" in the runout on both sides indicates a [l403953] pressing.\n\nIn this release, labels on both sides feature the record title all on one line, rather than two.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "El Condor Pasa",
+     "artist": "Paul Desmond",
+     "duration": "3:03"
+    },
+    {
+     "position": "A2",
+     "title": "So Long, Frank Lloyd Wright",
+     "artist": "Paul Desmond",
+     "duration": "3:30"
+    },
+    {
+     "position": "A3",
+     "title": "The 59th St. Bridge Song (Feelin' Groovy)",
+     "artist": "Paul Desmond",
+     "duration": "5:10"
+    },
+    {
+     "position": "A4",
+     "title": "Mrs. Robinson",
+     "artist": "Paul Desmond",
+     "duration": "2:42"
+    },
+    {
+     "position": "A5",
+     "title": "Old Friends",
+     "artist": "Paul Desmond",
+     "duration": "4:25"
+    },
+    {
+     "position": "B1",
+     "title": "America",
+     "artist": "Paul Desmond",
+     "duration": "4:56"
+    },
+    {
+     "position": "B2",
+     "title": "For Emily, Whenever I May Find Her",
+     "artist": "Paul Desmond",
+     "duration": "4:00"
+    },
+    {
+     "position": "B3",
+     "title": "Scarborough Fair / Canticle",
+     "artist": "Paul Desmond",
+     "duration": "4:22"
+    },
+    {
+     "position": "B4",
+     "title": "Cecilia",
+     "artist": "Paul Desmond",
+     "duration": "2:12"
+    },
+    {
+     "position": "B5",
+     "title": "Bridge Over Troubled Water",
+     "artist": "Paul Desmond",
+     "duration": "3:25"
+    }
+   ]
+  },
+  {
+   "id": "d1317675",
+   "discogsId": 1317675,
+   "title": "Complicité",
+   "artist": "Angelillo Et Hamel",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "Barclay",
+   "country": "Canada",
+   "styles": [
+    "Bossa Nova",
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/RvZXrAhmT5Zgd4N5yYeeQjf2ob2JqDDNks6qlbkBWoc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc2/NzUtMTU2NTE3MzY2/NC05Mzk5LmpwZWc.jpeg",
+   "ratingAvg": 4.68,
+   "ratingCount": 91,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Comes with songtext - size of the inner sleeve.\nCover Art By Muriel Hamel, wife of Henri Hamel, from the Thérése Audet Collection.\n\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Complicité",
+     "artist": "Angelillo Et Hamel",
+     "duration": "5:20"
+    },
+    {
+     "position": "A2",
+     "title": "Le Goût D'Aimer",
+     "artist": "Angelillo Et Hamel",
+     "duration": "2:40"
+    },
+    {
+     "position": "A3",
+     "title": "Une Île Perdue",
+     "artist": "Angelillo Et Hamel",
+     "duration": "1:51"
+    },
+    {
+     "position": "A4",
+     "title": "Un Peu De Sable",
+     "artist": "Angelillo Et Hamel",
+     "duration": "2:55"
+    },
+    {
+     "position": "A5",
+     "title": "On Ne Sait Plus",
+     "artist": "Angelillo Et Hamel",
+     "duration": "3:32"
+    },
+    {
+     "position": "A6",
+     "title": "Paix",
+     "artist": "Angelillo Et Hamel",
+     "duration": "5:00"
+    },
+    {
+     "position": "B1",
+     "title": "Je Veux Te Dire Une Chanson",
+     "artist": "Angelillo Et Hamel",
+     "duration": "3:23"
+    },
+    {
+     "position": "B2",
+     "title": "Quand On Verra Mon Âme",
+     "artist": "Angelillo Et Hamel",
+     "duration": "2:52"
+    },
+    {
+     "position": "B3",
+     "title": "Céphalée",
+     "artist": "Angelillo Et Hamel",
+     "duration": "4:12"
+    },
+    {
+     "position": "B4",
+     "title": "Une Fée Du Temps Passé",
+     "artist": "Angelillo Et Hamel",
+     "duration": "3:23"
+    },
+    {
+     "position": "B5",
+     "title": "Valse D'Une Île",
+     "artist": "Angelillo Et Hamel",
+     "duration": "4:16"
+    },
+    {
+     "position": "B6",
+     "title": "L'Eau De L'Ennui",
+     "artist": "Angelillo Et Hamel",
+     "duration": "3:11"
+    }
+   ]
+  },
+  {
+   "id": "d5739274",
+   "discogsId": 5739274,
+   "title": "C'Est Parce Que",
+   "artist": "Marc Gélinas & Francoise Laflamme",
+   "year": 1969,
+   "era": "VINTAGE",
+   "label": "Disques Marco",
+   "country": "Canada",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/-3uW81xc3Hn-BZEyePM3QelE46fLig8AnEaf1ScbMVo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mzky/NzQtMTQwMTQ2OTYz/Mi03MDAzLmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "C'Est Parce Que",
+     "artist": "Marc Gélinas",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Innocence D'Isabelle",
+     "artist": "Marc Gélinas",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d16306749",
+   "discogsId": 16306749,
+   "title": "III",
+   "artist": "Njet Njet 9",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Eclipse Music (3)",
+   "country": "Finland",
+   "styles": [
+    "Jazz-Funk",
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/n7yWmvdxdUXKLtVG5I9DiOwQ2q_N5ZXraDLKE6yjokM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzA2/NzQ5LTE2MDY5NTU4/MTAtNTg2Ni5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6183,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Taikuri",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Kaleidoskooppi",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Send In The Piglets",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Sees",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Safe",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Silent Shout",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Tule, Vien Sinut Kotiin",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Rajat",
+     "artist": "Njet Njet 9",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d24112109",
+   "discogsId": 24112109,
+   "title": "Experience And Judgment",
+   "artist": "Andy Bey",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "Real Gone Music",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz",
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/EKdarSMR50EICOz5uCTGdiQWG4uffAYWcb0P1RF1pXE/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTEy/MTA5LTE3NDcxODc1/ODEtNzM2NS5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 16,
+   "score": 0.569,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Sea Blue Vinyl. \n\nRecorded at Regent Studios, New York, N.Y.\nRe-mixed at Atlantic Recording Studios, New York, N.Y.\n\nSticker on front states:\n“First time on Colored Vinyl”",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Celestial Blues",
+     "artist": "Andy Bey",
+     "duration": "3:20"
+    },
+    {
+     "position": "A2",
+     "title": "Experience",
+     "artist": "Andy Bey",
+     "duration": "2:58"
+    },
+    {
+     "position": "A3",
+     "title": "Judgment",
+     "artist": "Andy Bey",
+     "duration": "3:00"
+    },
+    {
+     "position": "A4",
+     "title": "I Know This Love Can't Be Wrong",
+     "artist": "Andy Bey",
+     "duration": "3:15"
+    },
+    {
+     "position": "A5",
+     "title": "Hibiscus",
+     "artist": "Andy Bey",
+     "duration": "4:58"
+    },
+    {
+     "position": "A6",
+     "title": "You Should've Seen The Way",
+     "artist": "Andy Bey",
+     "duration": "2:30"
+    },
+    {
+     "position": "B1",
+     "title": "Tune Up",
+     "artist": "Andy Bey",
+     "duration": "4:11"
+    },
+    {
+     "position": "B2",
+     "title": "Rosemary Blue",
+     "artist": "Andy Bey",
+     "duration": "3:29"
+    },
+    {
+     "position": "B3",
+     "title": "Being Uptight",
+     "artist": "Andy Bey",
+     "duration": "3:12"
+    },
+    {
+     "position": "B4",
+     "title": "A Place Where Love Is",
+     "artist": "Andy Bey",
+     "duration": "4:40"
+    },
+    {
+     "position": "B5",
+     "title": "Trust Us To Find The Way",
+     "artist": "Andy Bey",
+     "duration": "2:43"
+    },
+    {
+     "position": "B6",
+     "title": "The Power Of My Mind",
+     "artist": "Andy Bey",
+     "duration": "2:58"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
