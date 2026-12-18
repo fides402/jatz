@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T10:00:02Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d37380018",
+   "discogsId": 37380018,
+   "title": "Collectors Classics",
+   "artist": "Astrud Gilberto",
+   "year": 1981,
+   "era": "VINTAGE",
+   "label": "Polydor",
+   "country": "Philippines",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/1Aj1z9QBue69D6o9247qA7Do_DWwSJAyOLyNNsNyPoE/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgw/MDE4LTE3NzkxNTY2/MjgtNTc4Ny5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6901,
+   "vibe": 85,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Exclusively distributed by Dyna Products, Inc. under license from Polydor International GmbH, West Germany.\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Once I Loved",
+     "artist": "Astrud Gilberto",
+     "duration": "2:19"
+    },
+    {
+     "position": "A2",
+     "title": "Meditation",
+     "artist": "Astrud Gilberto",
+     "duration": "2:39"
+    },
+    {
+     "position": "A3",
+     "title": "Dindi",
+     "artist": "Astrud Gilberto",
+     "duration": "2:40"
+    },
+    {
+     "position": "A4",
+     "title": "I Had The Craziest Dream",
+     "artist": "Astrud Gilberto",
+     "duration": "2:21"
+    },
+    {
+     "position": "A5",
+     "title": "Beach Samba (Bossa Na Praia)",
+     "artist": "Astrud Gilberto",
+     "duration": "2:47"
+    },
+    {
+     "position": "A6",
+     "title": "My Foolish Heart",
+     "artist": "Astrud Gilberto",
+     "duration": "2:44"
+    },
+    {
+     "position": "A7",
+     "title": "You Didn't Have To Be So Nice",
+     "artist": "Astrud Gilberto",
+     "duration": "2:40"
+    },
+    {
+     "position": "B1",
+     "title": "The Shadow Of Your Smile",
+     "artist": "Astrud Gilberto",
+     "duration": "2:30"
+    },
+    {
+     "position": "B2",
+     "title": "Fly Me To The Moon",
+     "artist": "Astrud Gilberto",
+     "duration": "2:15"
+    },
+    {
+     "position": "B3",
+     "title": "Who Can I Turn To?",
+     "artist": "Astrud Gilberto",
+     "duration": "2:07"
+    },
+    {
+     "position": "B4",
+     "title": "Day By Day",
+     "artist": "Astrud Gilberto",
+     "duration": "2:05"
+    },
+    {
+     "position": "B5",
+     "title": "A Certain Sadness",
+     "artist": "Astrud Gilberto",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Here's That Rainy Day",
+     "artist": "Astrud Gilberto",
+     "duration": ""
+    },
+    {
+     "position": "B7",
+     "title": "So Nice (Summer Samba)",
+     "artist": "Astrud Gilberto",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d15452957",
+   "discogsId": 15452957,
+   "title": "Infant Eyes",
+   "artist": "Doug Carn",
+   "year": 1971,
+   "era": "VINTAGE",
+   "label": "Black Jazz Records",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/uoPj4oOkuAn_kPEUssxPSwU2TPc3fvWFs_GZ7IJipII/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDUy/OTU3LTE2Nzg1NTIz/NzAtOTczOC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 4,
+   "score": 0.6186,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Brown label \n\nPublishers:\nA1 - Jowcol Music BMI\nA2 - Blue Horizon Mus. Co. BMI\nA3 - Streeterville Music BMI\nA4 - Miyako Music BMI\nB1 - Aisha BMI\nB2 - Jowcol Music BMI\nB3 - Ecaroh Music ASCAP",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Welcome",
+     "artist": "Doug Carn",
+     "duration": "1:15"
+    },
+    {
+     "position": "A2",
+     "title": "Little B's Poem",
+     "artist": "Doug Carn",
+     "duration": "3:50"
+    },
+    {
+     "position": "A3",
+     "title": "Moon Child",
+     "artist": "Doug Carn",
+     "duration": "7:56"
+    },
+    {
+     "position": "A4",
+     "title": "Infant Eyes",
+     "artist": "Doug Carn",
+     "duration": "9:50"
+    },
+    {
+     "position": "B1",
+     "title": "Passion Dance",
+     "artist": "Doug Carn",
+     "duration": "5:58"
+    },
+    {
+     "position": "B2",
+     "title": "Acknowledgement",
+     "artist": "Doug Carn",
+     "duration": "8:45"
+    },
+    {
+     "position": "B3",
+     "title": "Peace",
+     "artist": "Doug Carn",
+     "duration": "4:30"
+    }
+   ]
+  },
+  {
+   "id": "d3956829",
+   "discogsId": 3956829,
+   "title": "40 Χρόνια Jazz No 1",
+   "artist": "Μίμης Πλέσσας",
+   "year": 1981,
+   "era": "VINTAGE",
+   "label": "Columbia",
+   "country": "Greece",
+   "styles": [
+    "Bossa Nova",
+    "Easy Listening"
+   ],
+   "coverUrl": "https://i.discogs.com/mmHLVKnXmFrkkGF5aZiivWaYvI6fukEv55qNZOvSiN0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTY4/MjktMTQ1ODY2ODM1/NS02MTk1LmpwZWc.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Ζωντανή ηχογράφηση της συναυλίας του Μίμη Πλέσσα στο Δημοτικό Θέατρο Πειραιά, Έκφραση '80-81.\r\n(Live recording).\r\n\r\n℗ 1981 EMIAL.\r\nMade and printed in Greece.\r\n",
+   "tracks": [
+    {
+     "position": "Α1",
+     "title": "How High The Moon",
+     "artist": "Το Κουαρτέττο Του Μίμη Πλέσσα",
+     "duration": ""
+    },
+    {
+     "position": "Α2",
+     "title": "Django",
+     "artist": "Το Κουαρτέττο Του Μίμη Πλέσσα",
+     "duration": ""
+    },
+    {
+     "position": "Α3",
+     "title": "Night And Day",
+     "artist": "Κουαρτέτο Με Τον Στέλιο Βήχο",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Bernie's Tune",
+     "artist": "Το Κουαρτέτο Με Τον Γιάννη Θεοδωρίδη Και Τον Τάσο Κλαβανίδη",
+     "duration": ""
+    },
+    {
+     "position": "Β1",
+     "title": "Theme A",
+     "artist": "Κουαρτέτο Με Τον Γιάννη Θεοδωρίδη",
+     "duration": ""
+    },
+    {
+     "position": "Β2",
+     "title": "Broadway",
+     "artist": "Το Τρίο Μανώλη Μικέλη",
+     "duration": ""
+    },
+    {
+     "position": "Β3",
+     "title": "Blues In F",
+     "artist": "\"40 Χρόνια Jazz\" Musicians",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d38115255",
+   "discogsId": 38115255,
+   "title": "Soliloquy",
+   "artist": "Sylvia Brooks",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "SBM Records (3)",
+   "country": "US",
+   "styles": [
+    "Vocal",
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/f1L5Vq_Lmyvpycpmpa69q8XVyw8yBjI2hCiA9U6AhVA/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTE1/MjU1LTE3ODY0Mjc4/MjYtNTQ5OC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6828,
+   "vibe": 83,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Issued in a Digi-pak sleeve",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Soul Eyes",
+     "artist": "Sylvia Brooks",
+     "duration": "4:56"
+    },
+    {
+     "position": "2",
+     "title": "Talks A Good Game",
+     "artist": "Sylvia Brooks",
+     "duration": "3:17"
+    },
+    {
+     "position": "3",
+     "title": "Fragile",
+     "artist": "Sylvia Brooks",
+     "duration": "3:49"
+    },
+    {
+     "position": "4",
+     "title": "A Letter To Sophie",
+     "artist": "Sylvia Brooks",
+     "duration": "3:55"
+    },
+    {
+     "position": "5",
+     "title": "Lizzie's Dance",
+     "artist": "Sylvia Brooks",
+     "duration": "5:37"
+    },
+    {
+     "position": "6",
+     "title": "Instinct Of Love",
+     "artist": "Sylvia Brooks",
+     "duration": "5:51"
+    },
+    {
+     "position": "7",
+     "title": "Temptation",
+     "artist": "Sylvia Brooks",
+     "duration": "3:25"
+    },
+    {
+     "position": "8",
+     "title": "I Was Telling Him About You",
+     "artist": "Sylvia Brooks",
+     "duration": "3:51"
+    }
+   ]
+  },
+  {
+   "id": "d32378643",
+   "discogsId": 32378643,
+   "title": "Ephemeral Locations",
+   "artist": "Udo Schindler & Paul Rogers",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Confront",
+   "country": "UK",
+   "styles": [
+    "Free Improvisation"
+   ],
+   "coverUrl": "https://i.discogs.com/MpZ_epg4dfwwY2s4XuMKsrqd8v7xR9QCnjj3vHpKxXE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzc4/NjQzLTE3MzIzODg3/NTMtMTk3Ni5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 2,
+   "score": 0.5431,
+   "vibe": 48,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Limited edition compact disc // 150 copies\n\nRecorded live by [...]\nProjektraum Streitfeld, Munich\n7 December 2023\n\nPaul Rogers plays Thomastik strings\n\n℗ Confront Recordings 2024",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Ephemeral Locations",
+     "artist": "Udo Schindler & Paul Rogers",
+     "duration": "51:21"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
