@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T09:35:23Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d21395962",
+   "discogsId": 21395962,
+   "title": "Sings And Plays",
+   "artist": "Chet Baker & Len Mercer And His Orchestra",
+   "year": 1970,
+   "era": "VINTAGE",
+   "label": "Joker (2)",
+   "country": "Italy",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/1Q2mOvBFtO8yYn3iMOPvxxoitgfgkyiuC5GKbPSoo-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzk1/OTYyLTE2Mzk4MzY5/MTYtNDYwNC5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.6745,
+   "vibe": 81,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "I Should Care",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "2:46"
+    },
+    {
+     "position": "A2",
+     "title": "Violets For Your Fur",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "3:20"
+    },
+    {
+     "position": "A3",
+     "title": "The Song Is You",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "2:33"
+    },
+    {
+     "position": "A4",
+     "title": "When I Fall In Love",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "3:38"
+    },
+    {
+     "position": "A5",
+     "title": "Good-Bye",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "5:07"
+    },
+    {
+     "position": "B1",
+     "title": "Autumn In New York",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "3:35"
+    },
+    {
+     "position": "B2",
+     "title": "Angel Eyes",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "4:38"
+    },
+    {
+     "position": "B3",
+     "title": "Street Of Dreams",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "2:30"
+    },
+    {
+     "position": "B4",
+     "title": "Forgetful",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "2:48"
+    },
+    {
+     "position": "B5",
+     "title": "Deep In A Dream",
+     "artist": "Chet Baker & Len Mercer And His Orchestra",
+     "duration": "4:35"
+    }
+   ]
+  },
+  {
+   "id": "d6397089",
+   "discogsId": 6397089,
+   "title": "Bluesette",
+   "artist": "Hank Jones",
+   "year": 1979,
+   "era": "VINTAGE",
+   "label": "Black And Blue",
+   "country": "France",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/20eVGGtDWjFaRTwISyxJZbbA_PsfmbUplPqFJXbQ48s/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTcw/ODktMTQxODIyNTU1/My02MTQ0LmpwZWc.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 5,
+   "score": 0.6169,
+   "vibe": 67,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Made in France / Recorded on July 22nd 1979 at RAK studio, London, by Doug Hopkins.\nThe sleeve notes are in French and English.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Bluesette",
+     "artist": "Hank Jones",
+     "duration": "5:47"
+    },
+    {
+     "position": "A2",
+     "title": "Blue And Sentimental",
+     "artist": "Hank Jones",
+     "duration": "3:10"
+    },
+    {
+     "position": "A3",
+     "title": "Milt's Mood",
+     "artist": "Hank Jones",
+     "duration": "5:23"
+    },
+    {
+     "position": "A4",
+     "title": "Blues In My Heart",
+     "artist": "Hank Jones",
+     "duration": "7:53"
+    },
+    {
+     "position": "B1",
+     "title": "Things Ain't What They Used To Be",
+     "artist": "Hank Jones",
+     "duration": "5:28"
+    },
+    {
+     "position": "B2",
+     "title": "Azure",
+     "artist": "Hank Jones",
+     "duration": "7:18"
+    },
+    {
+     "position": "B3",
+     "title": "Down",
+     "artist": "Hank Jones",
+     "duration": "5:18"
+    },
+    {
+     "position": "B4",
+     "title": "Saint James Infirmary",
+     "artist": "Hank Jones",
+     "duration": "3:17"
+    }
+   ]
+  },
+  {
+   "id": "d14849337",
+   "discogsId": 14849337,
+   "title": "Tristeza On Piano",
+   "artist": "The Oscar Peterson Trio",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "MPS Records",
+   "country": "US",
+   "styles": [
+    "Swing",
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/re0EsQXfJr-dVqI9mgaadJMIRaiA56vr8Ye4KJKzFL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQ5/MzM3LTE1ODI4MzMx/NDUtODI5MS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.6002,
+   "vibe": 63,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "First two catalogue numbers on cover, third & fourth on labels.\n\n©1972 BASF Systems Inc. Bedford Mass. 01730 Made in U.S.A.\n\nLabel rim text \"A PRODUCT OF BASF SYSTEMS INC. BEDFORD MASSACHUSETTS, MADE IN U.S.A.\" ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Tristeza",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "3:13"
+    },
+    {
+     "position": "A2",
+     "title": "Nightingale",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "6:42"
+    },
+    {
+     "position": "A3",
+     "title": "Porgy",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "6:12"
+    },
+    {
+     "position": "A4",
+     "title": "Triste",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "5:21"
+    },
+    {
+     "position": "B1",
+     "title": "You Stepped Out Of A Dream",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "3:31"
+    },
+    {
+     "position": "B2",
+     "title": "Watch What Happens",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "6:10"
+    },
+    {
+     "position": "B3",
+     "title": "Down Here On The Ground",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "8:46"
+    },
+    {
+     "position": "B4",
+     "title": "Fly Me To The Moon",
+     "artist": "The Oscar Peterson Trio",
+     "duration": "4:38"
+    }
+   ]
+  },
+  {
+   "id": "d36491308",
+   "discogsId": 36491308,
+   "title": "Katanga!",
+   "artist": "Curtis Amy & Dupree Bolton",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "Pacific Jazz",
+   "country": "Japan",
+   "styles": [
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/S_aVNrZnjcTWbzEo-uZk3TD6H7nLj8jxVKVe-Ps6FjA/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDkx/MzA4LTE3NzE1ODIx/NTEtNzk0Ni5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6209,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded 3 February 1963\n\n1st cat# on obi and disk face, 2nd cat# on spine and in 4-page insert\nThe Universal Music logo is repeated 4x in matrix string",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Katanga",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "3:06"
+    },
+    {
+     "position": "2",
+     "title": "Lonely Woman",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "3:48"
+    },
+    {
+     "position": "3",
+     "title": "Native Land",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "10:22"
+    },
+    {
+     "position": "4",
+     "title": "Amyable",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "6:13"
+    },
+    {
+     "position": "5",
+     "title": "You Don't Know What Love Is",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "5:59"
+    },
+    {
+     "position": "6",
+     "title": "A Shade Of Brown",
+     "artist": "Curtis Amy & Dupree Bolton",
+     "duration": "5:57"
+    }
+   ]
+  },
+  {
+   "id": "d26966330",
+   "discogsId": 26966330,
+   "title": "Timepeace",
+   "artist": "Terry Callier",
+   "year": 2023,
+   "era": "MODERN",
+   "label": "Music On Vinyl",
+   "country": "USA & Europe",
+   "styles": [
+    "Soul-Jazz",
+    "Soul"
+   ],
+   "coverUrl": "https://i.discogs.com/UoDeUH9Gt8cZLhYMLX0bm-sYnyZbv-l80AVqnxOO4uU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTY2/MzMwLTE2ODM2NDIz/MTgtODEzMy5wbmc.jpeg",
+   "ratingAvg": 4.75,
+   "ratingCount": 48,
+   "score": 0.6202,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Contains a sheet with lyrics and credits, looking similar to the 1998 release",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Ride Sweet Ride (Intro)",
+     "artist": "Terry Callier",
+     "duration": "2:49"
+    },
+    {
+     "position": "A2",
+     "title": "Lazarus Man",
+     "artist": "Terry Callier",
+     "duration": "8:26"
+    },
+    {
+     "position": "A3",
+     "title": "Keep Your Heart Right",
+     "artist": "Terry Callier",
+     "duration": "4:53"
+    },
+    {
+     "position": "A4",
+     "title": "Java Sparrow",
+     "artist": "Terry Callier",
+     "duration": "5:12"
+    },
+    {
+     "position": "A5",
+     "title": "People Get Ready / Brotherly Love",
+     "artist": "Terry Callier",
+     "duration": "6:49"
+    },
+    {
+     "position": "B1",
+     "title": "No More Blues",
+     "artist": "Terry Callier",
+     "duration": "5:43"
+    },
+    {
+     "position": "B2",
+     "title": "Timepeace",
+     "artist": "Terry Callier",
+     "duration": "8:55"
+    },
+    {
+     "position": "B3",
+     "title": "Following Your Footprints",
+     "artist": "Terry Callier",
+     "duration": "6:36"
+    },
+    {
+     "position": "B4",
+     "title": "Love Theme From Spartacus",
+     "artist": "Terry Callier",
+     "duration": "4:29"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
