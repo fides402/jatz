@@ -1,6 +1,6 @@
 {
  "date": "2026-W51",
- "generatedAt": "2026-12-19T18:09:02Z",
+ "generatedAt": "2026-12-20T18:11:11Z",
  "profile": "rap",
  "albums": [
   {
@@ -547,10 +547,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4452009321",
+   "discogsId": 0,
+   "title": "Gang Unit",
+   "artist": "Chuckyy",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/a40977aadb49a714f97fdb3172adf2f1/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Gang Unit",
+     "artist": "Chuckyy",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-4471113192",
+   "discogsId": 0,
+   "title": "OUT YO LEAGUE",
+   "artist": "KARRAHBOOO",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4ed18609ada1bed04d8e12da60ef73ab/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "OUT YO LEAGUE",
+     "artist": "KARRAHBOOO",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 13
+  "modern": 15
  }
 }
