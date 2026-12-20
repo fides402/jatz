@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T09:43:44Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d1800872",
+   "discogsId": 1800872,
+   "title": "The Dancer",
+   "artist": "Rachel Gould",
+   "year": 1982,
+   "era": "VINTAGE",
+   "label": "Trion",
+   "country": "Germany",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/NLgK6x1oWztth8XAx6TCZKUHxbQCPFn-akyDUmC1CLc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDA4/NzItMTUzNDcwNzM3/My04Njk1LmpwZWc.jpeg",
+   "ratingAvg": 4.67,
+   "ratingCount": 6,
+   "score": 0.639,
+   "vibe": 72,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Taker",
+     "artist": "Rachel Gould",
+     "duration": "2:48"
+    },
+    {
+     "position": "A2",
+     "title": "I'll Never Grow",
+     "artist": "Rachel Gould",
+     "duration": "4:58"
+    },
+    {
+     "position": "A3",
+     "title": "You Make Me Nervous",
+     "artist": "Rachel Gould",
+     "duration": "3:31"
+    },
+    {
+     "position": "A4",
+     "title": "Somewhere Over The Rainbow",
+     "artist": "Rachel Gould",
+     "duration": "2:31"
+    },
+    {
+     "position": "A5",
+     "title": "The Dancer",
+     "artist": "Rachel Gould",
+     "duration": "4:56"
+    },
+    {
+     "position": "B1",
+     "title": "This Very Vamp",
+     "artist": "Rachel Gould",
+     "duration": "3:06"
+    },
+    {
+     "position": "B2",
+     "title": "Not Just A Word",
+     "artist": "Rachel Gould",
+     "duration": "5:48"
+    },
+    {
+     "position": "B3",
+     "title": "Little Brother",
+     "artist": "Rachel Gould",
+     "duration": "3:52"
+    },
+    {
+     "position": "B4",
+     "title": "Sophisticated Lady",
+     "artist": "Rachel Gould",
+     "duration": "4:38"
+    },
+    {
+     "position": "B5",
+     "title": "Nuage Vide",
+     "artist": "Rachel Gould",
+     "duration": "3:03"
+    }
+   ]
+  },
+  {
+   "id": "d11135316",
+   "discogsId": 11135316,
+   "title": "The Hunter",
+   "artist": "Joe Sample",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "MCA Records",
+   "country": "Japan",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/0cMgf_nOse-wBPRrZCXM6-W2psXg3Wz5oetmf8eZKJA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM1/MzE2LTE1MTY1NTk3/MTItODcyNi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6162,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Blue Sky Label - Japanese Issue [label variation]\nIncludes OBI and insert",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Hunter",
+     "artist": "Joe Sample",
+     "duration": "5:51"
+    },
+    {
+     "position": "A2",
+     "title": "Blue Ballet",
+     "artist": "Joe Sample",
+     "duration": "4:09"
+    },
+    {
+     "position": "A3",
+     "title": "Beauty And The Beast",
+     "artist": "Joe Sample",
+     "duration": "6:30"
+    },
+    {
+     "position": "B1",
+     "title": "Wings Of Fire",
+     "artist": "Joe Sample",
+     "duration": "5:47"
+    },
+    {
+     "position": "B2",
+     "title": "Just A Little Higher",
+     "artist": "Joe Sample",
+     "duration": "5:33"
+    },
+    {
+     "position": "B3",
+     "title": "Night Flight",
+     "artist": "Joe Sample",
+     "duration": "9:30"
+    }
+   ]
+  },
+  {
+   "id": "d3756957",
+   "discogsId": 3756957,
+   "title": "Abercrombie Quartet",
+   "artist": "John Abercrombie Quartet",
+   "year": 1981,
+   "era": "VINTAGE",
+   "label": "ECM Records",
+   "country": "Spain",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/EFOG28ap7wQmFD_qXgajgfffL9FWCkhc4vrgXW2Hug8/rs:fit/g:sm/q:90/h:387/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTY5/NTctMTM0MzE0MzY4/NC0xNTcyLmpwZWc.jpeg",
+   "ratingAvg": 4.22,
+   "ratingCount": 9,
+   "score": 0.5705,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded November 1979 at Talent Studio, Oslo.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Blue Wolf",
+     "artist": "John Abercrombie Quartet",
+     "duration": "8:20"
+    },
+    {
+     "position": "A2",
+     "title": "Dear Rain",
+     "artist": "John Abercrombie Quartet",
+     "duration": "6:49"
+    },
+    {
+     "position": "A3",
+     "title": "Stray",
+     "artist": "John Abercrombie Quartet",
+     "duration": "6:31"
+    },
+    {
+     "position": "B1",
+     "title": "Madagascar",
+     "artist": "John Abercrombie Quartet",
+     "duration": "9:00"
+    },
+    {
+     "position": "B2",
+     "title": "Riddles",
+     "artist": "John Abercrombie Quartet",
+     "duration": "8:07"
+    },
+    {
+     "position": "B3",
+     "title": "Foolish Dog",
+     "artist": "John Abercrombie Quartet",
+     "duration": "6:16"
+    }
+   ]
+  },
+  {
+   "id": "d17752720",
+   "discogsId": 17752720,
+   "title": "The Absence",
+   "artist": "Melody Gardot",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Decca",
+   "country": "Europe",
+   "styles": [
+    "Soul-Jazz",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/7Xt0LEqiq3xX3omRJFB4-FsPUqsCv3bSRTzzLxhKb6w/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzUy/NzIwLTE2MTUyMzI4/MTQtNDQ1Ni5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 16,
+   "score": 0.7334,
+   "vibe": 96,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "180 grams vinyl is housed in a printed inner sleeve (Photo on front, tracklist, credits & studios on back)\n\nOn labels and back cover:\nⓅ 2012 Melody Gardot, under exclusive license to Decca, a division of Universal Music Operations Limited.\nⒸ 2012 Decca, a division of Universal Music Operations Limited.\nThe copyright in this sound is owned by Melody Gardot, under exclusive license to Decca, a division of Universal Music Operations Limited.\nMade in EU.\n\nPublishers:\nOld Edward Music Publishing (ASCAP) (All tracks)\nWB Music Corp (All tracks)\nTrack II (A2) also Backyard Industries Publishing (ASCAP",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Mira",
+     "artist": "Melody Gardot",
+     "duration": "4:16"
+    },
+    {
+     "position": "A2",
+     "title": "Amalia",
+     "artist": "Melody Gardot",
+     "duration": "3:03"
+    },
+    {
+     "position": "A3",
+     "title": "So Long",
+     "artist": "Melody Gardot",
+     "duration": "3:50"
+    },
+    {
+     "position": "A4",
+     "title": "So We Meet Again My Heartache",
+     "artist": "Melody Gardot",
+     "duration": "4:32"
+    },
+    {
+     "position": "A5",
+     "title": "Lisboa",
+     "artist": "Melody Gardot",
+     "duration": "5:27"
+    },
+    {
+     "position": "B1",
+     "title": "Impossible Love",
+     "artist": "Melody Gardot",
+     "duration": "3:49"
+    },
+    {
+     "position": "B2",
+     "title": "If I Tell You I Love You",
+     "artist": "Melody Gardot",
+     "duration": "3:35"
+    },
+    {
+     "position": "B3",
+     "title": "Goodbye",
+     "artist": "Melody Gardot",
+     "duration": "3:41"
+    },
+    {
+     "position": "B4",
+     "title": "Se Voce Me Ama",
+     "artist": "Melody Gardot",
+     "duration": "4:56"
+    },
+    {
+     "position": "B5",
+     "title": "My Heart Won't Have It Any Other Way",
+     "artist": "Melody Gardot",
+     "duration": "2:34"
+    },
+    {
+     "position": "B6",
+     "title": "Iemanja",
+     "artist": "Melody Gardot",
+     "duration": "4:00"
+    }
+   ]
+  },
+  {
+   "id": "d34828619",
+   "discogsId": 34828619,
+   "title": "The Soothsayer",
+   "artist": "Wayne Shorter",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "Blue Note",
+   "country": "Worldwide",
+   "styles": [
+    "Hard Bop",
+    "Post Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/jwEWmkmoCkNx0BC6sCV40SAnVkvswcgI2ByQ7YZTHDU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODI4/NjE5LTE3NTcyODcy/MjQtMjMzMS5qcGVn.jpeg",
+   "ratingAvg": 4.68,
+   "ratingCount": 118,
+   "score": 0.5697,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded at Van Gelder Studios, New Jersey on March 4, 1965.\n\n\"Made in Germany\" sticker on the back cover shrink wrap.\n\nThe catalogue number \"6807007\" appears on the back cover, labels and spine.\nThe catalogue number \"00602468070078\" appears on the back cover and labels.\nThe catalogue number \"988\" appears on the front cover and spine.\nThe catalogue number \"LT-988\" appears on the back cover.\nThe catalogue number \"LT 988\" appears on the labels.\n\nRunouts are etched.\n\nA Universal Music Company\nBlue Note Records Inc.\nA Blue Note Records release; ℗ 1979 © 2025 Capitol Records, LLC.\nUniversal Interna",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Lost",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Angola",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "The Big Push",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "The Soothsayer",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Lady Day",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Valse Triste",
+     "artist": "Wayne Shorter",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
