@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T11:04:47Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d4856658",
+   "discogsId": 4856658,
+   "title": "Antonio Carlos Jobim Plays Jobim",
+   "artist": "Antonio Carlos Jobim",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Polydor",
+   "country": "France",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/N8qD7k2XmtEUeZKhsZZlDqWLpEpaEeJ0FfHw0UKMASc/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTY2/NTgtMTY1MTYxMDgz/Ni02NTkwLmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 20,
+   "score": 0.7019,
+   "vibe": 88,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded in New York City on May 9 & 10, 1963\n\nOn back sleeve, next to liner notes : Printed and made in England by MacNeill Press London SEI\nOn bottom right of back sleeve : SIAT-PARIS (printer)\nOn labels, squared next to Rights Society D.R. : Made in France\n\nAll runouts are machine-stamped.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Girl From Ipanema",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:40"
+    },
+    {
+     "position": "A2",
+     "title": "O Morro",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "3:20"
+    },
+    {
+     "position": "A3",
+     "title": "Agua De Beber",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:50"
+    },
+    {
+     "position": "A4",
+     "title": "Dreamer",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:34"
+    },
+    {
+     "position": "A5",
+     "title": "Favela",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "3:18"
+    },
+    {
+     "position": "A6",
+     "title": "Insensatez",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:52"
+    },
+    {
+     "position": "B1",
+     "title": "Corcovado",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:22"
+    },
+    {
+     "position": "B2",
+     "title": "One Note Samba",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:15"
+    },
+    {
+     "position": "B3",
+     "title": "Meditation",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "3:15"
+    },
+    {
+     "position": "B4",
+     "title": "Jazz Samba (So Danco Samba)",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:19"
+    },
+    {
+     "position": "B5",
+     "title": "Chega De Saudade",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "4:20"
+    },
+    {
+     "position": "B6",
+     "title": "Desafinado",
+     "artist": "Antonio Carlos Jobim",
+     "duration": "2:43"
+    }
+   ]
+  },
+  {
+   "id": "d2209258",
+   "discogsId": 2209258,
+   "title": "Gentle Eyes",
+   "artist": "Art Farmer",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Mainstream Records",
+   "country": "US",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/UtEO5K_y-TgTeEGOHenx1--s0_OWcgZ1B7TSBUyblzk/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDky/NTgtMTQ2NjcxODc4/NS03MzgxLmpwZWc.jpeg",
+   "ratingAvg": 4.56,
+   "ratingCount": 59,
+   "score": 0.6492,
+   "vibe": 75,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Inside gatefold:\nCo-produced by Mainstream Records and ORF (Austrian Broadcasting Corp.)\n℗ 1972 Mainstream Records\nThis recording was produced in our radio studio in Vienna\n\nOn labels:\nA Red Lion Production\nA Trademark of Red Lion Productions, Ltd., Inc.\n℗ 1972 Mainstream Records\nA Product of Mainstream Records, Inc. • 1700 Broadway • New York, N.Y. 10019 • Made in USA \n\n\nNo publisher or rights society listed for B1",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "A Time For Love",
+     "artist": "Art Farmer",
+     "duration": "5:15"
+    },
+    {
+     "position": "A2",
+     "title": "Didn't We",
+     "artist": "Art Farmer",
+     "duration": "3:03"
+    },
+    {
+     "position": "A3",
+     "title": "Soulsides",
+     "artist": "Art Farmer",
+     "duration": "4:23"
+    },
+    {
+     "position": "A4",
+     "title": "So Are You",
+     "artist": "Art Farmer",
+     "duration": "3:30"
+    },
+    {
+     "position": "A5",
+     "title": "Song Of No Regrets",
+     "artist": "Art Farmer",
+     "duration": "4:53"
+    },
+    {
+     "position": "B1",
+     "title": "Gentle Rain",
+     "artist": "Art Farmer",
+     "duration": "4:51"
+    },
+    {
+     "position": "B2",
+     "title": "We've Only Just Begun",
+     "artist": "Art Farmer",
+     "duration": "3:10"
+    },
+    {
+     "position": "B3",
+     "title": "God Bless The Child",
+     "artist": "Art Farmer",
+     "duration": "4:50"
+    },
+    {
+     "position": "B4",
+     "title": "Gloomy Morning",
+     "artist": "Art Farmer",
+     "duration": "5:10"
+    },
+    {
+     "position": "B5",
+     "title": "Gentle Eyes",
+     "artist": "Art Farmer",
+     "duration": "3:25"
+    }
+   ]
+  },
+  {
+   "id": "d9196357",
+   "discogsId": 9196357,
+   "title": "The Electrifying Eddie Harris",
+   "artist": "Eddie Harris",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "Atlantic",
+   "country": "Canada",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/4f40SsbnKufzk7I0Dzl-bGYFTF6F-sU_hW-1K0n8x64/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTYz/NTctMTU4NjQ4Mjkw/Ny00NTcxLmpwZWc.jpeg",
+   "ratingAvg": 4.2,
+   "ratingCount": 10,
+   "score": 0.6302,
+   "vibe": 70,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Unboxed Atlantic logo on the red labels with black text. Different from another [url=https://www.discogs.com/Eddie-Harris-The-Electrifying-Eddie-Harris/release/10089773]Canadian SD 1495[/url] which label differences include it having a boxed Atlantic logo. ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Theme In Search Of A Movie",
+     "artist": "Eddie Harris",
+     "duration": "4:04"
+    },
+    {
+     "position": "A2",
+     "title": "Listen Here",
+     "artist": "Eddie Harris",
+     "duration": "7:37"
+    },
+    {
+     "position": "A3",
+     "title": "Judie's Theme",
+     "artist": "Eddie Harris",
+     "duration": "4:34"
+    },
+    {
+     "position": "B1",
+     "title": "Sham Time",
+     "artist": "Eddie Harris",
+     "duration": "6:44"
+    },
+    {
+     "position": "B2",
+     "title": "Spanish Bull",
+     "artist": "Eddie Harris",
+     "duration": "8:09"
+    },
+    {
+     "position": "B3",
+     "title": "I Don't Want No One But You",
+     "artist": "Eddie Harris",
+     "duration": "3:35"
+    }
+   ]
+  },
+  {
+   "id": "d19919611",
+   "discogsId": 19919611,
+   "title": "Go Find The Moon (The Audition Tape)",
+   "artist": "Laura Nyro",
+   "year": 2021,
+   "era": "MODERN",
+   "label": "Omnivore Recordings",
+   "country": "US",
+   "styles": [
+    "Soul",
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/F-xVac7DevWClUxarIN_iCLFP7mE05cB_f3z1iXwnwc/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTE5/NjExLTE3NzQ1NDM0/NjYtMzU0NC5qcGVn.jpeg",
+   "ratingAvg": 4.2,
+   "ratingCount": 5,
+   "score": 0.5902,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "In the summer of 1966, an 18-year-old Laura Nyro auditioned for Milt Okun, one of the most respected music producers of the day, and Artie Mogull, a noted A&R man. After the session, these eventual music business legends, were so blown away that Mogull became her manager, and Okun signed on to produce her debut record, More Than Just A Discovery. Go Find The Moon: The Audition Tape puts the listener in the room at the very beginning of Nyro's legendary career. It was natural. It was organic. It was pure Laura Nyro. Available now, for the first time, it includes \"And When I Die,\" as well as son",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "And When I Die",
+     "artist": "Laura Nyro",
+     "duration": "2:40"
+    },
+    {
+     "position": "2",
+     "title": "Lazy Susan (False Start)",
+     "artist": "Laura Nyro",
+     "duration": "0:27"
+    },
+    {
+     "position": "3",
+     "title": "Enough Of You",
+     "artist": "Laura Nyro",
+     "duration": "2:36"
+    },
+    {
+     "position": "4",
+     "title": "In And Out",
+     "artist": "Laura Nyro",
+     "duration": "0:59"
+    },
+    {
+     "position": "5",
+     "title": "Go Find The Moon",
+     "artist": "Laura Nyro",
+     "duration": "2:59"
+    },
+    {
+     "position": "6",
+     "title": "Luckie / Studio Talk",
+     "artist": "Laura Nyro",
+     "duration": "3:46"
+    },
+    {
+     "position": "7",
+     "title": "When Sunny Gets Blue (Fragment) / Kansas City (Fragment) / I Only Want To Be With You (Fragment)",
+     "artist": "Laura Nyro",
+     "duration": "1:54"
+    },
+    {
+     "position": "8",
+     "title": "Lazy Susan",
+     "artist": "Laura Nyro",
+     "duration": "3:10"
+    }
+   ]
+  },
+  {
+   "id": "d30863940",
+   "discogsId": 30863940,
+   "title": "Live At Dizzy's Club: The Music Of Elvin & McCoy",
+   "artist": "Gerald Cannon",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Woodneck Records",
+   "country": "US",
+   "styles": [
+    "Bop",
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/g_CAZmHx9hhkiMpakG-lmWJ6-zLEIWENg-3eNxO2_8w/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODYz/OTQwLTE3MTc0NDg5/MzgtMjQ5Mi5qcGVn.jpeg",
+   "ratingAvg": 4.83,
+   "ratingCount": 6,
+   "score": 0.5697,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded over two nights and four sets at Dizzy's Club in New York City.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "EJ's Blues",
+     "artist": "Gerald Cannon",
+     "duration": "8:47"
+    },
+    {
+     "position": "2",
+     "title": "Three Elders",
+     "artist": "Gerald Cannon",
+     "duration": "6:35"
+    },
+    {
+     "position": "3",
+     "title": "3 Card Molly",
+     "artist": "Gerald Cannon",
+     "duration": "10:34"
+    },
+    {
+     "position": "4",
+     "title": "Search For Peace",
+     "artist": "Gerald Cannon",
+     "duration": "7:47"
+    },
+    {
+     "position": "5",
+     "title": "Blues In The Minor",
+     "artist": "Gerald Cannon",
+     "duration": "11:16"
+    },
+    {
+     "position": "6",
+     "title": "Home",
+     "artist": "Gerald Cannon",
+     "duration": "8:33"
+    },
+    {
+     "position": "7",
+     "title": "Contemporary Focus",
+     "artist": "Gerald Cannon",
+     "duration": "13:38"
+    },
+    {
+     "position": "8",
+     "title": "Inception",
+     "artist": "Gerald Cannon",
+     "duration": "5:08"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
