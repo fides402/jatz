@@ -1,0 +1,154 @@
+{
+ "date": "2026-W52",
+ "generatedAt": "2026-12-21T21:57:37Z",
+ "profile": "rap",
+ "albums": [
+  {
+   "id": "rap-deezer-1150792091",
+   "discogsId": 0,
+   "title": "hang in there, it gets worse",
+   "artist": "Mike",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "album"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d18d6e6355529a17b0d422f212a86e72/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "(Intro) It Gets Worse",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Path to Nowhere (Zombie pt.3)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Sighing Star (feat. baby angel)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "the miserable",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Sleazy Business",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "Truth or Consequences, NM",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "Too Much",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Prince of the County",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "Ballpark",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "10",
+     "title": "Hang in There",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "11",
+     "title": "A Little More (feat. Max B)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "12",
+     "title": "Hard 2 Sleep",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "13",
+     "title": "Brand New Day (feat. Jespfur)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "14",
+     "title": "Folklore",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "15",
+     "title": "LochNess (feat. Cletus Strap)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "16",
+     "title": "Pop Rocks (feat. Sideshow)",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "17",
+     "title": "Love Drug",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "18",
+     "title": "Mt. Misery",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "19",
+     "title": "World Maker!",
+     "artist": "Mike",
+     "duration": ""
+    },
+    {
+     "position": "20",
+     "title": "(Outro) Storyteller (feat. Milehin)",
+     "artist": "Mike",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  }
+ ],
+ "counts": {
+  "vintage": 0,
+  "modern": 1
+ }
+}
