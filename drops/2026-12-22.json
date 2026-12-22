@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T10:42:09Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d19277914",
+   "discogsId": 19277914,
+   "title": "Juan Salvador",
+   "artist": "Juan Salvador",
+   "year": 1975,
+   "era": "VINTAGE",
+   "label": "Caytronics",
+   "country": "US",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Tl149sQ_mDWnatUIe0fQkN5XoKPK8aU8bsft7dbDEP4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc3/OTE0LTE2MjQ2NjIx/MDAtOTI3Ny5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6586,
+   "vibe": 77,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Al Doblar La Esquina",
+     "artist": "Juan Salvador",
+     "duration": "2:53"
+    },
+    {
+     "position": "A2",
+     "title": "La Triguena",
+     "artist": "Juan Salvador",
+     "duration": "3:40"
+    },
+    {
+     "position": "A3",
+     "title": "Hoy Comi Con El Abuelo",
+     "artist": "Juan Salvador",
+     "duration": "2:58"
+    },
+    {
+     "position": "A4",
+     "title": "De Un Raro Mirar",
+     "artist": "Juan Salvador",
+     "duration": "2:50"
+    },
+    {
+     "position": "A5",
+     "title": "La Martiniana",
+     "artist": "Juan Salvador",
+     "duration": "3:09"
+    },
+    {
+     "position": "B1",
+     "title": "Con Estas Ganas",
+     "artist": "Juan Salvador",
+     "duration": "2:52"
+    },
+    {
+     "position": "B2",
+     "title": "Mi Padre Y Mi Casa",
+     "artist": "Juan Salvador",
+     "duration": "2:56"
+    },
+    {
+     "position": "B3",
+     "title": "Quiero Abrazarte Tanto",
+     "artist": "Juan Salvador",
+     "duration": "3:08"
+    },
+    {
+     "position": "B4",
+     "title": "La Tarde",
+     "artist": "Juan Salvador",
+     "duration": "2:25"
+    },
+    {
+     "position": "B5",
+     "title": "Guajira Veracruzana",
+     "artist": "Juan Salvador",
+     "duration": "2:45"
+    },
+    {
+     "position": "B6",
+     "title": "La Alondra",
+     "artist": "Juan Salvador",
+     "duration": "3:05"
+    }
+   ]
+  },
+  {
+   "id": "d2884295",
+   "discogsId": 2884295,
+   "title": "Christmas Album",
+   "artist": "Herb Alpert & The Tijuana Brass",
+   "year": 1981,
+   "era": "VINTAGE",
+   "label": "A&M Records",
+   "country": "US",
+   "styles": [
+    "Latin Jazz",
+    "Holiday"
+   ],
+   "coverUrl": "https://i.discogs.com/LNj8p7a4zoBB3Ri6B1n0xu0M7RepDCT0NklXcBa4DDo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODQy/OTUtMTMwNTU5NDM1/OC5qcGVn.jpeg",
+   "ratingAvg": 4.13,
+   "ratingCount": 31,
+   "score": 0.5973,
+   "vibe": 62,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Studios: A&M Recording Studios / Gold Star Recording Studios.\r\nThis album was previously released as the 1968 SP-4166.\r\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Winter Wonderland",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:05"
+    },
+    {
+     "position": "A2",
+     "title": "Jingle Bells",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:03"
+    },
+    {
+     "position": "A3",
+     "title": "My Favorite Things",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:00"
+    },
+    {
+     "position": "A4",
+     "title": "The Christmas Song",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "4:25"
+    },
+    {
+     "position": "A5",
+     "title": "Las Mananitas",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "2:56"
+    },
+    {
+     "position": "B1",
+     "title": "Sleigh Ride",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:54"
+    },
+    {
+     "position": "B2",
+     "title": "The Bell That Couldn't Jingle",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "2:53"
+    },
+    {
+     "position": "B3",
+     "title": "Let It Snow, Let It Snow, Let It Snow",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:40"
+    },
+    {
+     "position": "B4",
+     "title": "Jingle Bell Rock",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "1:50"
+    },
+    {
+     "position": "B5",
+     "title": "Jesu, Joy Of Man's Desiring",
+     "artist": "Herb Alpert & The Tijuana Brass",
+     "duration": "3:24"
+    }
+   ]
+  },
+  {
+   "id": "d11201382",
+   "discogsId": 11201382,
+   "title": "Muito Prazer",
+   "artist": "Guilherme Rodrigues Quarteto",
+   "year": 1982,
+   "era": "VINTAGE",
+   "label": "Vento De Raio",
+   "country": "Brazil",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/x8sxxUgYLdaOYtltm87Nysml8Yhm-ESkv3OuE85PcF4/rs:fit/g:sm/q:90/h:400/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAx/MzgyLTE1MTE3NDQz/NDYtNDQ5My5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 5,
+   "score": 0.5576,
+   "vibe": 52,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "O Que É Amar",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Casa Forte",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Muito Prazer",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Brigas Nunca Mais",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "O Chorinho do Felipe",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Feitio de Oração",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Yê-Melê",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Cansei de Ilusões",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Razão de Viver",
+     "artist": "Guilherme Rodrigues Quarteto",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d13802576",
+   "discogsId": 13802576,
+   "title": "4.2.19",
+   "artist": "James Brandon Lewis & John Edwards & Mark Sanders",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Otoroku",
+   "country": "UK",
+   "styles": [
+    "Free Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/7eEoKq8tZbU3-Lo028kZEI0fiHhpKYYtfE5-GBvLDWI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODAy/NTc2LTE1NjE0NjAz/NTItNjA0MC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Recorded live at Cafe OTO by Paul Skinner on the 4th February 2019. \n ",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "4.2.19",
+     "artist": "James Brandon Lewis & John Edwards & Mark Sanders",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d37442511",
+   "discogsId": 37442511,
+   "title": "Happy Girl",
+   "artist": "Nathan Davis",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "Solid Records (6)",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/woCMBHVvh3WucGucPJntkbzllJc3aGHPJ85HeYWPCeU/rs:fit/g:sm/q:90/h:493/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDQy/NTExLTE3Nzk3NDMw/MzYtNTQ1NC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5457,
+   "vibe": 49,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded – January 31, 1965, Saba Tonstudio, Villingen/Schwarzwald",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "The Flute In The Blues",
+     "artist": "Nathan Davis",
+     "duration": "4:52"
+    },
+    {
+     "position": "2",
+     "title": "Spring Can Really Hang You Up The Most",
+     "artist": "Nathan Davis",
+     "duration": "6:31"
+    },
+    {
+     "position": "3",
+     "title": "Happy Girl",
+     "artist": "Nathan Davis",
+     "duration": "7:18"
+    },
+    {
+     "position": "4",
+     "title": "Evolution",
+     "artist": "Nathan Davis",
+     "duration": "7:15"
+    },
+    {
+     "position": "5",
+     "title": "Theme From Zoltan",
+     "artist": "Nathan Davis",
+     "duration": "5:20"
+    },
+    {
+     "position": "6",
+     "title": "Along Came Byrd",
+     "artist": "Nathan Davis",
+     "duration": "2:17"
+    },
+    {
+     "position": "7",
+     "title": "Mister E.",
+     "artist": "Nathan Davis",
+     "duration": "3:22"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
