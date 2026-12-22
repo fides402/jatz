@@ -1,6 +1,6 @@
 {
  "date": "2026-W52",
- "generatedAt": "2026-12-21T21:57:37Z",
+ "generatedAt": "2026-12-22T20:15:42Z",
  "profile": "rap",
  "albums": [
   {
@@ -145,10 +145,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-1618089379",
+   "discogsId": 0,
+   "title": "All Girls Are The Same",
+   "artist": "Juice WRLD",
+   "year": 2017,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f8/6c/2a/f86c2ae0-b4eb-578c-1f02-3acb8409b815/21UMGIM53733.rgb.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "All Girls Are The Same",
+     "artist": "Juice WRLD",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 1
+  "modern": 2
  }
 }
