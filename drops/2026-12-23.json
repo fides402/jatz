@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T10:43:42Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d36641059",
+   "discogsId": 36641059,
+   "title": "Antologia Da Bossa Nova 20 Anos Depois",
+   "artist": "O Quarteto",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "Philips",
+   "country": "Brazil",
+   "styles": [
+    "MPB",
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/tCmf75r8BuVhCzALF9QiKLTQe8yaIYHfjhl05kryiXo/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjQx/MDU5LTE3NzIzMDU1/MjMtNjc3My5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6345,
+   "vibe": 71,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "℗ 1977",
+   "tracks": [
+    {
+     "position": "A1.1",
+     "title": "Zelão",
+     "artist": "O Quarteto",
+     "duration": "4:25"
+    },
+    {
+     "position": "A1.2",
+     "title": "O Nosso Olhar",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A2.1",
+     "title": "A Morte De Um Deus De Sal",
+     "artist": "O Quarteto",
+     "duration": "2:53"
+    },
+    {
+     "position": "A2.2",
+     "title": "O Barquinho",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Céu E Mar",
+     "artist": "O Quarteto",
+     "duration": "3:27"
+    },
+    {
+     "position": "A4.1",
+     "title": "Vou Deitar E Rolar (Quaquaraquaqua)",
+     "artist": "O Quarteto",
+     "duration": "2:51"
+    },
+    {
+     "position": "A4.2",
+     "title": "Deixa",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A5.1",
+     "title": "Corcovado",
+     "artist": "O Quarteto",
+     "duration": "4:55"
+    },
+    {
+     "position": "A5.2",
+     "title": "Insensatez",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "A5.3",
+     "title": "Desafinado",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B1.1",
+     "title": "Preciso Aprender A Ser Só",
+     "artist": "O Quarteto",
+     "duration": "3:08"
+    },
+    {
+     "position": "B1.2",
+     "title": "Samba De Verão",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B2.1",
+     "title": "Primavera",
+     "artist": "O Quarteto",
+     "duration": "5:24"
+    },
+    {
+     "position": "B2.2",
+     "title": "Maria Do Maranhão",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B2.3",
+     "title": "Marcha Da Quarta-Feira De Cinzas",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Oba-Lá-Lá",
+     "artist": "O Quarteto",
+     "duration": "2:47"
+    },
+    {
+     "position": "B4.1",
+     "title": "Moça Flor",
+     "artist": "O Quarteto",
+     "duration": "3:50"
+    },
+    {
+     "position": "B4.2",
+     "title": "Tristeza De Nós Dois",
+     "artist": "O Quarteto",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Manhã De Carnaval",
+     "artist": "O Quarteto",
+     "duration": "3:17"
+    }
+   ]
+  },
+  {
+   "id": "d7695063",
+   "discogsId": 7695063,
+   "title": "Travolti Da Un Insolito Destino Nell'Azzurro Mare D'Agosto (Dalla Colonna Sonora Originale Del Film)",
+   "artist": "Piero Piccioni",
+   "year": 1975,
+   "era": "VINTAGE",
+   "label": "CBS",
+   "country": "Italy",
+   "styles": [
+    "Soundtrack",
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/DJEUav5ByUXkmY8UnE8EwZWCu8GhUUmAykaS35GXWxg/rs:fit/g:sm/q:90/h:595/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTUw/NjMtMTQ0ODExNTE4/NC0yMzI1LmpwZWc.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 5,
+   "score": 0.6083,
+   "vibe": 65,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Travolti Da Un Insolito Destino Nell'Azzurro Mare D'Agosto",
+     "artist": "Piero Piccioni",
+     "duration": "3:52"
+    },
+    {
+     "position": "B",
+     "title": "Turquoise",
+     "artist": "Piero Piccioni",
+     "duration": "2:05"
+    }
+   ]
+  },
+  {
+   "id": "d10037559",
+   "discogsId": 10037559,
+   "title": "Dave Brubeck's All-Time Greatest Hits",
+   "artist": "Dave Brubeck",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "CBS",
+   "country": "Europe",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/XYQqrS0TBSNNuIpgaAjdebminJW6p908fDaeK_7TuDs/rs:fit/g:sm/q:90/h:265/w:265/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDM3/NTU5LTE0OTA1MzI1/MTQtODA4OC5qcGVn.jpeg",
+   "ratingAvg": 4.57,
+   "ratingCount": 35,
+   "score": 0.5714,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Comes in a printed gatefold sleeve with credits and liner notes on the inside, and artwork on the outside. The records are housed in CBS inner sleeves with orange logos, headings, and stars.\n\n[Inside gatefold:]\nRights society tracks A1, A4, A5, B2, B3, C2, C5, D1, D3: BMI\nRights society tracks A2, A3, B1, C1, C3, C4, D2: ASCAP\n\n\"Two Part Contention\" electronically re-recorded to simulate stereo.\n\n℗ 1974 C B S Inc. [...]\nNL printed in Holland\n\n[On labels:]\n33 ⅓ RPM\n℗ 1974 CBS, Inc.\n\nTracks published by:\nDerry Music Co. (tracks: A1, A4, A5, B2, B3, C2, C5, D3)\nWarner Bros. Music, A Div. of Warne",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Take Five",
+     "artist": "Dave Brubeck",
+     "duration": "6:23"
+    },
+    {
+     "position": "A2",
+     "title": "Night And Day",
+     "artist": "Dave Brubeck",
+     "duration": "4:55"
+    },
+    {
+     "position": "A3",
+     "title": "I'm In A Dancing Mood",
+     "artist": "Dave Brubeck",
+     "duration": "2:59"
+    },
+    {
+     "position": "A4",
+     "title": "Castilian Drums",
+     "artist": "Dave Brubeck",
+     "duration": "12:05"
+    },
+    {
+     "position": "A5",
+     "title": "Camptown Races",
+     "artist": "Dave Brubeck",
+     "duration": "1:50"
+    },
+    {
+     "position": "B1",
+     "title": "St. Louis Blues",
+     "artist": "Dave Brubeck",
+     "duration": "11:15"
+    },
+    {
+     "position": "B2",
+     "title": "Unsquare Dance",
+     "artist": "Dave Brubeck",
+     "duration": "2:05"
+    },
+    {
+     "position": "B3",
+     "title": "Two Part Contention",
+     "artist": "Dave Brubeck",
+     "duration": "10:50"
+    },
+    {
+     "position": "C1",
+     "title": "Trolley Song",
+     "artist": "Dave Brubeck",
+     "duration": "3:04"
+    },
+    {
+     "position": "C2",
+     "title": "It's A Raggy Waltz",
+     "artist": "Dave Brubeck",
+     "duration": "5:12"
+    },
+    {
+     "position": "C3",
+     "title": "My Favorite Things",
+     "artist": "Dave Brubeck",
+     "duration": "2:52"
+    },
+    {
+     "position": "C4",
+     "title": "Let's Get Away From It All",
+     "artist": "Dave Brubeck",
+     "duration": "3:57"
+    },
+    {
+     "position": "C5",
+     "title": "The Duke",
+     "artist": "Dave Brubeck",
+     "duration": "6:20"
+    },
+    {
+     "position": "D1",
+     "title": "Coracao Sensivel (Tender Heart)",
+     "artist": "Dave Brubeck",
+     "duration": "4:10"
+    },
+    {
+     "position": "D2",
+     "title": "Someday My Prince Will Come",
+     "artist": "Dave Brubeck",
+     "duration": "6:22"
+    },
+    {
+     "position": "D3",
+     "title": "Blue Rondo A La Turk",
+     "artist": "Dave Brubeck",
+     "duration": "12:07"
+    }
+   ]
+  },
+  {
+   "id": "d30175328",
+   "discogsId": 30175328,
+   "title": "Truth To Power",
+   "artist": "Black Art Jazz Collective",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "HighNote Records, Inc.",
+   "country": "US",
+   "styles": [
+    "Post Bop",
+    "Hard Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/s3v-5fSGKlacb6ob0qPBvv4pJqfS2_2GootWejrQxjQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTc1/MzI4LTE3MTExNDIz/MzMtMzMzMS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.5536,
+   "vibe": 51,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded at Trading 8's Recording Studio, Paramus, NJ on May 9 & 10, 2023.\nJohnathan Blake appears courtesy of Blue Note Records / Wayne Escoffery appears courtesy of Smoke Sessions Records / Visit Jeremy Pelt on the Web at www.jeremypelt.net / Visit Wayne Escoffery on the Web at www.wayneescoffery.com / Wayne Escoffery is a D'Addario Artist and endorses AMT Microphones.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Black Heart",
+     "artist": "Black Art Jazz Collective",
+     "duration": "5:49"
+    },
+    {
+     "position": "2",
+     "title": "The Fabricator",
+     "artist": "Black Art Jazz Collective",
+     "duration": "6:15"
+    },
+    {
+     "position": "3",
+     "title": "Truth To Power",
+     "artist": "Black Art Jazz Collective",
+     "duration": "8:20"
+    },
+    {
+     "position": "4",
+     "title": "It's Alright",
+     "artist": "Black Art Jazz Collective",
+     "duration": "7:51"
+    },
+    {
+     "position": "5",
+     "title": "Coming Of Age",
+     "artist": "Black Art Jazz Collective",
+     "duration": "5:29"
+    },
+    {
+     "position": "6",
+     "title": "DSUS",
+     "artist": "Black Art Jazz Collective",
+     "duration": "5:29"
+    },
+    {
+     "position": "7",
+     "title": "Code Switching",
+     "artist": "Black Art Jazz Collective",
+     "duration": "5:50"
+    },
+    {
+     "position": "8",
+     "title": "Soliloquy (For Sidney Poitier)",
+     "artist": "Black Art Jazz Collective",
+     "duration": "4:20"
+    },
+    {
+     "position": "9",
+     "title": "Lookin' For Leroy",
+     "artist": "Black Art Jazz Collective",
+     "duration": "6:45"
+    },
+    {
+     "position": "10",
+     "title": "Blues On Stratford Road",
+     "artist": "Black Art Jazz Collective",
+     "duration": "6:30"
+    }
+   ]
+  },
+  {
+   "id": "d30745635",
+   "discogsId": 30745635,
+   "title": "When Will The Day Come / Questions In My Mind",
+   "artist": "Rasa",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Backatcha Records",
+   "country": "UK",
+   "styles": [
+    "Fusion",
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/7czhERKdXR0NIMuZfXbAZ09iUbEvhzRMcVRZ7L_MpHo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzQ1/NjM1LTE3MTYzMzE1/MzEtNTA1NS5qcGVn.jpeg",
+   "ratingAvg": 4.57,
+   "ratingCount": 7,
+   "score": 0.5532,
+   "vibe": 51,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "When Will The Day Come",
+     "artist": "Rasa",
+     "duration": ""
+    },
+    {
+     "position": "B",
+     "title": "Questions In My Mind",
+     "artist": "Rasa",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
