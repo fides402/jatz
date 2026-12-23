@@ -1,6 +1,6 @@
 {
  "date": "2026-W52",
- "generatedAt": "2026-12-22T20:15:42Z",
+ "generatedAt": "2026-12-23T19:48:52Z",
  "profile": "rap",
  "albums": [
   {
@@ -174,10 +174,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4483541522",
+   "discogsId": 0,
+   "title": "Black N Blue",
+   "artist": "Jeezy",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3304901ac2d81cca293aae403c6cd488/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Black N Blue",
+     "artist": "Jeezy",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 2
+  "modern": 3
  }
 }
