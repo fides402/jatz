@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T10:52:31Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d36350356",
+   "discogsId": 36350356,
+   "title": "Sings Antonio Carlos Jobim",
+   "artist": "Rita Reys",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Philips",
+   "country": "Netherlands",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.7313,
+   "vibe": 95,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded at the Wisseloord Studio's, Hilversum, Holland.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "How Intensitive",
+     "artist": "Rita Reys",
+     "duration": "4:27"
+    },
+    {
+     "position": "A2",
+     "title": "Dindi",
+     "artist": "Rita Reys",
+     "duration": "4:00"
+    },
+    {
+     "position": "A3",
+     "title": "So Danco Samba",
+     "artist": "Rita Reys",
+     "duration": "3:05"
+    },
+    {
+     "position": "A4",
+     "title": "Once I Loved",
+     "artist": "Rita Reys",
+     "duration": "5:09"
+    },
+    {
+     "position": "A5",
+     "title": "Quit Night Of Quiet Stars",
+     "artist": "Rita Reys",
+     "duration": "4:14"
+    },
+    {
+     "position": "B1",
+     "title": "This Happy Madness",
+     "artist": "Rita Reys",
+     "duration": "5:05"
+    },
+    {
+     "position": "B2",
+     "title": "Triste",
+     "artist": "Rita Reys",
+     "duration": "3:26"
+    },
+    {
+     "position": "B3",
+     "title": "Song Of The Sabia",
+     "artist": "Rita Reys",
+     "duration": "5:04"
+    },
+    {
+     "position": "B4",
+     "title": "Meditation",
+     "artist": "Rita Reys",
+     "duration": "4:42"
+    },
+    {
+     "position": "B5",
+     "title": "Once Again",
+     "artist": "Rita Reys",
+     "duration": "3:33"
+    }
+   ]
+  },
+  {
+   "id": "d6151517",
+   "discogsId": 6151517,
+   "title": "She Was Too Good To Me",
+   "artist": "Chet Baker",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "CTI Records",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/RTM-y1enfnBTLrFcyx--aJ9r1_MOjA4AlL_suW_nbLg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNTE1/MTctMTU3MDAxODkx/MC03MjUwLmpwZWc.jpeg",
+   "ratingAvg": 4.66,
+   "ratingCount": 32,
+   "score": 0.6522,
+   "vibe": 76,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "\"Recorded July, October, November 1974.\"\r\n\r\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Autumn Leaves",
+     "artist": "Chet Baker",
+     "duration": "7:05"
+    },
+    {
+     "position": "A2",
+     "title": "She Was Too Good To Me",
+     "artist": "Chet Baker",
+     "duration": "4:39"
+    },
+    {
+     "position": "A3",
+     "title": "Funk In Deep Freeze",
+     "artist": "Chet Baker",
+     "duration": "6:06"
+    },
+    {
+     "position": "B1",
+     "title": "Tangerine",
+     "artist": "Chet Baker",
+     "duration": "5:29"
+    },
+    {
+     "position": "B2",
+     "title": "With A Song In My Heart",
+     "artist": "Chet Baker",
+     "duration": "4:03"
+    },
+    {
+     "position": "B3",
+     "title": "What'll I Do",
+     "artist": "Chet Baker",
+     "duration": "4:00"
+    },
+    {
+     "position": "B4",
+     "title": "It's You Or No One",
+     "artist": "Chet Baker",
+     "duration": "4:28"
+    }
+   ]
+  },
+  {
+   "id": "d8117922",
+   "discogsId": 8117922,
+   "title": "Gerry Mulligan With Chet Baker Special Added Attraction! Buddy DeFranco And His Quartet With Voices",
+   "artist": "Gerry Mulligan & Chet Baker & Buddy DeFranco",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Discos RGE",
+   "country": "Brazil",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/GbE2XLmMZb9rJ_AWbUe766lZFr7XKnnv9za85tHVFfA/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTc5/MjItMTQ1NTQ3MDE4/Mi01NTcyLmpwZWc.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.5988,
+   "vibe": 62,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Varsity Drag",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "2:20"
+    },
+    {
+     "position": "A2",
+     "title": "Speak Low",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "2:09"
+    },
+    {
+     "position": "A3",
+     "title": "Half Nelson",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "3:00"
+    },
+    {
+     "position": "A4",
+     "title": "Lady Bird",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "4:25"
+    },
+    {
+     "position": "A5",
+     "title": "Love Me Or Leave Me",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "3:25"
+    },
+    {
+     "position": "A6",
+     "title": "Swing House",
+     "artist": "Gerry Mulligan Quartet",
+     "duration": "3:18"
+    },
+    {
+     "position": "B1",
+     "title": "Star Eyes",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "3:45"
+    },
+    {
+     "position": "B2",
+     "title": "Stella By Starlight",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "4:14"
+    },
+    {
+     "position": "B3",
+     "title": "Stairway To The Stars",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "3:15"
+    },
+    {
+     "position": "B4",
+     "title": "Star Sapphire",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "2:52"
+    },
+    {
+     "position": "B5",
+     "title": "Handful Of Stars",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "3:35"
+    },
+    {
+     "position": "B6",
+     "title": "Star Of Africa",
+     "artist": "Buddy DeFranco Quartet",
+     "duration": "5:22"
+    }
+   ]
+  },
+  {
+   "id": "d18754939",
+   "discogsId": 18754939,
+   "title": "Back In Town",
+   "artist": "TAB Collective",
+   "year": 2021,
+   "era": "MODERN",
+   "label": "Herzog Records",
+   "country": "Germany",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/YEw-zQfy3IspLwhSMVWC7kZcveAW1cgCUPTCBDPDVAc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzU0/OTM5LTE2MzkwMzkz/MzktMjk2OC5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.7279,
+   "vibe": 94,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Jazz award given by Musikförderung JAZZ / BERLIN 2018\nSupported by Freie und Hansestadt Hamburg, Behörde für Kultur und Medien",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Back In Town",
+     "artist": "TAB Collective",
+     "duration": "5:00"
+    },
+    {
+     "position": "2",
+     "title": "At Midnight",
+     "artist": "TAB Collective",
+     "duration": "3:04"
+    },
+    {
+     "position": "3",
+     "title": "In Every Way",
+     "artist": "TAB Collective",
+     "duration": "3:41"
+    },
+    {
+     "position": "4",
+     "title": "Where Do We Go From Here",
+     "artist": "TAB Collective",
+     "duration": "3:43"
+    },
+    {
+     "position": "5",
+     "title": "Don't Let This Get Near You",
+     "artist": "TAB Collective",
+     "duration": "3:55"
+    },
+    {
+     "position": "6",
+     "title": "Questions",
+     "artist": "TAB Collective",
+     "duration": "3:30"
+    },
+    {
+     "position": "7",
+     "title": "Fair Trade Coffee",
+     "artist": "TAB Collective",
+     "duration": "3:25"
+    },
+    {
+     "position": "8",
+     "title": "You Never Told Me",
+     "artist": "TAB Collective",
+     "duration": "4:04"
+    },
+    {
+     "position": "9",
+     "title": "Civility",
+     "artist": "TAB Collective",
+     "duration": "3:57"
+    },
+    {
+     "position": "10",
+     "title": "In Your Way",
+     "artist": "TAB Collective",
+     "duration": "4:16"
+    },
+    {
+     "position": "11",
+     "title": "Back In Town (Radio Edit)",
+     "artist": "TAB Collective",
+     "duration": "3:34"
+    }
+   ]
+  },
+  {
+   "id": "d18141421",
+   "discogsId": 18141421,
+   "title": "Live",
+   "artist": "Ari Hoenig Gaël Horellou Quartet",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Nath Records",
+   "country": "France",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/h654BdExWIQkq6YN-UgnbRKsenCD6XUADdLcSnGAgM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTQx/NDIxLTE3ODczMjU5/MDMtOTM1OC5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.5619,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Comes in digipack",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Hold Up In A Minute",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Nathanaël",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Lyric",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "Irish Golem",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "The Source",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "L'Albatros",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "5!",
+     "artist": "Ari Hoenig Gaël Horellou Quartet",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
