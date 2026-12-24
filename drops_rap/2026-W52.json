@@ -1,6 +1,6 @@
 {
  "date": "2026-W52",
- "generatedAt": "2026-12-23T19:48:52Z",
+ "generatedAt": "2026-12-24T19:50:11Z",
  "profile": "rap",
  "albums": [
   {
@@ -203,10 +203,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-1511050429",
+   "discogsId": 0,
+   "title": "War",
+   "artist": "Drake",
+   "year": 2019,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/70/0b/00700b6f-2b06-c986-c7ec-445d95b28e74/20UMGIM34467.rgb.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "War",
+     "artist": "Drake",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 3
+  "modern": 4
  }
 }
