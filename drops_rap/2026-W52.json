@@ -1,6 +1,6 @@
 {
  "date": "2026-W52",
- "generatedAt": "2026-12-24T19:50:11Z",
+ "generatedAt": "2026-12-25T19:37:16Z",
  "profile": "rap",
  "albums": [
   {
@@ -232,10 +232,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-1175942751",
+   "discogsId": 0,
+   "title": "The Alchemist Museum Of Sound",
+   "artist": "The Alchemist",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "ep"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0e241866f199f0feb2bd72c4e8ae4a80/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "The Alchemist Museum Of Sound",
+     "artist": "The Alchemist",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-unresolved-849363360002709886",
+   "discogsId": 0,
+   "title": "AK-47 (DJ Akademiks Diss)",
+   "artist": "Meek Mill",
+   "year": 2026,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.0,
+   "vibe": 0,
+   "confidence": "editorial-unresolved",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "AK-47 (DJ Akademiks Diss)",
+     "artist": "Meek Mill",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 4
+  "modern": 6
  }
 }
