@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T11:01:38Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d6679208",
+   "discogsId": 6679208,
+   "title": "Early Summer In Tokyo",
+   "artist": "Takashi Mizuhashi And His Friends",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "Denon",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/LiZuBXkTbkzqyooREDHiU9eWvQ1JO5A1WY5-UPt1qOM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzky/MDgtMTc0OTgxMjk4/MC03OTkzLmpwZWc.jpeg",
+   "ratingAvg": 4.4,
+   "ratingCount": 5,
+   "score": 0.5693,
+   "vibe": 55,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Side A:\nRecorded at Nippon Columbia 1st Studio, Tokyo, June 12, 1978.\n\nSide B:\nRecorded at Nippon Columbia 1st Studio, Tokyo, June 2, 1978.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Isn't She Lovely",
+     "artist": "Takashi Mizuhashi And His Friends",
+     "duration": "8:17"
+    },
+    {
+     "position": "A2",
+     "title": "The Shadow Of Your Smile",
+     "artist": "Takashi Mizuhashi And His Friends",
+     "duration": "10:41"
+    },
+    {
+     "position": "B1",
+     "title": "In Your Own Sweet Way",
+     "artist": "Takashi Mizuhashi And His Friends",
+     "duration": "8:30"
+    },
+    {
+     "position": "B2",
+     "title": "O' Grande Amor",
+     "artist": "Takashi Mizuhashi And His Friends",
+     "duration": "10:05"
+    }
+   ]
+  },
+  {
+   "id": "d2379845",
+   "discogsId": 2379845,
+   "title": "Soaring",
+   "artist": "Don Ellis",
+   "year": 1975,
+   "era": "VINTAGE",
+   "label": "MPS Records",
+   "country": "UK",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/Ughh5pj1aFHSguZcKkKTIK7Uvdo6sOHa1Sk68_6M5vQ/rs:fit/g:sm/q:90/h:495/w:469/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzk4/NDUtMTI4NzA2NTU5/OS5qcGVn.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 5,
+   "score": 0.5667,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recording date 1973.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Whiplash",
+     "artist": "Don Ellis",
+     "duration": "4:25"
+    },
+    {
+     "position": "A2",
+     "title": "Sladka Pitka",
+     "artist": "Don Ellis",
+     "duration": "6:40"
+    },
+    {
+     "position": "A3",
+     "title": "Devil Made Me Write This Piece",
+     "artist": "Don Ellis",
+     "duration": "6:00"
+    },
+    {
+     "position": "A4",
+     "title": "Go Back Home",
+     "artist": "Don Ellis",
+     "duration": "3:15"
+    },
+    {
+     "position": "B1",
+     "title": "Invincible",
+     "artist": "Don Ellis",
+     "duration": "6:43"
+    },
+    {
+     "position": "B2",
+     "title": "Image Of Maria",
+     "artist": "Don Ellis",
+     "duration": "3:03"
+    },
+    {
+     "position": "B3",
+     "title": "Sidonie",
+     "artist": "Don Ellis",
+     "duration": "6:37"
+    },
+    {
+     "position": "B4",
+     "title": "Nicole",
+     "artist": "Don Ellis",
+     "duration": "5:29"
+    }
+   ]
+  },
+  {
+   "id": "d13348219",
+   "discogsId": 13348219,
+   "title": "Jazz: Red Hot And Cool",
+   "artist": "The Dave Brubeck Quartet & Paul Desmond",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Columbia Special Products",
+   "country": "US",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/4sUhaCCtEy6HadnT8vPHV8t9yE0mI7QR1Ig3VzutdiU/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzQ4/MjE5LTE1NTI1MjU0/NDgtNjkxNS5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5645,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Reissued on red \"CSP\" labels.\n\nⓅ 1973 CBS, Inc.\n\"Electronically Re-channeled for Stereo\" Sound\n\nRecorded at the Basin Street night club in New York, in October 1954 and July 1955.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Lover",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Little Girl Blue",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Fare Thee Well, Annabelle",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Sometimes I'm Happy",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "The Duke",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Indiana",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Love Walked In",
+     "artist": "The Dave Brubeck Quartet & Paul Desmond",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d37392165",
+   "discogsId": 37392165,
+   "title": "We Got A Good Thing Going",
+   "artist": "Hank Crawford",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "CTI Records",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Smooth Jazz"
+   ],
+   "coverUrl": "",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6163,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "We Got a Good Thing Going",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Imagination",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Down to Earth",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "The Christmas Song",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Alone Again",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "I Don't Know",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "7",
+     "title": "I'm Just a Lucky So and So",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "8",
+     "title": "Winter Wonderland",
+     "artist": "Hank Crawford",
+     "duration": ""
+    },
+    {
+     "position": "9",
+     "title": "A Little Tear",
+     "artist": "Hank Crawford",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d13496804",
+   "discogsId": 13496804,
+   "title": "Colour",
+   "artist": "Anat Fort Trio",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Sunnyside",
+   "country": "US",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/epk-Z1ZAEuKxYSUSoiUp6OeuuyD0LBY6QYHyjsUH5bU/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDk2/ODA0LTE2ODA5ODAy/MjctOTk0My5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.5891,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded May 2018 LowSwing Recording Studios, Berlin\nMixed and mastered by [...] at Systems Two Recording Studios, NY\n\n© & ℗ 2019 Sunnyside Communications Inc.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "BBB",
+     "artist": "Anat Fort Trio",
+     "duration": "5:00"
+    },
+    {
+     "position": "2",
+     "title": "Sort Of",
+     "artist": "Anat Fort Trio",
+     "duration": "7:06"
+    },
+    {
+     "position": "3",
+     "title": "The Limp",
+     "artist": "Anat Fort Trio",
+     "duration": "5:28"
+    },
+    {
+     "position": "4",
+     "title": "Part Trio",
+     "artist": "Anat Fort Trio",
+     "duration": "5:06"
+    },
+    {
+     "position": "5",
+     "title": "Tirata Tiratata",
+     "artist": "Anat Fort Trio",
+     "duration": "2:25"
+    },
+    {
+     "position": "6",
+     "title": "Goor Katan",
+     "artist": "Anat Fort Trio",
+     "duration": "5:37"
+    },
+    {
+     "position": "7",
+     "title": "Free",
+     "artist": "Anat Fort Trio",
+     "duration": "8:23"
+    },
+    {
+     "position": "8",
+     "title": "Part Solo",
+     "artist": "Anat Fort Trio",
+     "duration": "3:02"
+    },
+    {
+     "position": "9",
+     "title": "Heal And…",
+     "artist": "Anat Fort Trio",
+     "duration": "11:32"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
