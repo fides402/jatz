@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T10:32:25Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d19626643",
+   "discogsId": 19626643,
+   "title": "The Misty Sax Of",
+   "artist": "Frank Dutra",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "FAD Records Inc. (2)",
+   "country": "US",
+   "styles": [
+    "Cool Jazz",
+    "Smooth Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Y7qdXOuFNN1qG-IATjA47HP54NPTM5860dOC7ndxIwQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjI2/NjQzLTE2MjcyNzE1/MjctNzg1NS5qcGVn.jpeg",
+   "ratingAvg": 3.0,
+   "ratingCount": 1,
+   "score": 0.7204,
+   "vibe": 93,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "I Left My Heat In San Francisco",
+     "artist": "Frank Dutra",
+     "duration": "2:13"
+    },
+    {
+     "position": "A2",
+     "title": "When Sunny Gets Blue",
+     "artist": "Frank Dutra",
+     "duration": "2:24"
+    },
+    {
+     "position": "A3",
+     "title": "Deep Purple",
+     "artist": "Frank Dutra",
+     "duration": "2:05"
+    },
+    {
+     "position": "A4",
+     "title": "Sophisticated Lady",
+     "artist": "Frank Dutra",
+     "duration": "2:06"
+    },
+    {
+     "position": "A5",
+     "title": "The Man I Love",
+     "artist": "Frank Dutra",
+     "duration": "2:21"
+    },
+    {
+     "position": "A6",
+     "title": "What's New",
+     "artist": "Frank Dutra",
+     "duration": "2:24"
+    },
+    {
+     "position": "B1",
+     "title": "Misty",
+     "artist": "Frank Dutra",
+     "duration": "2:02"
+    },
+    {
+     "position": "B2",
+     "title": "It Had To Be You",
+     "artist": "Frank Dutra",
+     "duration": "2:17"
+    },
+    {
+     "position": "B3",
+     "title": "My Melancholic Baby",
+     "artist": "Frank Dutra",
+     "duration": "2:17"
+    },
+    {
+     "position": "B4",
+     "title": "What Kind Of Fool Am I",
+     "artist": "Frank Dutra",
+     "duration": "2:25"
+    },
+    {
+     "position": "B5",
+     "title": "Harlem Nocturne",
+     "artist": "Frank Dutra",
+     "duration": "2:35"
+    },
+    {
+     "position": "B6",
+     "title": "The Girl From Ipanema",
+     "artist": "Frank Dutra",
+     "duration": "3:06"
+    }
+   ]
+  },
+  {
+   "id": "d8971292",
+   "discogsId": 8971292,
+   "title": "Toshiyuki Honda",
+   "artist": "Toshiyuki Honda",
+   "year": 1982,
+   "era": "VINTAGE",
+   "label": "Electric Bird",
+   "country": "Japan",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/Z6jl89D_QU6dAlY1LlSkTZO3Wn2_EyLAJC0Yzn2tpw8/rs:fit/g:sm/q:90/h:499/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NzEy/OTItMTQ3ODI5MjE2/Mi0zMDMxLmpwZWc.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.653,
+   "vibe": 76,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Burin' Waves",
+     "artist": "Toshiyuki Honda",
+     "duration": "5:36"
+    },
+    {
+     "position": "A2",
+     "title": "I Never Forget",
+     "artist": "Toshiyuki Honda",
+     "duration": "4:50"
+    },
+    {
+     "position": "A3",
+     "title": "Spitfire",
+     "artist": "Toshiyuki Honda",
+     "duration": "6:48"
+    },
+    {
+     "position": "A4",
+     "title": "Opa! Com Deus",
+     "artist": "Toshiyuki Honda",
+     "duration": "5:15"
+    },
+    {
+     "position": "B1",
+     "title": "Spanish Tears",
+     "artist": "Toshiyuki Honda",
+     "duration": "6:00"
+    },
+    {
+     "position": "B2",
+     "title": "Easy Breathing",
+     "artist": "Toshiyuki Honda",
+     "duration": "5:41"
+    },
+    {
+     "position": "B3",
+     "title": "747 Wind Flight",
+     "artist": "Toshiyuki Honda",
+     "duration": "5:53"
+    },
+    {
+     "position": "B4",
+     "title": "Boomerang",
+     "artist": "Toshiyuki Honda",
+     "duration": "5:40"
+    }
+   ]
+  },
+  {
+   "id": "d4298920",
+   "discogsId": 4298920,
+   "title": "Night Lights",
+   "artist": "Gerry Mulligan",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "Philips",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Y13UGlEu0EGJYNluyLxh7zjskH2Ou6EIl6OO76gYaJw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTg5/MjAtMTY5NTk2OTIz/OC00NDAyLmpwZWc.jpeg",
+   "ratingAvg": 4.68,
+   "ratingCount": 31,
+   "score": 0.6038,
+   "vibe": 63,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "This album was recorded September, 1963 at Nola Penthouse Studios, N.Y.C. With Tommy Nola at the engineering controls. The session was recorded on Ampex recorders at a speed of 15 inches per second.\r\n\r\nArt Farmer performs through the courtesy of Atlantic Records.\r\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Night Lights",
+     "artist": "Gerry Mulligan",
+     "duration": "4:50"
+    },
+    {
+     "position": "A2",
+     "title": "Morning Of The Carnival From \" Black Orpheus \"",
+     "artist": "Gerry Mulligan",
+     "duration": "5:24"
+    },
+    {
+     "position": "A3",
+     "title": "Wee Small Hours",
+     "artist": "Gerry Mulligan",
+     "duration": "5:34"
+    },
+    {
+     "position": "B1",
+     "title": "Prelude In E Minor",
+     "artist": "Gerry Mulligan",
+     "duration": "4:12"
+    },
+    {
+     "position": "B2",
+     "title": "Festive Minor",
+     "artist": "Gerry Mulligan",
+     "duration": "6:44"
+    },
+    {
+     "position": "B3",
+     "title": "Tell Me When",
+     "artist": "Gerry Mulligan",
+     "duration": "4:04"
+    }
+   ]
+  },
+  {
+   "id": "d20654638",
+   "discogsId": 20654638,
+   "title": "When Plants Grow",
+   "artist": "Tommy Caggiani Therion Project",
+   "year": 2021,
+   "era": "MODERN",
+   "label": "Hevhetia",
+   "country": "Spain",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/0KSsveeR1X-JgmxuBjpSg4cIFbjDzvHiFjl43AD_4BU/rs:fit/g:sm/q:90/h:469/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjU0/NjM4LTE2MzY1NDcw/NjQtMjIxMy5qcGVn.jpeg",
+   "ratingAvg": 3.5,
+   "ratingCount": 2,
+   "score": 0.6171,
+   "vibe": 67,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded in Beasain, Spain by Pottoko Studio on 9 & 10 of February 2019.\n\nDigipak release",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Aural Overture",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "3:17"
+    },
+    {
+     "position": "2",
+     "title": "Not Knowing To Know",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "5:14"
+    },
+    {
+     "position": "3",
+     "title": "Hemisphere",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "8:06"
+    },
+    {
+     "position": "4",
+     "title": "Rhythm Of The Wind (Part I)",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "1:52"
+    },
+    {
+     "position": "5",
+     "title": "Etherion",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "7:16"
+    },
+    {
+     "position": "6",
+     "title": "Rhythm Of The Wind (Part II)",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "1:46"
+    },
+    {
+     "position": "7",
+     "title": "Sunata Nabati",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "5:19"
+    },
+    {
+     "position": "8",
+     "title": "Rhythm Of The Wind (Part III)",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "2:07"
+    },
+    {
+     "position": "9",
+     "title": "The Water And The Moon",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "8:02"
+    },
+    {
+     "position": "10",
+     "title": "Drumming A New Style",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "1:47"
+    },
+    {
+     "position": "11",
+     "title": "Aural",
+     "artist": "Tommy Caggiani Therion Project",
+     "duration": "6:06"
+    }
+   ]
+  },
+  {
+   "id": "d32905695",
+   "discogsId": 32905695,
+   "title": "Freya – Arctic Jam",
+   "artist": "Djabe & Steve Hackett",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "GR1993 Records",
+   "country": "Hungary",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/4dEERNjv6qW_knH6w_adri64vaM34JSTrUG5DlE2mFM/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTA1/Njk1LTE3Mzc2MDky/NDYtMTY3OS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 3,
+   "score": 0.5521,
+   "vibe": 51,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded at Svömmehallen Scene, Norway on 30 and 31 January 2024 during Bodø Jazz Open.\n\nLive bonus tracks recorded at Dama di in Bodø, Norway, 1 February 2024.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "In The Silence",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "8:26"
+    },
+    {
+     "position": "A2",
+     "title": "Freya",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "5:26"
+    },
+    {
+     "position": "A3",
+     "title": "Stone Age Tea",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "6:46"
+    },
+    {
+     "position": "B1",
+     "title": "Whispers Of The Woods",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "8:34"
+    },
+    {
+     "position": "B2",
+     "title": "Sliding Trees",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "9:18"
+    },
+    {
+     "position": "C1",
+     "title": "The Lost Ship",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "6:06"
+    },
+    {
+     "position": "C2",
+     "title": "A Storm Is Brewing",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "10:26"
+    },
+    {
+     "position": "D1",
+     "title": "Beginning Of Legends",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "3:07"
+    },
+    {
+     "position": "D2",
+     "title": "The Magic Stag",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "7:36"
+    },
+    {
+     "position": "D3",
+     "title": "Golden Sand",
+     "artist": "Djabe & Steve Hackett",
+     "duration": "9:41"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
