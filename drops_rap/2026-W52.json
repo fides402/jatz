@@ -1,6 +1,6 @@
 {
  "date": "2026-W52",
- "generatedAt": "2026-12-25T19:37:16Z",
+ "generatedAt": "2026-12-26T18:40:04Z",
  "profile": "rap",
  "albums": [
   {
@@ -290,10 +290,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4455502632",
+   "discogsId": 0,
+   "title": "NIL",
+   "artist": "Hurricane Wisdom",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d41b457a865f2c24348d4eb9f9a828ee/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "NIL",
+     "artist": "Hurricane Wisdom",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 6
+  "modern": 7
  }
 }
