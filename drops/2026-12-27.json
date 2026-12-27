@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T10:41:11Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d13526967",
+   "discogsId": 13526967,
+   "title": "Ask Me Now!",
+   "artist": "Pee Wee Russell Quartet & Marshall Brown",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Impulse!",
+   "country": "US",
+   "styles": [
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/dMWCZSvB3NmY6WLl0XfuoMB9N-baV0IqFpQ5eptKQWo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTI2/OTY3LTE1NTU4ODE0/OTUtODQ3Mi5qcGVn.jpeg",
+   "ratingAvg": 4.43,
+   "ratingCount": 7,
+   "score": 0.6533,
+   "vibe": 76,
+   "confidence": "low",
+   "scoredTracks": 1,
+   "notes": "Recorded 9 & 10 April, 1963 [uncredited]\nRecorded 1965 [rear sleeve, miscredit]\nA-96 catalog number on sleeve, AS-96 catalog number on labels. \nA product of ABC-Paramount Records, Inc.\n\nA1. Contemporary Music-BMI\nA2. Irving Berlin Music-ASCAP\nA3, B4. Thelonious Music-BMI\nA4. Jowcol Music-BMI\nA5. Bourne Music-ASCAP\nB1, B6. Marshall Brown Music, Inc-ASCAP\nB2. American Academy of Music-ASCAP\nB3. Indigo Music-BMI\nB5. Bradshaw Music-BMI\n\nThis variant has black labels with a red ring, ℗ 1972, ABC Records Inc. credit on labels, and the Impulse and ABC Records logos are in separate boxes. ",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Turnaround",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "4:08"
+    },
+    {
+     "position": "A2",
+     "title": "How About Me?",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "4:09"
+    },
+    {
+     "position": "A3",
+     "title": "Ask Me Now!",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "2:25"
+    },
+    {
+     "position": "A4",
+     "title": "Some Other Blues",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "3:11"
+    },
+    {
+     "position": "A5",
+     "title": "I'd Climb The Highest Mountain",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "3:20"
+    },
+    {
+     "position": "B1",
+     "title": "Licorice Stick",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "3:30"
+    },
+    {
+     "position": "B2",
+     "title": "Prelude To A Kiss",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "2:34"
+    },
+    {
+     "position": "B3",
+     "title": "Baby You Can Count On Me",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "4:54"
+    },
+    {
+     "position": "B4",
+     "title": "Hackensack",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "3:29"
+    },
+    {
+     "position": "B5",
+     "title": "Angel Eyes",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "3:46"
+    },
+    {
+     "position": "B6",
+     "title": "Calypso Walk",
+     "artist": "Pee Wee Russell Quartet & Marshall Brown",
+     "duration": "2:30"
+    }
+   ]
+  },
+  {
+   "id": "d27969600",
+   "discogsId": 27969600,
+   "title": "In Person",
+   "artist": "Kimiko Kasai & Oliver Nelson",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "CBS/Sony",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/jYx4DTRy6ibaoYrj1TbYTOIEOO5HE33bUlZ-VdbjHWE/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTY5/NjAwLTE2OTIwMDcw/NjMtOTIzMy5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6482,
+   "vibe": 75,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded live at Yubin Chokin Hall, Tokyo, September 24, 1973.\n\nComes with obi strip and 2 Inserts:\n-Japanese language liner notes/credits insert \n-CBS/SONY \"4 Channel Stereo Quadraphonic Record\" information insert/ picture discography of 61 releases in this series.\n\nWhite price tag at ¥2,300 on obi strip.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Goody Goody (Theme)",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "1:25"
+    },
+    {
+     "position": "A2",
+     "title": "You'd Be So Nice To Come Home To",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "4:34"
+    },
+    {
+     "position": "A3",
+     "title": "It Never Entered My Mind",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "4:56"
+    },
+    {
+     "position": "A4",
+     "title": "Close Your Eyes",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "3:02"
+    },
+    {
+     "position": "A5",
+     "title": "How Insensitive",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "3:49"
+    },
+    {
+     "position": "A6",
+     "title": "Go Away Little Boy",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "4:47"
+    },
+    {
+     "position": "A7",
+     "title": "Shiny Stockings",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "2:50"
+    },
+    {
+     "position": "B1",
+     "title": "I'm Walkin'",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "4:31"
+    },
+    {
+     "position": "B2",
+     "title": "Some Other Day",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "4:50"
+    },
+    {
+     "position": "B3",
+     "title": "It's Alright With Me",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "3:16"
+    },
+    {
+     "position": "B4",
+     "title": "Goody Goody (Theme)",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "1:40"
+    },
+    {
+     "position": "B5",
+     "title": "Guess Who I Saw Today",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "3:49"
+    },
+    {
+     "position": "B6",
+     "title": "3-2-1-0 (Band's Theme)",
+     "artist": "Kimiko Kasai & Oliver Nelson",
+     "duration": "1:07"
+    }
+   ]
+  },
+  {
+   "id": "d22059022",
+   "discogsId": 22059022,
+   "title": "Summertime",
+   "artist": "Gabor Szabo",
+   "year": 1969,
+   "era": "VINTAGE",
+   "label": "Impulse!",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/cVbg3_FbqYZx5-Ed2mXfoUVgsAq0bnLtTdql6w-A4wY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDU5/MDIyLTE2NDQyMTE3/NDktOTgyNi5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.5767,
+   "vibe": 57,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "¥600",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Summertime",
+     "artist": "Gabor Szabo",
+     "duration": "2:31"
+    },
+    {
+     "position": "A2",
+     "title": "Caravan",
+     "artist": "Gabor Szabo",
+     "duration": "3:02"
+    },
+    {
+     "position": "B1",
+     "title": "The Echo Of Love",
+     "artist": "Gabor Szabo",
+     "duration": "4:19"
+    },
+    {
+     "position": "B2",
+     "title": "Walk On By",
+     "artist": "Gabor Szabo",
+     "duration": "2:52"
+    }
+   ]
+  },
+  {
+   "id": "d31036417",
+   "discogsId": 31036417,
+   "title": "Live In Paris (1975) (Lost ORTF Recordings)",
+   "artist": "Pharoah Sanders",
+   "year": 2020,
+   "era": "MODERN",
+   "label": "Transversales Disques",
+   "country": "Worldwide",
+   "styles": [
+    "Post Bop",
+    "Modal",
+    "Spiritual Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/tRQm-TaEu8yBjoQORxf0GYBJoG6CXLMXv5ZGIVkDBKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDM2/NDE3LTE3MTkxMzgx/NzgtOTU3OS5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5629,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "℗ 2020 Transversales Disques © 2020 Copyright Control",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Love Is Here 1",
+     "artist": "Pharoah Sanders",
+     "duration": "6:11"
+    },
+    {
+     "position": "2",
+     "title": "Love Is Here 2",
+     "artist": "Pharoah Sanders",
+     "duration": "7:35"
+    },
+    {
+     "position": "3",
+     "title": "Farrell Tune",
+     "artist": "Pharoah Sanders",
+     "duration": "7:43"
+    },
+    {
+     "position": "4",
+     "title": "The Creator Has A Masterplan",
+     "artist": "Pharoah Sanders",
+     "duration": "8:53"
+    },
+    {
+     "position": "5",
+     "title": "I Want To Talk About You",
+     "artist": "Pharoah Sanders",
+     "duration": "4:51"
+    },
+    {
+     "position": "6",
+     "title": "Love Is Everywhere",
+     "artist": "Pharoah Sanders",
+     "duration": "8:25"
+    }
+   ]
+  },
+  {
+   "id": "d12905279",
+   "discogsId": 12905279,
+   "title": "Acid Funk, Vol. 1",
+   "artist": "Windy City & Moot Booxlé",
+   "year": 2018,
+   "era": "MODERN",
+   "label": "NYC Records (6)",
+   "country": "US",
+   "styles": [
+    "Funk",
+    "Nu-Disco",
+    "Acid",
+    "Acid House",
+    "Chillwave",
+    "Deep House",
+    "Disco",
+    "Darkwave",
+    "Electro House",
+    "Euro-Disco",
+    "Future Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/l8Ih4r3ONpcpmht5IQyPNRyVByZAOPHr5viYZUoEkS4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTA1/Mjc5LTE1NDQyMzE3/MzctMjcyNS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 3,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Only 5 Test Pressings Exist.\n\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Acid Dreams",
+     "artist": "Windy City & Moot Booxlé",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Acid Funk [Reflux]",
+     "artist": "Windy City & Moot Booxlé",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Acid Games",
+     "artist": "Windy City & Moot Booxlé",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Acid Love",
+     "artist": "Windy City & Moot Booxlé",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
