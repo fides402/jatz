@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T12:10:55Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d29872642",
+   "discogsId": 29872642,
+   "title": "Theme From \"Taxi\" (Angela)",
+   "artist": "Bob James",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "Columbia",
+   "country": "US",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/ZezmUqQAyuGRZelwlJOHzyQk8bTV1NDjsdHDpddUSrc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODcy/NjQyLTE3MDg1MTgx/MjAtMzA0NC5qcGVn.jpeg",
+   "ratingAvg": 3.0,
+   "ratingCount": 1,
+   "score": 0.6209,
+   "vibe": 68,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "A-side mono / B-side stereo",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Theme From \"Taxi\" (Angela)",
+     "artist": "Bob James",
+     "duration": "3:05"
+    },
+    {
+     "position": "B",
+     "title": "Theme From \"Taxi\" (Angela)",
+     "artist": "Bob James",
+     "duration": "3:05"
+    }
+   ]
+  },
+  {
+   "id": "d1776577",
+   "discogsId": 1776577,
+   "title": "Live In Concert",
+   "artist": "Pat Metheny Group",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "ECM Records",
+   "country": "US",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/9Ceey3NC0PJ9XBOs-aTkJYsGWRcYpOp0Gw6MMUcU0mc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY1/NzctMTU2MjkyMzQ4/MS04MzEzLmpwZWc.jpeg",
+   "ratingAvg": 4.67,
+   "ratingCount": 21,
+   "score": 0.5919,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded Aug. 31, 1977 at the Great American Music Hall, San Francisco\nRadio Broadcast by KJAZ\n\"San Lorenzo\" Recorded Sept. 4, 1977 at Seattle Opera House \nRadio Broadcast by KZAM\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Phase Dancer",
+     "artist": "Pat Metheny Group",
+     "duration": "8:45"
+    },
+    {
+     "position": "A2",
+     "title": "Watercolors",
+     "artist": "Pat Metheny Group",
+     "duration": "7:32"
+    },
+    {
+     "position": "B1",
+     "title": "San Lorenzo",
+     "artist": "Pat Metheny Group",
+     "duration": "10:44"
+    },
+    {
+     "position": "B2",
+     "title": "Wrong Is Right",
+     "artist": "Pat Metheny Group",
+     "duration": "6:18"
+    }
+   ]
+  },
+  {
+   "id": "d5646421",
+   "discogsId": 5646421,
+   "title": "Miles Davis' Greatest Hits",
+   "artist": "Miles Davis",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Columbia",
+   "country": "US",
+   "styles": [
+    "Hard Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/HmJCkKGCMzgYWQJ2LJIzoG3cUVw3ttGUqETZShUkbHk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDY0/MjEtMTM5ODg1OTgy/Ny04MjQ5LmpwZWc.jpeg",
+   "ratingAvg": 4.36,
+   "ratingCount": 25,
+   "score": 0.5618,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Reissue with red labels, COLUMBIA and the 'walking eye' logo in gold print around outer perimeter. \r\n\r\nA2, recorded in concert at Philharmonic Hall at Lincoln Center, February 12, 1964.\r\nA4, recorded live at the Antibes International Jazz Festival, France, 1963.\r\nB4, recorded in concert at Carnegie Hall, New York City, May 19, 1961.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Seven Steps To Heaven",
+     "artist": "Miles Davis",
+     "duration": "6:25"
+    },
+    {
+     "position": "A2",
+     "title": "All Blues",
+     "artist": "Miles Davis",
+     "duration": "8:50"
+    },
+    {
+     "position": "A3",
+     "title": "Someday My Prince Will Come",
+     "artist": "Miles Davis",
+     "duration": "7:08"
+    },
+    {
+     "position": "A4",
+     "title": "Walkin'",
+     "artist": "Miles Davis",
+     "duration": "5:15"
+    },
+    {
+     "position": "B1",
+     "title": "My Funny Valentine",
+     "artist": "Miles Davis",
+     "duration": "5:39"
+    },
+    {
+     "position": "B2",
+     "title": "E.S.P.",
+     "artist": "Miles Davis",
+     "duration": "5:33"
+    },
+    {
+     "position": "B3",
+     "title": "'Round Midnight",
+     "artist": "Miles Davis",
+     "duration": "5:58"
+    },
+    {
+     "position": "B4",
+     "title": "So What",
+     "artist": "Miles Davis",
+     "duration": "8:17"
+    }
+   ]
+  },
+  {
+   "id": "d14260396",
+   "discogsId": 14260396,
+   "title": "The Music In My Head",
+   "artist": "Michael Franks",
+   "year": 2018,
+   "era": "MODERN",
+   "label": "P-Vine Records",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Enp009pLh_RSoJC3NAzB9ZNdzbzLmgzKvlGf-Uzmd2A/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjYw/Mzk2LTE1NzA5MzUz/MjQtNDMwNS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.6804,
+   "vibe": 83,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": " ℗ 2018",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "As Long As We're Both Together",
+     "artist": "Michael Franks",
+     "duration": "6:05"
+    },
+    {
+     "position": "2",
+     "title": "Suddenly Sci-Fi",
+     "artist": "Michael Franks",
+     "duration": "4:36"
+    },
+    {
+     "position": "3",
+     "title": "The Idea Of A Tree",
+     "artist": "Michael Franks",
+     "duration": "5:06"
+    },
+    {
+     "position": "4",
+     "title": "Bluebird Blue",
+     "artist": "Michael Franks",
+     "duration": "4:24"
+    },
+    {
+     "position": "5",
+     "title": "To Spend The Day With You",
+     "artist": "Michael Franks",
+     "duration": "6:14"
+    },
+    {
+     "position": "6",
+     "title": "Bebop Headshop",
+     "artist": "Michael Franks",
+     "duration": "4:21"
+    },
+    {
+     "position": "7",
+     "title": "Where You Hid The Truth",
+     "artist": "Michael Franks",
+     "duration": "5:52"
+    },
+    {
+     "position": "8",
+     "title": "The Music In My Head",
+     "artist": "Michael Franks",
+     "duration": "4:57"
+    },
+    {
+     "position": "9",
+     "title": "Candleglow",
+     "artist": "Michael Franks",
+     "duration": "5:43"
+    },
+    {
+     "position": "10",
+     "title": "Waterfall",
+     "artist": "Michael Franks",
+     "duration": "5:28"
+    }
+   ]
+  },
+  {
+   "id": "d18512818",
+   "discogsId": 18512818,
+   "title": "Sun On The Way",
+   "artist": "Andreas Hertel Quintett",
+   "year": 2021,
+   "era": "MODERN",
+   "label": "Laika Records",
+   "country": "Germany",
+   "styles": [
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/YjZ5yAWLYXOFM-qQ1up79sZ6qZVDxAi-xaXdbsr_Vq4/rs:fit/g:sm/q:90/h:468/w:468/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTEy/ODE4LTE2MTk3MDI1/MjUtMzQ0Mi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5848,
+   "vibe": 59,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Recorded in July 2020",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "A Day Without A Date",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:10"
+    },
+    {
+     "position": "2",
+     "title": "Sun On The Way",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "6:23"
+    },
+    {
+     "position": "3",
+     "title": "At Least You've Got A Heart To Give",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "4:23"
+    },
+    {
+     "position": "4",
+     "title": "Golden Light",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:08"
+    },
+    {
+     "position": "5",
+     "title": "Dreaming Of...",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:55"
+    },
+    {
+     "position": "6",
+     "title": "Don't Worry",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:49"
+    },
+    {
+     "position": "7",
+     "title": "Reflections In My Window",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:18"
+    },
+    {
+     "position": "8",
+     "title": "I May Be Wrong (but I Don't Care)",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "6:32"
+    },
+    {
+     "position": "9",
+     "title": "Before You Leave",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:04"
+    },
+    {
+     "position": "10",
+     "title": "Password To My Heart",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "6:17"
+    },
+    {
+     "position": "11",
+     "title": "You Made My Day",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "5:48"
+    },
+    {
+     "position": "12",
+     "title": "Keep Going",
+     "artist": "Andreas Hertel Quintett",
+     "duration": "6:12"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
