@@ -1,0 +1,40 @@
+{
+ "date": "2026-W53",
+ "generatedAt": "2026-12-28T23:41:01Z",
+ "profile": "rap",
+ "albums": [
+  {
+   "id": "rap-deezer-1170776292",
+   "discogsId": 0,
+   "title": "THE RESURRECTIØN 2",
+   "artist": "Tezzus",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "ep"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c3ef824a311932e57a8da9aa16d347f1/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.967,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "THE RESURRECTIØN 2",
+     "artist": "Tezzus",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  }
+ ],
+ "counts": {
+  "vintage": 0,
+  "modern": 1
+ }
+}
