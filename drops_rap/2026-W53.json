@@ -1,6 +1,6 @@
 {
  "date": "2026-W53",
- "generatedAt": "2026-12-28T23:41:01Z",
+ "generatedAt": "2026-12-29T21:04:48Z",
  "profile": "rap",
  "albums": [
   {
@@ -31,10 +31,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4495448441",
+   "discogsId": 0,
+   "title": "Big Sur",
+   "artist": "The Alchemist",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0e241866f199f0feb2bd72c4e8ae4a80/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Big Sur",
+     "artist": "The Alchemist",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 1
+  "modern": 2
  }
 }
