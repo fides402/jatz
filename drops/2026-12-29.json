@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T11:39:38Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d1930638",
+   "discogsId": 1930638,
+   "title": "Live At The Watts Jazz Festival - Volume 1",
+   "artist": "Willie Bobo & LAPD & Jimmy Witherspoon & Gene Ammons",
+   "year": 1977,
+   "era": "VINTAGE",
+   "label": "LAX Records",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/gigQ9PiUFDaWmjesl5ntjjzPa0QXaPWQYGJLoyk_-Go/rs:fit/g:sm/q:90/h:360/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzA2/MzgtMTMxMzUxMTc2/Ny5qcGVn.jpeg",
+   "ratingAvg": 4.5,
+   "ratingCount": 4,
+   "score": 0.6102,
+   "vibe": 65,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Dindi (Pronounced Gingi)",
+     "artist": "Willie Bobo",
+     "duration": "6:15"
+    },
+    {
+     "position": "A2",
+     "title": "Come On And Get A Piece",
+     "artist": "Willie Bobo",
+     "duration": "11:03"
+    },
+    {
+     "position": "B1",
+     "title": "Compared To What",
+     "artist": "LAPD",
+     "duration": "9:58"
+    },
+    {
+     "position": "B2",
+     "title": "Goin' Down Slow",
+     "artist": "Jimmy Witherspoon",
+     "duration": "4:53"
+    },
+    {
+     "position": "B3",
+     "title": "Here's That Rainy Day",
+     "artist": "Gene Ammons",
+     "duration": "8:58"
+    }
+   ]
+  },
+  {
+   "id": "d14034235",
+   "discogsId": 14034235,
+   "title": "Interface",
+   "artist": "Nancy Wilson & Art Farmer & The Great Jazz Trio",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Interface (3)",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/k0iO_n3c450BblLKv8pDcW3XqxsfYCTGgLsG5mLyycM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDM0/MjM1LTE1NjY1MDY2/NzUtMjg1NC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6084,
+   "vibe": 65,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "You",
+     "artist": "Nancy Wilson",
+     "duration": "5:54"
+    },
+    {
+     "position": "A2",
+     "title": "Life Begins With You",
+     "artist": "Nancy Wilson",
+     "duration": "4:28"
+    },
+    {
+     "position": "A3",
+     "title": "Casablanca",
+     "artist": "Nancy Wilson",
+     "duration": "4:34"
+    },
+    {
+     "position": "A4",
+     "title": "Nica's Dream",
+     "artist": "Art Farmer",
+     "duration": "5:56"
+    },
+    {
+     "position": "B1",
+     "title": "Maiden Voyage",
+     "artist": "Art Farmer",
+     "duration": "7:09"
+    },
+    {
+     "position": "B2",
+     "title": "S'wonderful",
+     "artist": "The Great Jazz Trio",
+     "duration": "4:43"
+    },
+    {
+     "position": "B3",
+     "title": "Someone To Watch Over Me",
+     "artist": "The Great Jazz Trio",
+     "duration": "4:43"
+    },
+    {
+     "position": "B4",
+     "title": "Manhattan",
+     "artist": "The Great Jazz Trio",
+     "duration": "2:51"
+    }
+   ]
+  },
+  {
+   "id": "d7851706",
+   "discogsId": 7851706,
+   "title": "Zoot",
+   "artist": "Zoot Sims Quartet",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Baybridge Records",
+   "country": "Japan",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/KhTsHXWsUo9xcpywYWUVXoUx4c4wdhnttB7fPf1hU-A/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTE3/MDYtMTY3MTEyOTgx/OS01NjU5LmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 9,
+   "score": 0.5626,
+   "vibe": 53,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Ⓟ 1983 Teichiku Records Co., Ltd.\nRecorded in NYC, 12th October 1956.\n\nCat# variations on release:\n- Spine & Center Label: Baybridge Records UPS-2210-B\n- Front Cover: Cadet LP 608 (legacy artwork)\n- Rear Cover: Cadet LP 608 / MJ-1013M",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "9:20 Special",
+     "artist": "Zoot Sims Quartet",
+     "duration": "4:50"
+    },
+    {
+     "position": "A2",
+     "title": "The Man I Love",
+     "artist": "Zoot Sims Quartet",
+     "duration": "5:13"
+    },
+    {
+     "position": "A3",
+     "title": "55th And State",
+     "artist": "Zoot Sims Quartet",
+     "duration": "4:40"
+    },
+    {
+     "position": "A4",
+     "title": "Blue Room",
+     "artist": "Zoot Sims Quartet",
+     "duration": "5:05"
+    },
+    {
+     "position": "B1",
+     "title": "Gus's Blues",
+     "artist": "Zoot Sims Quartet",
+     "duration": "4:20"
+    },
+    {
+     "position": "B2",
+     "title": "That Old Feeling",
+     "artist": "Zoot Sims Quartet",
+     "duration": "5:34"
+    },
+    {
+     "position": "B3",
+     "title": "Bohemia After Dark",
+     "artist": "Zoot Sims Quartet",
+     "duration": "3:34"
+    },
+    {
+     "position": "B4",
+     "title": "Woody'n You",
+     "artist": "Zoot Sims Quartet",
+     "duration": "5:20"
+    }
+   ]
+  },
+  {
+   "id": "d13247099",
+   "discogsId": 13247099,
+   "title": "Songs For Distingué Lovers",
+   "artist": "Billie Holiday",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Verve Records",
+   "country": "USA & Europe",
+   "styles": [
+    "Swing"
+   ],
+   "coverUrl": "https://i.discogs.com/-MSi5GEBdu1jTDxbBuo28LItn08h-X8oYsLQFhuYyV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQ3/MDk5LTE1NTA3NjI3/MTgtMTI2Ny5qcGVn.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 86,
+   "score": 0.6042,
+   "vibe": 64,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Originally released in 1957 on Verve. \n\nRecorded Jan. 3-8, 1957",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Day In, Day Out",
+     "artist": "Billie Holiday",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "A Foggy Day",
+     "artist": "Billie Holiday",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Stars Fell On Alabama",
+     "artist": "Billie Holiday",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "One For My Baby (And One More For The Road)",
+     "artist": "Billie Holiday",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Just One Of Those Things",
+     "artist": "Billie Holiday",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "I Didn't Know What Time It Was",
+     "artist": "Billie Holiday",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d35718331",
+   "discogsId": 35718331,
+   "title": "Plus 4",
+   "artist": "Sonny Rollins",
+   "year": 2025,
+   "era": "MODERN",
+   "label": "Prestige",
+   "country": "Worldwide",
+   "styles": [
+    "Hard Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/HsHrVq3EEzHsOppQvVK2QI5VcYMDp8-SG8i8AQM6sMY/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzE4/MzMxLTE3NjM3MTMx/MTgtNDUxMy5qcGVn.jpeg",
+   "ratingAvg": 4.79,
+   "ratingCount": 80,
+   "score": 0.5655,
+   "vibe": 54,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "With silver obi strip.\n\nRecorded in Hackensack, NJ, March 22. 1956\n\n℗ 2025 © 1956 Craft Recordings.\n\nMade in U.S.A.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Valse Hot",
+     "artist": "Sonny Rollins",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Kiss And Run",
+     "artist": "Sonny Rollins",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "I Feel A Song Comin' On",
+     "artist": "Sonny Rollins",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Count Your Blessings",
+     "artist": "Sonny Rollins",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "Pent-Up House",
+     "artist": "Sonny Rollins",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
