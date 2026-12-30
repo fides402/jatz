@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T11:08:45Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d2209709",
+   "discogsId": 2209709,
+   "title": "Querelas Do Brasil",
+   "artist": "Quarteto Em Cy",
+   "year": 1978,
+   "era": "VINTAGE",
+   "label": "Philips",
+   "country": "Brazil",
+   "styles": [
+    "Bossa Nova",
+    "MPB"
+   ],
+   "coverUrl": "https://i.discogs.com/2YYoskTcdyWRAg5F8LFMvP_19DgdpoZHuqXt-ck8yM4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDk3/MDktMTU5ODkzNTkz/Mi0xODYyLmpwZWc.jpeg",
+   "ratingAvg": 4.18,
+   "ratingCount": 38,
+   "score": 0.6592,
+   "vibe": 77,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Querelas Do Brazil",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:14"
+    },
+    {
+     "position": "A2",
+     "title": "Angélica",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:21"
+    },
+    {
+     "position": "A3",
+     "title": "Maresia",
+     "artist": "Quarteto Em Cy",
+     "duration": "2:49"
+    },
+    {
+     "position": "A4",
+     "title": "Love, Love, Love",
+     "artist": "Quarteto Em Cy",
+     "duration": "2:23"
+    },
+    {
+     "position": "A5",
+     "title": "Estrela Guia",
+     "artist": "Quarteto Em Cy",
+     "duration": "2:22"
+    },
+    {
+     "position": "A6",
+     "title": "Última Cena",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:56"
+    },
+    {
+     "position": "B1",
+     "title": "Salve O Verde",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:27"
+    },
+    {
+     "position": "B2",
+     "title": "Santo Amaro",
+     "artist": "Quarteto Em Cy",
+     "duration": "2:52"
+    },
+    {
+     "position": "B3",
+     "title": "Sapato Velho",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:31"
+    },
+    {
+     "position": "B4",
+     "title": "Plataforma",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:01"
+    },
+    {
+     "position": "B5",
+     "title": "Canudos",
+     "artist": "Quarteto Em Cy",
+     "duration": "3:40"
+    },
+    {
+     "position": "B6",
+     "title": "Não Posso Me Esquecer Do Adeus",
+     "artist": "Quarteto Em Cy",
+     "duration": "1:33"
+    }
+   ]
+  },
+  {
+   "id": "d14989194",
+   "discogsId": 14989194,
+   "title": "I Told Jesus / Storm",
+   "artist": "Stanley Turrentine",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "CTI Records",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/vvI5pYrfEgUuuKgZU4LSmjMPUREN2lwt7ZYKx0wqRGQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTg5/MTk0LTE1ODUxOTIy/NjQtMzE2Mi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.6516,
+   "vibe": 75,
+   "confidence": "high",
+   "scoredTracks": 2,
+   "notes": "Vinyl identical to [url=https://www.discogs.com/release/5665387]this issue[/url] inc. matrix/runouts . This release was issued in a picture sleeve, as far as I know the only US CTI 45 issued in a picture sleeve.",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "I Told Jesus",
+     "artist": "Stanley Turrentine",
+     "duration": "7:35"
+    },
+    {
+     "position": "B",
+     "title": "Storm",
+     "artist": "Stanley Turrentine",
+     "duration": "7:30"
+    }
+   ]
+  },
+  {
+   "id": "d9596412",
+   "discogsId": 9596412,
+   "title": "Gilberto With Turrentine",
+   "artist": "Astrud Gilberto & Stanley Turrentine",
+   "year": 1971,
+   "era": "VINTAGE",
+   "label": "CTI Records",
+   "country": "US",
+   "styles": [
+    "Bossa Nova"
+   ],
+   "coverUrl": "https://i.discogs.com/ICl2L8CCmy008aGG2jbHoBqVwz0Ycy2UiX3S-251e_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTY0/MTItMTQ4MzM4ODM1/Ny0zNTEzLmpwZWc.jpeg",
+   "ratingAvg": 4.2,
+   "ratingCount": 15,
+   "score": 0.6353,
+   "vibe": 71,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Similar to [r4851115], differing only in the presence of the phrase \"UNIVERSAL STEREO\", which appears at the bottom left of the label on both sides. The phrase also appears on the spine of the gatefold sleeve.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Wanting Things",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "2:35"
+    },
+    {
+     "position": "A2",
+     "title": "Brazilian Tapestry",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "5:10"
+    },
+    {
+     "position": "A3",
+     "title": "To A Flame",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:17"
+    },
+    {
+     "position": "A4",
+     "title": "Solo El Fin (For All We Know)",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:10"
+    },
+    {
+     "position": "A5",
+     "title": "Zazueira",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:40"
+    },
+    {
+     "position": "B1",
+     "title": "Ponteio",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:35"
+    },
+    {
+     "position": "B2",
+     "title": "Traveling Light",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:25"
+    },
+    {
+     "position": "B3",
+     "title": "Vera Cruz",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "5:05"
+    },
+    {
+     "position": "B4",
+     "title": "Historia De Amor (Love Story)",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:29"
+    },
+    {
+     "position": "B5",
+     "title": "Where There's A Heartache",
+     "artist": "Astrud Gilberto & Stanley Turrentine",
+     "duration": "3:10"
+    }
+   ]
+  },
+  {
+   "id": "d28724095",
+   "discogsId": 28724095,
+   "title": "Bewitched",
+   "artist": "Laufey",
+   "year": 2023,
+   "era": "MODERN",
+   "label": "AWAL Recordings",
+   "country": "US",
+   "styles": [
+    "Contemporary Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/nk5zV6pAiFvQzTHKD5VNXB0dIh724NzaaZA1R6zSBQk/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI0/MDk1LTE2OTg0NTEz/ODMtMzg2OS5qcGVn.jpeg",
+   "ratingAvg": 4.69,
+   "ratingCount": 29,
+   "score": 0.5776,
+   "vibe": 57,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Barnes and Noble exclusive pressing on “Transparent Cloudy Clear” vinyl\nReleased on a matte gatefold sleeve\nIncludes a 12-page extended booklet with exclusive behind-the-scenes photos, lyrics, and credits included\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Dreamer",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Second Best",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "Haunted",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "Must Be Love",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "While You Were Sleeping",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Lovesick",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "A7",
+     "title": "California And Me",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "Nocturne",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "Promise",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B3",
+     "title": "From The Start",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B4",
+     "title": "Misty",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B5",
+     "title": "Serendipity",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B6",
+     "title": "Letter To My 13 Year Old Self",
+     "artist": "Laufey",
+     "duration": ""
+    },
+    {
+     "position": "B7",
+     "title": "Bewitched",
+     "artist": "Laufey",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d26173442",
+   "discogsId": 26173442,
+   "title": "Live At Smalls Jazz Club",
+   "artist": "Kirk Lightsey",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "Cellar Music (2)",
+   "country": "Canada",
+   "styles": [
+    "Bop",
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/VLFYoOv-eFyOL228xhuyEAljE3Vhh_c_MjL3sra2Lo8/rs:fit/g:sm/q:90/h:547/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTcz/NDQyLTE2NzY5NDc4/NDgtMjA4Mi5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5547,
+   "vibe": 51,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded at Smalls Jazz Club on September 13, 2021.\n\nCD comes in 4-panel digisleeve.\n\n© ℗ 2022 Cellar Music Group, Vancouver, BC\n\nMade in Canada.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "In Your Own Sweet Way",
+     "artist": "Kirk Lightsey",
+     "duration": "10:01"
+    },
+    {
+     "position": "2",
+     "title": "Freedom Jazz Dance",
+     "artist": "Kirk Lightsey",
+     "duration": "12:01"
+    },
+    {
+     "position": "3",
+     "title": "Pee Wee",
+     "artist": "Kirk Lightsey",
+     "duration": "8:57"
+    },
+    {
+     "position": "4",
+     "title": "Heaven Dance",
+     "artist": "Kirk Lightsey",
+     "duration": "4:09"
+    },
+    {
+     "position": "5",
+     "title": "Lament",
+     "artist": "Kirk Lightsey",
+     "duration": "13:06"
+    },
+    {
+     "position": "6",
+     "title": "Blues On The Corner",
+     "artist": "Kirk Lightsey",
+     "duration": "8:17"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
