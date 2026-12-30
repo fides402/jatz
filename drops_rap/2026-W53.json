@@ -1,6 +1,6 @@
 {
  "date": "2026-W53",
- "generatedAt": "2026-12-29T21:04:48Z",
+ "generatedAt": "2026-12-30T20:35:14Z",
  "profile": "rap",
  "albums": [
   {
@@ -60,10 +60,39 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-deezer-4346980352",
+   "discogsId": 0,
+   "title": "Backyardigans",
+   "artist": "Tay Money",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3fe05a0308528f1796ec32f556c71d01/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.887,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Backyardigans",
+     "artist": "Tay Money",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 2
+  "modern": 3
  }
 }
