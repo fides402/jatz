@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T11:29:11Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d13423144",
+   "discogsId": 13423144,
+   "title": "What A Diff'rence A Day Makes!",
+   "artist": "Dinah Washington",
+   "year": 1983,
+   "era": "VINTAGE",
+   "label": "Mercury",
+   "country": "US",
+   "styles": [],
+   "coverUrl": "https://i.discogs.com/VwD2I4QSQr_1wiayGjI9SlSpSp0asAcuaMeIiWy96wg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDIz/MTQ0LTE1NTM5MjAx/MzktNDI3NS5qcGVn.jpeg",
+   "ratingAvg": 4.67,
+   "ratingCount": 12,
+   "score": 0.7038,
+   "vibe": 88,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "1983 Mercury reissue with Neon-Orange Mercury logo on black field",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "I Remember You",
+     "artist": "Dinah Washington",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "I Thought About You",
+     "artist": "Dinah Washington",
+     "duration": "2:28"
+    },
+    {
+     "position": "A3",
+     "title": "That's All There Is To That",
+     "artist": "Dinah Washington",
+     "duration": "2:15"
+    },
+    {
+     "position": "A4",
+     "title": "I Won't Cry Anymore",
+     "artist": "Dinah Washington",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "I'm Through With Love",
+     "artist": "Dinah Washington",
+     "duration": "2:23"
+    },
+    {
+     "position": "A6",
+     "title": "Cry Me A River",
+     "artist": "Dinah Washington",
+     "duration": "2:24"
+    },
+    {
+     "position": "B1",
+     "title": "What A Difference A Day Made",
+     "artist": "Dinah Washington",
+     "duration": "2:35"
+    },
+    {
+     "position": "B2",
+     "title": "Nothing In The World",
+     "artist": "Dinah Washington",
+     "duration": "3:12"
+    },
+    {
+     "position": "B3",
+     "title": "Manhattan",
+     "artist": "Dinah Washington",
+     "duration": "4:13"
+    },
+    {
+     "position": "B4",
+     "title": "Time After Time",
+     "artist": "Dinah Washington",
+     "duration": "2:27"
+    },
+    {
+     "position": "B5",
+     "title": "It's Magic",
+     "artist": "Dinah Washington",
+     "duration": "2:28"
+    },
+    {
+     "position": "B6",
+     "title": "Sunday Kinda Of Love",
+     "artist": "Dinah Washington",
+     "duration": "2:28"
+    }
+   ]
+  },
+  {
+   "id": "d2583854",
+   "discogsId": 2583854,
+   "title": "Latin Shadows",
+   "artist": "Shirley Scott",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Impulse!",
+   "country": "US",
+   "styles": [
+    "Soul-Jazz",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/Z20L8J7QjK2NDJU0UNfVSHw0WzetqnWXn5TYnBLvtXc/rs:fit/g:sm/q:90/h:500/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODM4/NTQtMTI5MTY5MjY3/NC5qcGVn.jpeg",
+   "ratingAvg": 4.6,
+   "ratingCount": 5,
+   "score": 0.6161,
+   "vibe": 67,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Originally release in 1965.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Latin Shadows",
+     "artist": "Shirley Scott",
+     "duration": "3:12"
+    },
+    {
+     "position": "A2",
+     "title": "Downtown",
+     "artist": "Shirley Scott",
+     "duration": "3:18"
+    },
+    {
+     "position": "A3",
+     "title": "Who Can I Turn To? (When Nobody Needs Me)",
+     "artist": "Shirley Scott",
+     "duration": "2:36"
+    },
+    {
+     "position": "A4",
+     "title": "Can't Get Over The Bossa Nova",
+     "artist": "Shirley Scott",
+     "duration": "2:42"
+    },
+    {
+     "position": "A5",
+     "title": "This Love Of Mine",
+     "artist": "Shirley Scott",
+     "duration": "3:20"
+    },
+    {
+     "position": "A6",
+     "title": "Perhaps, Perhaps, Perhaps = Quizas, Quizas, Quizas",
+     "artist": "Shirley Scott",
+     "duration": "2:38"
+    },
+    {
+     "position": "B1",
+     "title": "Soul Sauce",
+     "artist": "Shirley Scott",
+     "duration": "2:49"
+    },
+    {
+     "position": "B2",
+     "title": "Hanky Panky",
+     "artist": "Shirley Scott",
+     "duration": "4:17"
+    },
+    {
+     "position": "B3",
+     "title": "Noche Azul",
+     "artist": "Shirley Scott",
+     "duration": "2:45"
+    },
+    {
+     "position": "B4",
+     "title": "Dreamsville",
+     "artist": "Shirley Scott",
+     "duration": "3:30"
+    },
+    {
+     "position": "B5",
+     "title": "Feeling Good",
+     "artist": "Shirley Scott",
+     "duration": "3:36"
+    }
+   ]
+  },
+  {
+   "id": "d10352255",
+   "discogsId": 10352255,
+   "title": "Light As A Feather",
+   "artist": "Chick Corea & Return To Forever",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "Polydor",
+   "country": "US",
+   "styles": [
+    "Fusion",
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/-B6OmgeFCCfqrQuZ2nXPufkkXFuBZMSr4S2ezVxrRXs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzUy/MjU1LTE0OTU4MzI1/MTUtOTQ1My5qcGVn.jpeg",
+   "ratingAvg": 4.2,
+   "ratingCount": 15,
+   "score": 0.591,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Label variation of [r1407313].\n\nA Forever Unlimited Production\nRecorded at I.B.C. Studios, London / October 1972\n\nAll songs except \"Light As A Feather\" © 1972 Litha Music Co.\n\"Light As A Feather\" © 1972 Clarkee Music.\n\n℗ 1973 Polydor Incorporated\n\nRunouts are etched except 'STERLING' & '(MR)' are stamped.",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "You're Everything",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "5:10"
+    },
+    {
+     "position": "A2",
+     "title": "Light As A Feather",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "11:00"
+    },
+    {
+     "position": "A3",
+     "title": "Captain Marvel",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "4:55"
+    },
+    {
+     "position": "B1",
+     "title": "500 Miles High",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "9:06"
+    },
+    {
+     "position": "B2",
+     "title": "Children's Song",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "2:48"
+    },
+    {
+     "position": "B3",
+     "title": "Spain",
+     "artist": "Chick Corea & Return To Forever",
+     "duration": "9:55"
+    }
+   ]
+  },
+  {
+   "id": "d32268834",
+   "discogsId": 32268834,
+   "title": "Eastern Sounds",
+   "artist": "Yusef Lateef",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Craft Recordings",
+   "country": "US",
+   "styles": [
+    "Post Bop",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/fHD28s8sFIk9Fht1ClSF7Tbh85mUlUGFfeu0P74PZXU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjY4/ODM0LTE3MzE0MTY5/MjAtMjc0NS5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 2,
+   "score": 0.6027,
+   "vibe": 63,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Total Time: 39:53\nOriginally released in 1962",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "The Plum Blossom",
+     "artist": "Yusef Lateef",
+     "duration": "5:03"
+    },
+    {
+     "position": "2",
+     "title": "Blues For The Orient",
+     "artist": "Yusef Lateef",
+     "duration": "5:40"
+    },
+    {
+     "position": "3",
+     "title": "Ching Miau",
+     "artist": "Yusef Lateef",
+     "duration": "3:19"
+    },
+    {
+     "position": "4",
+     "title": "Don't Blame Me",
+     "artist": "Yusef Lateef",
+     "duration": "4:57"
+    },
+    {
+     "position": "5",
+     "title": "Love Theme From Spartacus",
+     "artist": "Yusef Lateef",
+     "duration": "4:15"
+    },
+    {
+     "position": "6",
+     "title": "Snafu",
+     "artist": "Yusef Lateef",
+     "duration": "5:42"
+    },
+    {
+     "position": "7",
+     "title": "Purple Flower",
+     "artist": "Yusef Lateef",
+     "duration": "4:32"
+    },
+    {
+     "position": "8",
+     "title": "Love Theme From The Robe",
+     "artist": "Yusef Lateef",
+     "duration": "4:02"
+    },
+    {
+     "position": "9",
+     "title": "The Three Faces Of Balal",
+     "artist": "Yusef Lateef",
+     "duration": "2:23"
+    }
+   ]
+  },
+  {
+   "id": "d12513027",
+   "discogsId": 12513027,
+   "title": "Sweet Lou",
+   "artist": "Lou Donaldson",
+   "year": 2018,
+   "era": "MODERN",
+   "label": "Blue Note",
+   "country": "Japan",
+   "styles": [
+    "Soul-Jazz",
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/T_ny2Vyi4ct6InYXkuA-CDRmiNL_zH32-ZzckEhL0ro/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTEz/MDI3LTE3NTU4NDk3/MjgtNDM5Ni5qcGVn.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 1,
+   "score": 0.5503,
+   "vibe": 50,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Issued in a standard jewel case with clear tray and bi-fold insert that has liner notes in Japanese. \n\n[Inlay back]\nRecorded at: Generation Sound, New York, New York\nRecorded March 14th, 19th & 22nd, 1974\nMade in Japan ℗2013\n\n[Insert back]\n③~⑤ Recorded on March 14, 1974\n②⑥⑦ Recorded on March 19, 1974\n① Recorded on March 21, 1974\nEMI Music Japan Inc. Made In Japan\n\n[Obi and CD face]\nA Blue Note Records release ℗&©1974 Capitol Records, LLC.\nMade in Japan\n\n[CD face]\nUniversal Classics & Jazz, A Universal Music Company.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "You're Welcome, Stop On By",
+     "artist": "Lou Donaldson",
+     "duration": "3:58"
+    },
+    {
+     "position": "2",
+     "title": "Lost Love",
+     "artist": "Lou Donaldson",
+     "duration": "5:49"
+    },
+    {
+     "position": "3",
+     "title": "Hip Trip",
+     "artist": "Lou Donaldson",
+     "duration": "6:29"
+    },
+    {
+     "position": "4",
+     "title": "If You Can't Handle It, Give It To Me",
+     "artist": "Lou Donaldson",
+     "duration": "3:54"
+    },
+    {
+     "position": "5",
+     "title": "Love Eyes",
+     "artist": "Lou Donaldson",
+     "duration": "3:58"
+    },
+    {
+     "position": "6",
+     "title": "Peepin'",
+     "artist": "Lou Donaldson",
+     "duration": "6:10"
+    },
+    {
+     "position": "7",
+     "title": "Herman's Mambo",
+     "artist": "Lou Donaldson",
+     "duration": "4:39"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
