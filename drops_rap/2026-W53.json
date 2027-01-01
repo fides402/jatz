@@ -1,6 +1,6 @@
 {
  "date": "2026-W53",
- "generatedAt": "2026-12-30T20:35:14Z",
+ "generatedAt": "2027-01-01T21:10:59Z",
  "profile": "rap",
  "albums": [
   {
@@ -89,10 +89,68 @@
     }
    ],
    "era": "US"
+  },
+  {
+   "id": "rap-1723737482",
+   "discogsId": 0,
+   "title": "Rap Up 2023",
+   "artist": "Uncle Murda",
+   "year": 2023,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/11/51/e3115189-584d-64a5-2a89-b8ea8feda12b/197342461726_cover.jpg/600x600bb.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.922,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Rap Up 2023",
+     "artist": "Uncle Murda",
+     "duration": ""
+    }
+   ],
+   "era": "US"
+  },
+  {
+   "id": "rap-deezer-3294753831",
+   "discogsId": 0,
+   "title": "BACKR00MS",
+   "artist": "Playboi Carti",
+   "year": 0,
+   "label": "",
+   "country": "",
+   "styles": [
+    "single"
+   ],
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8848c366508735e513fed3e2c6f2a6d1/500x500-000000-80-0-0.jpg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 1.0,
+   "vibe": 0,
+   "confidence": "editorial",
+   "scoredTracks": 0,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "BACKR00MS",
+     "artist": "Playboi Carti",
+     "duration": ""
+    }
+   ],
+   "era": "US"
   }
  ],
  "counts": {
   "vintage": 0,
-  "modern": 3
+  "modern": 5
  }
 }
