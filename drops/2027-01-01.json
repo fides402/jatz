@@ -1,0 +1,357 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T11:43:04Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d3481258",
+   "discogsId": 3481258,
+   "title": "Getz / Gilberto",
+   "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+   "year": 1979,
+   "era": "VINTAGE",
+   "label": "Verve Records",
+   "country": "Spain",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/S3VssdEnHSAHI6IDTDhXVKptOD-g60ySp5KVTR8P1P0/rs:fit/g:sm/q:90/h:569/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODEy/NTgtMTQ0MDQ0OTE0/MC0xNzk3LmpwZWc.jpeg",
+   "ratingAvg": 4.41,
+   "ratingCount": 29,
+   "score": 0.668,
+   "vibe": 79,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "© ℗ 1973 Metro-Goldwyn-Mayer, Inc.\n\nRecorded March 18 & 19, 1963 in New York City. \n\n\"Editado por Polydor S.A. - Avda America, s/n Madrid 27 - Impreso en España por Foco, S.A. Avda. de America s/n - Madrid (1979)\" on back cover",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "The Girl From Ipanema",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "5:15"
+    },
+    {
+     "position": "A2",
+     "title": "Doralice",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "2:45"
+    },
+    {
+     "position": "A3",
+     "title": "Para Machucar Meu Coraçao",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "5:07"
+    },
+    {
+     "position": "A4",
+     "title": "Desafinado",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "4:05"
+    },
+    {
+     "position": "B1",
+     "title": "Corcovado",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "4:15"
+    },
+    {
+     "position": "B2",
+     "title": "So Danço Samba",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "3:30"
+    },
+    {
+     "position": "B3",
+     "title": "O Grande Amor",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "5:25"
+    },
+    {
+     "position": "B4",
+     "title": "Vivo Sohando",
+     "artist": "Stan Getz & João Gilberto & Antonio Carlos Jobim",
+     "duration": "2:52"
+    }
+   ]
+  },
+  {
+   "id": "d8886307",
+   "discogsId": 8886307,
+   "title": "Look Around",
+   "artist": "Sérgio Mendes & Brasil '66",
+   "year": 1968,
+   "era": "VINTAGE",
+   "label": "A&M Records",
+   "country": "US",
+   "styles": [
+    "Latin Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/zqBG2vQWh2FY4bdF4TvfYSThYXW4NjocWk-e6yKm6r4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODYz/MDctMTQ3MDgxMDc2/NS0zMjU0LmpwZWc.jpeg",
+   "ratingAvg": 4.0,
+   "ratingCount": 2,
+   "score": 0.6148,
+   "vibe": 66,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "With A Little Help From My Friends",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:33"
+    },
+    {
+     "position": "A2",
+     "title": "Roda",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:22"
+    },
+    {
+     "position": "A3",
+     "title": "Like A Lover",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "3:51"
+    },
+    {
+     "position": "A4",
+     "title": "The Frog",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:42"
+    },
+    {
+     "position": "A5",
+     "title": "Tristeza (Goodbye Sadness)",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:52"
+    },
+    {
+     "position": "B1",
+     "title": "The Look Of Love",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:42"
+    },
+    {
+     "position": "B2",
+     "title": "Pradizer Adeus (To Say Goodbye)",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "3:03"
+    },
+    {
+     "position": "B3",
+     "title": "Batucada (The Beat)",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:19"
+    },
+    {
+     "position": "B4",
+     "title": "So Many Stars",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "4:25"
+    },
+    {
+     "position": "B5",
+     "title": "Look Around",
+     "artist": "Sérgio Mendes & Brasil '66",
+     "duration": "2:59"
+    }
+   ]
+  },
+  {
+   "id": "d35478706",
+   "discogsId": 35478706,
+   "title": "Trust In Me",
+   "artist": "Soul Flutes",
+   "year": 1973,
+   "era": "VINTAGE",
+   "label": "A&M Records",
+   "country": "Japan",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/Aq9C9itKv0r2keB27LXoR1uc6gt14bRrgYehCTcVTs4/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDc4/NzA2LTE3NjE0Njgx/MjctNTUzNC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5969,
+   "vibe": 62,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded At Englewood Cliffs, New Jersey\nTracks A1, A2, A3, A5, B1: February 21, 1968\nTracks B3, B4, B5: February 22, 1968\nTracks B2: March 13, 1968\nTracks A4: March 18, 1968\n\nThe identity of \"The Fluteman\" remains in question. While Herbie Mann has confirmed to researcher Dan Skea that he appears on this record, producer Creed Taylor has also informed this researcher that Hubert Laws is the mysterious flautist. Given the aural evidence, it is possible that both appear under this title.\n\nA&M Best Jazz Series\n\n見本盤",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Try A Little Tenderness",
+     "artist": "Soul Flutes",
+     "duration": "3:09"
+    },
+    {
+     "position": "A2",
+     "title": "Trust In Me",
+     "artist": "Soul Flutes",
+     "duration": "3:46"
+    },
+    {
+     "position": "A3",
+     "title": "In The Wee Small Hours",
+     "artist": "Soul Flutes",
+     "duration": "3:08"
+    },
+    {
+     "position": "A4",
+     "title": "Scarborough Fair",
+     "artist": "Soul Flutes",
+     "duration": "2:45"
+    },
+    {
+     "position": "A5",
+     "title": "Bachianas Brasileiras #5",
+     "artist": "Soul Flutes",
+     "duration": "4:21"
+    },
+    {
+     "position": "B1",
+     "title": "Cigarettes & Coffee",
+     "artist": "Soul Flutes",
+     "duration": "3:00"
+    },
+    {
+     "position": "B2",
+     "title": "Pu Po",
+     "artist": "Soul Flutes",
+     "duration": "3:19"
+    },
+    {
+     "position": "B3",
+     "title": "Early Autumn",
+     "artist": "Soul Flutes",
+     "duration": "4:02"
+    },
+    {
+     "position": "B4",
+     "title": "Day-O",
+     "artist": "Soul Flutes",
+     "duration": "2:17"
+    },
+    {
+     "position": "B5",
+     "title": "Buckaroo",
+     "artist": "Soul Flutes",
+     "duration": "2:41"
+    }
+   ]
+  },
+  {
+   "id": "d16586832",
+   "discogsId": 16586832,
+   "title": "Live At Nancy Jazz Pulsations",
+   "artist": "Ivan Jullien",
+   "year": 2019,
+   "era": "MODERN",
+   "label": "Mimetik Records",
+   "country": "France",
+   "styles": [
+    "Jazz-Funk",
+    "Modal"
+   ],
+   "coverUrl": "https://i.discogs.com/i5qcnu3Hq35_aCayn0fJjtKwoqTPnbxnETSTxkRmfsE/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTg2/ODMyLTE2MDk1OTA3/OTUtODY3Ny5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 1,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "\n\n\n\n\n\n\n",
+   "tracks": [
+    {
+     "position": "A",
+     "title": "Stanislas Percussive Gavotte Part. 1",
+     "artist": "Ivan Jullien",
+     "duration": "21:00"
+    },
+    {
+     "position": "B",
+     "title": "Stanislas Percussive Gavotte Part. 2",
+     "artist": "Ivan Jullien",
+     "duration": "22:00"
+    }
+   ]
+  },
+  {
+   "id": "d34640797",
+   "discogsId": 34640797,
+   "title": "Live In Wien 960709",
+   "artist": "McCoy Tyner Trio & Michael Brecker",
+   "year": 2024,
+   "era": "MODERN",
+   "label": "Stargazer's",
+   "country": "Japan",
+   "styles": [
+    "Post Bop",
+    "Modal",
+    "Hard Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/qpbeiLuZrAJW2BQpgujGmbEgQzOVjOQA7e4BiDS9gx8/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjQw/Nzk3LTE3NTM0NzE1/ODItNTU0Ni5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5372,
+   "vibe": 47,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Recorded live at Staatsoper, Wien, Austria on July 9, 1996.\n\nThis is an excellent (quality) soundboard recording and a 2024 original remastering.\n\nTotal time: 89 min.\n\n© 2024 Stargazer's",
+   "tracks": [
+    {
+     "position": "1-1",
+     "title": "Have You Met Miss Jones",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "1-2",
+     "title": "Impressions",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "1-3",
+     "title": "I Should Care",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "1-4",
+     "title": "Blue Monk",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "1-5",
+     "title": "Flying High - Fade Out",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "2-1",
+     "title": "Changes",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "2-2",
+     "title": "Mellow Minor",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    },
+    {
+     "position": "2-3",
+     "title": "Where Is Love",
+     "artist": "McCoy Tyner Trio & Michael Brecker",
+     "duration": ""
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
