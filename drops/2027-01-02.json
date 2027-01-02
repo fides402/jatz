@@ -1,0 +1,390 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T10:45:28Z",
+ "profile": "jazz",
+ "albums": [
+  {
+   "id": "d12710928",
+   "discogsId": 12710928,
+   "title": "Jesus Christ Superstar Goes Jazz",
+   "artist": "The Roy Meriwether Trio",
+   "year": 1972,
+   "era": "VINTAGE",
+   "label": "Notes Of Gold",
+   "country": "US",
+   "styles": [
+    "Jazz-Funk"
+   ],
+   "coverUrl": "https://i.discogs.com/ujxsneJn2cNvGDiFevgyro9acmFagoaZxpHZ3LcXGIk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzEw/OTI4LTE2MDg3NjAw/MDktNzM3Mi5qcGVn.jpeg",
+   "ratingAvg": 5.0,
+   "ratingCount": 6,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "White Label with red type - PROMOTION COPY Listed on label\n\nRecorded live at Arnie's Market Square Lounge, Lafayette, Indiana,",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Jesus Christ Superstar",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A2",
+     "title": "Everything's Alright",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A3",
+     "title": "What's The Buzz",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A4",
+     "title": "The Temple",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A5",
+     "title": "I Don't Know How To Love Him",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A6",
+     "title": "Trial Before Pilate/39 Lashes",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A7",
+     "title": "Gethsemane (I Only Want To Say)",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "A8",
+     "title": "Crucifixion",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "B1",
+     "title": "I Wish I Knew How It Would Feel To Be Free",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    },
+    {
+     "position": "B2",
+     "title": "McArthur Park",
+     "artist": "The Roy Meriwether Trio",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d3349741",
+   "discogsId": 3349741,
+   "title": "Like Children",
+   "artist": "Jerry Goodman & Jan Hammer",
+   "year": 1974,
+   "era": "VINTAGE",
+   "label": "Atlantic",
+   "country": "UK & Europe",
+   "styles": [
+    "Fusion"
+   ],
+   "coverUrl": "https://i.discogs.com/LZTTMGld5ZsnbhKk0mOPjhoz1jtJKZf7aiielFEdvP4/rs:fit/g:sm/q:90/h:539/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDk3/NDEtMTMyNzEzNzI0/OC5qcGVn.jpeg",
+   "ratingAvg": 4.15,
+   "ratingCount": 26,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Recorded at Caribou Ranch, Nederland, Colorado & Trident Studios, London\nRe-mixed at Paragon Studios, Chicago\n\nSpecial thanks to Bob Moog and Tom Oberheim\n\n℗ © 1974 An Atlantic recording distributed by WEA Records Ltd. A Warner Communications Company.\nMade in UK.\n\nMusic Rights:\nA1, A2, A3, A4, B2, B3, B4a - Country & Eastern Music\nA5, B4b - Armory Music\nB1 - Quentin Music\n",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Country And Eastern Music",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "5:34"
+    },
+    {
+     "position": "A2",
+     "title": "No Fear",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "3:28"
+    },
+    {
+     "position": "A3",
+     "title": "I Remember Me",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "3:47"
+    },
+    {
+     "position": "A4",
+     "title": "Earth (Still Our Only Home)",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "4:15"
+    },
+    {
+     "position": "A5",
+     "title": "Topeka",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "2:57"
+    },
+    {
+     "position": "B1",
+     "title": "Steppings Tones",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "3:29"
+    },
+    {
+     "position": "B2",
+     "title": "Night",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "5:48"
+    },
+    {
+     "position": "B3",
+     "title": "Full Moon Boogie",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "4:11"
+    },
+    {
+     "position": "B4a",
+     "title": "Giving In Gently",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": ""
+    },
+    {
+     "position": "B4b",
+     "title": "I Wonder",
+     "artist": "Jerry Goodman & Jan Hammer",
+     "duration": "4:47"
+    }
+   ]
+  },
+  {
+   "id": "d23528525",
+   "discogsId": 23528525,
+   "title": "Good Enough For Jazz",
+   "artist": "Soesja Citroen & Nico Bunink Kwintet",
+   "year": 1981,
+   "era": "VINTAGE",
+   "label": "VARAJAZZ",
+   "country": "Netherlands",
+   "styles": [
+    "Cool Jazz"
+   ],
+   "coverUrl": "https://i.discogs.com/rELnNbajgaw0IYdc_eKJ0h94BHPuz-5bWdvRcdn2PdM/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTI4/NTI1LTE2NTQ4Njcz/MDgtMjY1MS5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.55,
+   "vibe": 50,
+   "confidence": "text_only",
+   "scoredTracks": 0,
+   "notes": "Opgenomen 16 juli 1981 in VARA Studio 8 (Recorded July 16 at VARA Studio 8).\n\nPromo - printed NOT FOR SALE on the labels\n\nThe spoken words at the end of track B4, \"The Party Is Over\", features the voice of [url=http://www.discogs.com/artist/463096-Kees-van-Kooten]Kees van Kooten[/url]. \nA male Dutch writer and comedian, his name however remains uncredited on both cover and labels.\n\nThe sleeve notes are in Dutch only.\nMade in Holland (labels).",
+   "tracks": [
+    {
+     "position": "A1",
+     "title": "Lonely Woman",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "3:42"
+    },
+    {
+     "position": "A2",
+     "title": "Some Other Spring",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "4:08"
+    },
+    {
+     "position": "A3",
+     "title": "Ana Maria",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "5:26"
+    },
+    {
+     "position": "A4",
+     "title": "A Face Like Yours",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "4:30"
+    },
+    {
+     "position": "A5",
+     "title": "Lonely Woman",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "2:42"
+    },
+    {
+     "position": "B1",
+     "title": "Come To The Party",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "2:09"
+    },
+    {
+     "position": "B2",
+     "title": "Peel Me A Grape",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "5:41"
+    },
+    {
+     "position": "B3",
+     "title": "In The Still Of The Night",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "4:19"
+    },
+    {
+     "position": "B4",
+     "title": "The Party Is Over",
+     "artist": "Soesja Citroen & Nico Bunink Kwintet",
+     "duration": "4:35"
+    }
+   ]
+  },
+  {
+   "id": "d39066557",
+   "discogsId": 39066557,
+   "title": "The Soldier",
+   "artist": "Billy Higgins",
+   "year": 2026,
+   "era": "MODERN",
+   "label": "Timeless Records (3)",
+   "country": "Japan",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/Lx66n7_ClYtxQPe__YreGbYZQ03zcBC2LNmRXhwSTyU/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDY2/NTU3LTE3OTQ5ODAx/MDgtODkwMC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5883,
+   "vibe": 60,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "With obi",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Sugar And Spice",
+     "artist": "Billy Higgins",
+     "duration": ""
+    },
+    {
+     "position": "2",
+     "title": "Midnite Waltz",
+     "artist": "Billy Higgins",
+     "duration": ""
+    },
+    {
+     "position": "3",
+     "title": "Just In Time",
+     "artist": "Billy Higgins",
+     "duration": ""
+    },
+    {
+     "position": "4",
+     "title": "If You Could See Me Now",
+     "artist": "Billy Higgins",
+     "duration": ""
+    },
+    {
+     "position": "5",
+     "title": "Peace",
+     "artist": "Billy Higgins",
+     "duration": ""
+    },
+    {
+     "position": "6",
+     "title": "Sony Moon For Two",
+     "artist": "Billy Higgins",
+     "duration": ""
+    }
+   ]
+  },
+  {
+   "id": "d29739043",
+   "discogsId": 29739043,
+   "title": "Living In Sound: The Music Of Charles Mingus",
+   "artist": "Harry Skoler",
+   "year": 2022,
+   "era": "MODERN",
+   "label": "Sunnyside Communications, Inc.",
+   "country": "Worldwide",
+   "styles": [
+    "Post Bop"
+   ],
+   "coverUrl": "https://i.discogs.com/9UdZyTM7NkJUSnIreFy5ezkIq-2CTetlHV06OPNeb3c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzM5/MDQzLTE3MDc0MjEx/OTAtMjA2OC5qcGVn.jpeg",
+   "ratingAvg": 0.0,
+   "ratingCount": 0,
+   "score": 0.5536,
+   "vibe": 51,
+   "confidence": "high",
+   "scoredTracks": 3,
+   "notes": "Purchased from the Sunnyside Records label Bandcamp store. Sold with booklet and digipak artwork in PDF format. Files also available in other formats.",
+   "tracks": [
+    {
+     "position": "1",
+     "title": "Goodbye Pork Pie Hat",
+     "artist": "Harry Skoler",
+     "duration": "6:54"
+    },
+    {
+     "position": "2",
+     "title": "Peggy's Blue Skylight",
+     "artist": "Harry Skoler",
+     "duration": "8:37"
+    },
+    {
+     "position": "3",
+     "title": "Duke Ellington's Sound Of Love",
+     "artist": "Harry Skoler",
+     "duration": "4:53"
+    },
+    {
+     "position": "4",
+     "title": "Remember Rockefeller At Attica",
+     "artist": "Harry Skoler",
+     "duration": "7:14"
+    },
+    {
+     "position": "5",
+     "title": "Newcomer",
+     "artist": "Harry Skoler",
+     "duration": "7:25"
+    },
+    {
+     "position": "6",
+     "title": "Moves",
+     "artist": "Harry Skoler",
+     "duration": "6:30"
+    },
+    {
+     "position": "7",
+     "title": "Sue's Changes",
+     "artist": "Harry Skoler",
+     "duration": "12:49"
+    },
+    {
+     "position": "8",
+     "title": "Invisible Lady",
+     "artist": "Harry Skoler",
+     "duration": "7:48"
+    },
+    {
+     "position": "9",
+     "title": "Underdog",
+     "artist": "Harry Skoler",
+     "duration": "3:52"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "vintage": 3,
+  "modern": 2
+ }
+}
